@@ -1,6 +1,134 @@
 {
   "editions": [
     {
+      "date": "2026-11-29",
+      "label": "Sunday, 29 November 2026",
+      "note": "Morning edition. Times are Sydney local unless stated. Election results replace yesterday's previews; no older launch roundups or repeated storm notices.",
+      "checked": "2026-11-29T08:28:46+11:00",
+      "stories": [
+        {
+          "id": "asio-burgess-counterterrorism-resourcing-bondi-investigation-20261129-20261129",
+          "storyKey": "asio-burgess-counterterrorism-resourcing-bondi-investigation-20261129",
+          "category": "Sydney & NSW",
+          "title": "ABC investigation raises questions about ASIO's priorities before Bondi",
+          "summary": "A new ABC investigation, based on interviews with 23 current and former national security figures, reports that counterterrorism staffing, investigations and warrants fell as ASIO shifted towards technology and foreign interference. Former officers say senior staff warned those changes could put lives at risk.",
+          "detail": "These are reported concerns, not a finding that the Bondi attack could have been prevented: the royal commission's assessment is due next month. Mike Burgess declined the ABC's questions through the Home Affairs Minister, citing the commission's secrecy orders, and has previously said the attack did not necessarily mean officers made mistakes.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-29/asio-burgess-bondi-terror-insiders-tech-counterintelligence/107431296",
+          "published": "29 November 2026, 4:30 am AEDT; updated 8:20 am",
+          "tag": "New investigation"
+        },
+        {
+          "id": "bondi-terror-attack-bravery-awards-20261129-20261129",
+          "storyKey": "bondi-terror-attack-bravery-awards-20261129",
+          "category": "Sydney & NSW",
+          "title": "Bondi rescuers recognised with Australia's highest bravery honours",
+          "summary": "Ahmed Al Ahmed has received the Cross of Valour for disarming a gunman during the Bondi Beach terror attack, becoming only the sixth Australian to receive the award. Boris and Sofia Gurman were posthumously awarded the Star of Courage, while Reuven Morrison received the Bravery Medal.",
+          "detail": "The honours recognise specific acts of courage ahead of the attack's first anniversary on 14 December. They are a separate development from the continuing scrutiny of intelligence and policing before the shooting.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-29/nsw-bondi-beach-terror-attack-bravery-recognised-with-awards/107437660",
+          "published": "29 November 2026, 6:18 am AEDT; updated 7:04 am",
+          "tag": "Sydney"
+        },
+        {
+          "id": "regional-nsw-cotality-housing-downturn-october2026-20261129",
+          "storyKey": "regional-nsw-cotality-housing-downturn-october2026",
+          "category": "Sydney & NSW",
+          "title": "Regional NSW's housing downturn is hitting coastal towns hardest",
+          "summary": "ABC reports regional NSW dwelling values fell 2% in the three months to October, with Ballina down 3.9%, Nelson Bay 3.2% and Port Macquarie 2.2%, according to Cotality. Inland markets have held up better: Dubbo slipped just 0.2% over the quarter.",
+          "detail": "For anyone weighing a move out of Sydney, the useful distinction is between expensive coastal markets and more affordable inland centres, rather than one uniform regional market. This morning's report concerns earlier price data, not a sudden overnight fall or a guarantee that buying has become easier.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-29/sea-change-towns-lead-fall-as-housing-downturn-hits-regions/107368920",
+          "published": "29 November 2026, 7:00 am AEDT",
+          "tag": "Housing"
+        },
+        {
+          "id": "telegram-outdated-ios-security-warning-20261128-20261129",
+          "storyKey": "telegram-outdated-ios-security-warning-20261128",
+          "category": "Apple",
+          "title": "Telegram urges iPhone users to update, but its attack claims remain unsubstantiated",
+          "summary": "A fresh 9to5Mac report says Telegram is warning users on older iOS versions to update, following Pavel Durov's claim that iPhones are being hacked widely. He supplied no details about the scale, affected vulnerabilities or evidence, so this should not be read as confirmation of a new widespread exploit.",
+          "detail": "The practical step is to check Settings > General > Software Update and install the latest version offered for your device. Apple's security page confirms iOS 27.2.1 is current, with supported older branches also available; these are existing releases, not an update launched overnight.",
+          "source": "9to5Mac; Apple Support checked",
+          "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/",
+          "published": "28 November 2026, 6:40 am PST, equivalent to 29 November, 1:40 am AEDT",
+          "tag": "Security"
+        },
+        {
+          "id": "tesla-fsd-v15-reality-view-point-to-drive-announcement-20261128-20261129",
+          "storyKey": "tesla-fsd-v15-reality-view-point-to-drive-announcement-20261128",
+          "category": "Tesla",
+          "title": "Tesla plans tap-to-drive controls for FSD's Reality View",
+          "summary": "Elon Musk says a forthcoming FSD v15 point release will let drivers select a location directly in Reality View and have the car move there, with more precise parking-space selection also planned. Not a Tesla App reports a target of one or two weeks, but no release number or confirmed delivery date.",
+          "detail": "This is an announced capability, not a released feature or proof of unsupervised driving. Australian availability and compatibility with your particular Model Y cannot be confirmed, so it is a potentially useful future interface change rather than something to expect on your car today.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5102/tesla-fsd-v15-to-get-point-to-drive-in-upcoming-update",
+          "published": "28 November 2026; announcement reported that day",
+          "tag": "Announced, not released"
+        },
+        {
+          "id": "simon-willison-code-driven-editable-svg-illustration-demo-20261128-20261129",
+          "storyKey": "simon-willison-code-driven-editable-svg-illustration-demo-20261128",
+          "category": "AI",
+          "title": "A useful presentation trick: ask AI for editable graphics, not flattened images",
+          "summary": "In a demonstration published overnight, Simon Willison used Gemini 4 Neon in AI Studio to build a conservation poster as SVG code, leaving its text and visual elements directly editable. He still had to supply screenshots and request fixes because AI Studio did not render the SVG for the model to inspect.",
+          "detail": "This is a fresh practical example, not a new model release: Google already lists Neon in AI Studio, and its supported-region documentation includes Australia. My suggested application: ask an approved work tool for an editable customer-journey diagram for an EBR, using fictional labels first, then check the layout and every claim before adding customer information or presenting it.",
+          "source": "Simon Willison; Google availability checked",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "published": "28 November 2026, 17:45 UTC, equivalent to 29 November, 4:45 am AEDT",
+          "tag": "Practical use case"
+        },
+        {
+          "id": "uk-dwp-confirmed-cyberattack-services-offline-20261128-20261129",
+          "storyKey": "uk-dwp-confirmed-cyberattack-services-offline-20261128",
+          "category": "Technology",
+          "title": "UK benefits department confirms cyberattack, but says payments will continue",
+          "summary": "Britain's Department for Work and Pensions confirmed that a cyberattack prompted it to take online services offline. Its spokesperson said benefit and pension payments would continue as normal while specialists investigated and worked to restore access.",
+          "detail": "The important distinction is between an unavailable digital service and an interrupted payment: the department has not said the latter has happened. Reuters' report does not establish who was responsible or whether personal data was stolen.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/finance/uk-pensions-department-says-it-was-targeted-cyberattack-2026-11-28/",
+          "published": "28 November 2026, 16:36 UTC, equivalent to 29 November, 3:36 am AEDT",
+          "tag": "Cybersecurity"
+        },
+        {
+          "id": "victorian-state-election-polling-day-20261128-20261129",
+          "storyKey": "victorian-state-election-polling-day-20261128",
+          "category": "Australia & World",
+          "title": "Jess Wilson wins Victoria as Labor loses power after twelve years",
+          "summary": "The result is now clear: Jess Wilson's Coalition has defeated Labor, making her Victoria's first female premier elected directly into office at a state election. Ben Carroll conceded on Saturday night and lost his own seat of Niddrie.",
+          "detail": "This materially replaces yesterday's polling-day outlook, rather than repeating it: the immediate question is implementing Wilson's programme of spending changes and privatisation. Counting continues, with many seats still uncertain and no official VEC declarations yet, so final seat totals should not be treated as settled.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
+          "published": "28 November 2026, 7:44 pm AEDT; updated 29 November, 2:57 am; counting status checked against Sunday's live coverage",
+          "tag": "Election result"
+        },
+        {
+          "id": "taiwan-nine-in-one-local-elections-20261128-20261129",
+          "storyKey": "taiwan-nine-in-one-local-elections-20261128",
+          "category": "Australia & World",
+          "title": "Taiwan's ruling party gains ground, while the opposition retains Taipei",
+          "summary": "Taiwan's Democratic Progressive Party won at least nine city and county contests, up from five in 2022, and regained Taichung. The opposition Kuomintang retained Taipei, with incumbent Chiang Wan-an defeating Puma Shen.",
+          "detail": "These results are the substantive update to yesterday's election preview. They strengthen the DPP's local position before the 2028 presidential contest, but campaigning focused heavily on domestic issues, so the outcome should not be reduced to a simple referendum on China.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
+          "published": "28 November 2026; results update checked after Saturday's vote",
+          "tag": "Election result"
+        },
+        {
+          "id": "ukraine-russia-drone-attacks-nizhyn-kyiv-20261128-20261129",
+          "storyKey": "ukraine-russia-drone-attacks-nizhyn-kyiv-20261128",
+          "category": "Australia & World",
+          "title": "Deadly drone attacks continue across Ukraine",
+          "summary": "Ukrainian officials reported at least ten civilians killed in Russian drone attacks on Saturday, including seven at an enterprise in Nizhyn. Kyiv authorities also reported damage to critical infrastructure and warned of possible power and water disruptions.",
+          "detail": "Russia separately claimed it intercepted 1,246 Ukrainian drones overnight, a near-record total, but that is a Russian military claim rather than an independently verified count. The new attacks underline the continuing civilian and infrastructure toll as winter approaches.",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2",
+          "published": "28 November 2026, 13:00 UTC report, equivalent to 29 November, 12:00 am AEDT",
+          "tag": "World"
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "label": "Saturday, 28 November 2026",
       "note": "Morning edition. Times are Sydney local unless noted. Election outcomes remain pending; proposed transactions and released features are distinguished.",
@@ -1002,178 +1130,6 @@
           }
         ],
         "morningChecked": "2026-11-23T08:28:17+11:00"
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "label": "Sunday, 22 November 2026",
-      "note": "Times are Sydney local unless noted. Material updates, release dates and availability limits are labelled.",
-      "checked": "2026-11-22T08:26:04+11:00",
-      "stories": [
-        {
-          "id": "nsw-one-nation-coalition-confidence-supply-november-2026-20261122",
-          "storyKey": "nsw-one-nation-coalition-confidence-supply-november-2026",
-          "category": "Sydney & NSW",
-          "title": "One Nation rules out a formal NSW coalition, but leaves a power-sharing door open",
-          "summary": "NSW One Nation leader Mike Newman has ruled out joining a formal coalition with the Liberals and Nationals, while leaving confidence and supply open. Speaking at a Windsor firearms forum on Saturday, he also promised to unwind post-Bondi gun reforms.",
-          "detail": "The distinction matters ahead of next year's state election: a party can support a minority government's survival without joining its cabinet. Liberal leader Kellie Sloane has likewise rejected a formal coalition while leaving confidence and supply possible; these are political positions, not an agreed deal.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/no-coalition-with-coalition-for-nsw-one-nation-mike-newman-says/107412396",
-          "published": "22 Nov, 7:51 am",
-          "tag": "NSW election"
-        },
-        {
-          "id": "castle-hill-shopping-centre-stabbings-november-2026-20261122",
-          "storyKey": "castle-hill-shopping-centre-stabbings-november-2026",
-          "category": "Sydney & NSW",
-          "title": "Castle Hill investigation: police arrest a second teenager",
-          "summary": "Since yesterday afternoon's briefing, police have arrested a second teenager over the Castle Towers stabbings. ABC's later update says a 16-year-old was arrested at Castle Hill Police Station shortly before 5 pm on Saturday.",
-          "detail": "That is an arrest, not a reported charge against the second teenager. It advances the investigation beyond the earlier appeal for another person; police have not described the incident as a random attack.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-21/teenager-charged-after-sydney-shopping-centre-stabbings/107412324",
-          "published": "21 Nov, updated 5:22 pm",
-          "tag": "Material update"
-        },
-        {
-          "id": "apple-support-community-forums-removed-november-2026-20261122",
-          "storyKey": "apple-support-community-forums-removed-november-2026",
-          "category": "Apple",
-          "title": "Apple's English-language support forums have now disappeared",
-          "summary": "MacRumors reports that the Apple Support Community forums have been removed, with their address redirecting to Apple's main support page. This is the actual removal, rather than another reminder of the previously announced closure.",
-          "detail": "The report was published on Saturday at 8:47 am PST, or 3:47 am Sunday in Sydney, inside this briefing's 24-hour window. French and German forums remained open at publication; old English-language troubleshooting links may now take you to general support instead of the original discussion.",
-          "source": "MacRumors",
-          "url": "https://www.macrumors.com/2026/11/21/rip-apple-support-community/",
-          "published": "22 Nov, 3:47 am Sydney (21 Nov, 8:47 am PST)",
-          "tag": "Support change"
-        },
-        {
-          "id": "tesla-fsd-v15-december-holiday-wide-release-announcement-20261122",
-          "storyKey": "tesla-fsd-v15-december-holiday-wide-release-announcement",
-          "category": "Tesla",
-          "title": "Musk targets December's holiday update for a wider FSD v15 release",
-          "summary": "Elon Musk says FSD v15 will reach a wide release next month with Tesla's holiday update, and has endorsed questions about pothole avoidance and home-garage parking. Not a Tesla App also reports his promise of substantially revised driving visualisations.",
-          "detail": "Treat December as an announced target, not proof that these features have reached your Model Y. An Australian v15 rollout date and eligibility for your particular hardware cannot be confirmed; Tesla's Australian support guidance says functionality varies by configuration, software and region, and FSD still requires active driver supervision.",
-          "source": "Not a Tesla App; Tesla Australia support",
-          "url": "https://www.notateslaapp.com/news/5057/tesla-fsd-v15-coming-next-month-with-holiday-update-musk",
-          "published": "21 Nov (publisher date)",
-          "tag": "Announced, not confirmed for Australia"
-        },
-        {
-          "id": "thinking-machines-inkling-2-mini-open-weights-release-20261122",
-          "storyKey": "thinking-machines-inkling-2-mini-open-weights-release",
-          "category": "AI",
-          "title": "Inkling 2 Mini offers a practical route to offline AI on a capable Mac",
-          "summary": "Thinking Machines has released Inkling 2 Mini with downloadable weights and Tinker access, not just a research preview. The release is dated 20 November, with fresh coverage on Saturday; the official model card supports Apple silicon Macs with at least 32GB of memory and describes a roughly 20GB checkpoint.",
-          "detail": "The local-download route is relevant in Australia without relying on an Australian hosted-service launch. Suggested experiment: use a sanitised meeting transcript to draft actions and follow-ups offline, then compare it with your usual tool; that is my suggestion, not a reported customer deployment, and its instruction-following limitations mean outputs still need checking.",
-          "source": "Thinking Machines Lab",
-          "url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
-          "published": "20 Nov release (company date); checked 22 Nov",
-          "tag": "Released; local hardware required"
-        },
-        {
-          "id": "fbi-usda-reported-cyberattacks-november-2026-20261122",
-          "storyKey": "fbi-usda-reported-cyberattacks-november-2026",
-          "category": "Technology",
-          "title": "Reports of FBI and US agriculture-system hacks raise fresh security concerns",
-          "summary": "ABC reports that US media have identified apparent attacks on the FBI's national crime database and a Department of Agriculture payment system. The FBI system connects law-enforcement agencies and supports warrant and background checks, making data integrity as important as service uptime.",
-          "detail": "Who was responsible, and whether the incidents are linked, remain unclear. Keep these reported intrusions separate from the recent technical outages: there is no established basis for treating every disruption as one coordinated attack.",
-          "source": "ABC News / AFP",
-          "url": "https://www.abc.net.au/news/2026-11-22/fbi-database-hacked-according-to-media-outlets/107413682",
-          "published": "22 Nov, 7:03 am",
-          "tag": "Reported breaches"
-        },
-        {
-          "id": "basketball-australia-hoops-tv-ai-camera-privacy-trial-2026-20261122",
-          "storyKey": "basketball-australia-hoops-tv-ai-camera-privacy-trial-2026",
-          "category": "Technology",
-          "title": "Junior basketball's AI-camera trial draws privacy objections",
-          "summary": "Basketball Australia's Hoops TV camera system has been trialled in the Illawarra, Darwin and northern Brisbane, with wider rollout planned. It records games and uses AI to produce footage and statistics accessible through players' and guardians' basketball accounts.",
-          "detail": "ABC reports privacy and monetisation concerns, alongside a petition exceeding 13,000 signatures; Basketball Australia argues the platform offers more controlled access than informal filming. For families, the immediate question is the trial's opt-out process and who can view recordings, rather than assuming a camera is only capturing professional matches.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-21/concerns-over-basketball-australia-ai-cameras-junior-games/107406442",
-          "published": "21 Nov, 10:49 am",
-          "tag": "Australian rollout"
-        },
-        {
-          "id": "cop31-electrification-20261109-20261122",
-          "storyKey": "cop31-electrification-20261109",
-          "category": "Australia & World",
-          "title": "COP31 overruns as the EU warns it could accept no deal",
-          "summary": "Climate talks have moved well beyond Friday's deadline without resolving fossil-fuel and finance disputes. The EU's climate chief said on Saturday that a satisfactory agreement was preferable to a weak compromise, even if that meant no deal.",
-          "detail": "The new development is the prolonged deadlock and explicit prospect of failure, not another draft-text recap. Turkey's presidency met Australian, EU and Saudi officials to seek a breakthrough; no final agreement was established in the reporting checked for this edition.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/sustainability/cop/cop31-climate-summit-risks-failure-talks-go-deep-into-overtime-2026-11-21/",
-          "published": "22 Nov, 1:36 am Sydney (21 Nov, 2:36 pm UTC)",
-          "tag": "Material update"
-        },
-        {
-          "id": "israel-eisenkot-likud-coalition-talks-november-2026-20261122",
-          "storyKey": "israel-eisenkot-likud-coalition-talks-november-2026",
-          "category": "Australia & World",
-          "title": "Eisenkot invites Netanyahu's Likud into government-formation talks",
-          "summary": "Israel's Gadi Eisenkot has invited Likud to coalition negotiations beginning Sunday local time, after October's election produced no clear majority. He has until next month to assemble a government, while divisions persist within his own broad anti-Netanyahu camp.",
-          "detail": "An invitation is not a coalition agreement: Eisenkot has previously rejected serving under Netanyahu, and Naftali Bennett remains opposed to joining Netanyahu or his bloc. Whether negotiators can bridge that leadership divide is the key next development.",
-          "source": "ABC News / AFP",
-          "url": "https://www.abc.net.au/news/2026-11-22/gadi-eisenkot-invites-benjamin-netanyahu-israeli-coalition-talks/107413714",
-          "published": "22 Nov, 7:41 am; updated 7:57 am",
-          "tag": "Israel"
-        },
-        {
-          "id": "faber-castell-new-zealand-sand-recall-australia-review-2026-20261122",
-          "storyKey": "faber-castell-new-zealand-sand-recall-australia-review-2026",
-          "category": "Australia & World",
-          "title": "CHOICE seeks urgent checks after NZ recalls children's garden kits",
-          "summary": "CHOICE is urging scrutiny of coloured-sand children's kits sold in Australia after asbestos was found in Faber-Castell products in New Zealand. The affected NZ ranges include garden and terrarium kits, but contamination of Australian stock has not been established.",
-          "detail": "Faber-Castell says Australian products are independently sourced, have undergone routine testing and are being reviewed further. The ACCC told ABC it was making enquiries and had not received a voluntary Australian recall from the company, so a New Zealand recall must not be presented as an Australian one.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/choice-faber-castell-recall-new-zealand/107412296",
-          "published": "22 Nov, 7:34 am",
-          "tag": "Australian checks, NZ recall"
-        },
-        {
-          "id": "macquarie-island-seismic-station-tsunami-warning-delay-2026-20261122",
-          "storyKey": "macquarie-island-seismic-station-tsunami-warning-delay-2026",
-          "category": "Australia & World",
-          "title": "An offline island station leaves less time for tsunami response",
-          "summary": "Newly obtained documents show Macquarie Island's inactive seismic station has lengthened estimated regional earthquake detection from eight to ten minutes. The station lost power after personnel withdrew over bird-flu concerns, reducing the response window for potential Southern Ocean tsunamis affecting Australia's south-east.",
-          "detail": "Geoscience Australia says alerts should still meet the required ten-minute timeframe and hopes to install solar power for automation early next year. This is a newly reported monitoring gap, not a report of a current tsunami threat.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/tsunami-response-time-reduced-macquarie-island-staff-removal/107404714",
-          "published": "22 Nov, 5:45 am",
-          "tag": "Warning-system gap"
-        }
-      ],
-      "afternoon": {
-        "note": "New developments since this morning. Times are Sydney local unless noted.",
-        "checked": "2026-11-22T17:00:37+11:00",
-        "stories": [
-          {
-            "id": "fred-nile-death-announced-20261122-pm",
-            "storyKey": "fred-nile-death-announcement-november-2026",
-            "category": "Sydney & NSW",
-            "title": "Former NSW MP Fred Nile dies aged 92",
-            "summary": "Fred Nile, a prominent and divisive figure in NSW politics for more than four decades, has died aged 92. His family announced his death on Sunday, saying he died peacefully on Saturday.",
-            "detail": "The former Christian Democratic Party leader served in the Legislative Council until 2023. A vocal opponent of same-sex marriage and abortion, he also helped pass legislation expunging historic homosexual convictions and worked with political opponents on protecting First Nations cultural sites.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-11-22/mp-fred-nile-dead-at-92/107413968",
-            "published": "22 Nov, 10:56 am; updated 4:00 pm",
-            "tag": "NSW politics"
-          },
-          {
-            "id": "cop31-latest-draft-electrification-20261122-pm",
-            "storyKey": "cop31-electrification-20261109",
-            "updatesStoryId": "cop31-electrification-20261109-20261122",
-            "category": "Australia & World",
-            "title": "New COP31 draft sets an electrification target but omits fossil fuels",
-            "summary": "A new proposed COP31 agreement would aim to raise electricity's share of final energy use to 35 per cent by 2035, but again contains no explicit mention of fossil fuels. Its release gives countries a fresh text to consider as the summit runs into a second day of overtime.",
-            "detail": "The proposed wording also includes a goal for carbon capture and storage, a technology backed by the oil industry and criticised by some countries. Delegates still need to agree to the text, so it remains a proposal rather than a final deal.",
-            "source": "Associated Press",
-            "url": "https://apnews.com/article/climate-un-turkey-fossil-fuels-global-warming-f6e36c4caf13ec6fed57c9f077cbd067",
-            "published": "22 Nov, 3:01 pm Sydney",
-            "tag": "Material update"
-          }
-        ],
-        "morningChecked": "2026-11-22T08:26:04+11:00"
       }
     }
   ]
