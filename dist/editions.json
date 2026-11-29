@@ -126,7 +126,27 @@
           "published": "28 November 2026, 13:00 UTC report, equivalent to 29 November, 12:00 am AEDT",
           "tag": "World"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local. Election projections may change as counting continues.",
+        "checked": "2026-11-29T16:57:30+11:00",
+        "stories": [
+          {
+            "id": "victoria-election-greens-preston-count-20261129-pm",
+            "storyKey": "victorian-state-election-polling-day-20261128",
+            "updatesStoryId": "victorian-state-election-polling-day-20261128-20261129",
+            "category": "Australia & World",
+            "title": "Greens gain Preston as Victorian opposition remains uncertain",
+            "summary": "The ABC now projects the Greens will take the previously safe Labor seat of Preston, bringing their projected lower house total to seven. The result adds to the prospect that the Greens could finish ahead of Labor and potentially form the opposition, although many seats remain undecided.",
+            "detail": "The electoral commissioner said this afternoon that some two-candidate-preferred counts may need to be rerun using the candidates now most likely to finish in the top two. That is a recalculation of the indicative count, not a formal recount; the final seat totals and opposition are not yet settled.",
+            "source": "ABC News live results",
+            "url": "https://www.abc.net.au/news/2026-11-29/vic-election-results-jess-wilson-liberal-victory-one-nation/107438988",
+            "published": "29 November, 3:57 pm and 1:24 pm AEDT updates",
+            "tag": "Material update"
+          }
+        ],
+        "morningChecked": "2026-11-29T08:28:46+11:00"
+      }
     },
     {
       "date": "2026-11-28",
