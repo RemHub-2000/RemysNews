@@ -1,6 +1,122 @@
 {
   "editions": [
     {
+      "date": "2026-11-30",
+      "label": "Monday, 30 November 2026",
+      "note": "Morning edition. Times are Sydney local unless stated. Categories without noteworthy fresh developments are omitted.",
+      "checked": "2026-11-30T08:24:44+11:00",
+      "stories": [
+        {
+          "id": "powerhouse-parramatta-visitor-numbers-business-impact-nov2026-20261130",
+          "storyKey": "powerhouse-parramatta-visitor-numbers-business-impact-nov2026",
+          "category": "Sydney & NSW",
+          "title": "Powerhouse Parramatta's early crowds are boosting nearby businesses",
+          "summary": "The new Powerhouse recorded 123,498 visits in its first sixteen days, according to museum figures reported this morning by ABC. Nearby restaurants and shops say the extra foot traffic is translating into stronger trade, giving Parramatta an early economic lift from the $915 million project.",
+          "detail": "That is a fresh update on how the museum is performing, rather than another opening announcement, and a nearby option for a day out from Epping. The success with visitors sits alongside unresolved governance concerns: a report released on Friday identified significant procurement weaknesses, and investigations continue.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-30/powerhouse-parramatta-financial-boost-for-local-businesses/107438278",
+          "published": "30 November 2026, 6:32 am AEDT; updated 7:17 am",
+          "tag": "Western Sydney"
+        },
+        {
+          "id": "city-sydney-kerbside-parking-street-tree-canopy-plan-20261129-20261130",
+          "storyKey": "city-sydney-kerbside-parking-street-tree-canopy-plan-20261129",
+          "category": "Sydney & NSW",
+          "title": "Inner Sydney plans to exchange some street parking for shade",
+          "summary": "City of Sydney says roughly 1,500 kerbside parking spaces will be removed or relocated over the next decade to make room for street trees. Consultation is underway on proposals affecting up to 89 spaces by the end of this financial year, as the council pursues 27% canopy cover by 2050.",
+          "detail": "This concerns the City of Sydney council area, not a new parking policy for Epping or Parramatta. It puts a practical trade-off on the table for CBD trips: cooler, more walkable streets versus access for residents, businesses and people who still need to drive.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-29/city-of-sydney-council-digs-up-car-parking-for-street-trees/107430594",
+          "published": "29 November 2026, 9:33 am AEDT",
+          "tag": "City planning"
+        },
+        {
+          "id": "snowy2-john-stone-negligence-case-safety-report-20261130-20261130",
+          "storyKey": "snowy2-john-stone-negligence-case-safety-report-20261130",
+          "category": "Sydney & NSW",
+          "title": "Snowy 2.0 worker's negligence case puts site safety under scrutiny",
+          "summary": "Former mechanic John Stone is suing Snowy 2.0's main contractor after a concrete truck fell from a hoist and narrowly missed him and two colleagues in 2023. In new ABC reporting, he alleges inadequate equipment training and safety procedures; the civil case is next due in the NSW Supreme Court in March 2027.",
+          "detail": "These are allegations, not a court finding of negligence or a new accident. Joint-venture partner Webuild says the project's accident statistics are below the federal safety benchmark and points to substantial training investment, while Snowy Hydro says workforce safety must come first.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-30/former-employee-sues-snowy-hydro-over-workplace-incident/107369102",
+          "published": "30 November 2026, 7:35 am AEDT",
+          "tag": "Workplace safety"
+        },
+        {
+          "id": "tesla-supercharger-waitlist-queue-jumping-warning-20261129-20261130",
+          "storyKey": "tesla-supercharger-waitlist-queue-jumping-warning-20261129",
+          "category": "Tesla",
+          "title": "Tesla warns Supercharger queue-jumpers about possible access restrictions",
+          "summary": "Not a Tesla App reports a new notification warning drivers who skip a Supercharger waitlist that repeated violations could restrict their access to busy sites. The report does not establish how many breaches trigger restrictions or exactly how Tesla would enforce them, so it is not confirmation of a blanket charging ban.",
+          "detail": "Tesla's official support page confirms Waitlist operates only at selected locations and prioritises when drivers join the queue. Its current availability list names US sites and four locations outside the US, none in Australia, so this is an owner-relevant global development, not a confirmed change at your local Model Y charging stops.",
+          "source": "Not a Tesla App; Tesla Support checked",
+          "url": "https://www.notateslaapp.com/news/5105/what-happens-if-you-cut-in-front-of-someone-at-a-supercharger-queue",
+          "published": "29 November 2026",
+          "tag": "Overseas availability"
+        },
+        {
+          "id": "abc-online-sexual-abuse-networks-regulatory-blindspot-20261130-20261130",
+          "storyKey": "abc-online-sexual-abuse-networks-regulatory-blindspot-20261130",
+          "category": "Technology",
+          "title": "New reporting highlights gaps in tackling online abuse networks",
+          "summary": "ABC's reporting this morning examines international online groups that facilitate drug-assisted sexual abuse, with lawyers and researchers warning that the networks fall between domestic-abuse, sexual-violence and online-safety enforcement. Australian Federal Police says it is aware of reports and shares intelligence with international and local partners.",
+          "detail": "The technology issue is how harmful communities adapt to takedowns and evade fragmented regulation, not just whether an individual post gets removed. The article discusses sexual violence; it is new reporting on an ongoing problem, not an announcement that a platform has eliminated the networks or that new protections are already operating.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-30/online-rape-academies-hiding-in-plain-sight/107337218",
+          "published": "30 November 2026, 5:00 am AEDT",
+          "tag": "Online safety"
+        },
+        {
+          "id": "nyrstar-trafigura-multibillion-government-support-request-20261130-20261130",
+          "storyKey": "nyrstar-trafigura-multibillion-government-support-request-20261130",
+          "category": "Australia & World",
+          "title": "Nyrstar seeks billions in support as its existing funding deal expires",
+          "summary": "South Australia's Treasurer says Nyrstar's owner is seeking multiple billions of dollars to expand and subsidise its Australian smelters, with the current funding agreement ending today. Around 1,350 people work at the Port Pirie and Hobart operations, and negotiations with federal and state governments remain unresolved.",
+          "detail": "This is a request under negotiation, not an approved new bailout or an announcement that the plants have closed. The wider significance is whether Australia will pay to preserve domestic metals processing and develop critical-minerals capacity, a question already facing other industrial sites including Tomago in NSW.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-30/smelter-owner-nyrstar-asks-for-billions-in-funding/107436926",
+          "published": "30 November 2026, 5:57 am AEDT",
+          "tag": "Australian industry"
+        },
+        {
+          "id": "spain-snap-election-pp-vox-count-20261129-20261130",
+          "storyKey": "spain-snap-election-pp-vox-count-20261129",
+          "category": "Australia & World",
+          "title": "Spain's early count points towards a possible PP and Vox majority",
+          "summary": "With 26.3% of votes counted in Reuters' latest report, Spain's centre-right People's Party was projected to win 133 seats and far-right Vox 48, together above the 176 needed for a parliamentary majority. The ruling Socialists were projected on 114 seats.",
+          "detail": "These are early counting projections, not a final result or a coalition agreement. A PP-Vox government would bring the far right into Spain's national government for the first time since democracy was restored, making the negotiations significant beyond Spain.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
+          "published": "29 November 2026; counting update checked on 30 November Sydney time",
+          "tag": "Developing election"
+        },
+        {
+          "id": "israel-netanyahu-eisenkot-unity-talks-no-agreement-20261129-20261130",
+          "storyKey": "israel-netanyahu-eisenkot-unity-talks-no-agreement-20261129",
+          "category": "Australia & World",
+          "title": "Israeli power-sharing talks end without an agreement",
+          "summary": "Benjamin Netanyahu and Gadi Eisenkot met for two hours on Sunday but did not agree on a unity government, following Netanyahu's proposal to rotate the prime ministership with Eisenkot going first. Eisenkot's spokesperson confirmed reporting that he remains committed to his opposition partners.",
+          "detail": "Eisenkot has until 6 December to form a government, with a possible fourteen-day extension, so the political outcome is still open. The immediate development is the lack of a breakthrough in coalition talks, not a completed transfer of power or a new government already in place.",
+          "source": "ABC News / Reuters",
+          "url": "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948",
+          "published": "30 November 2026, 6:14 am AEDT",
+          "tag": "World"
+        },
+        {
+          "id": "saudi-yemen-houthi-peace-roadmap-port-threats-20261129-20261130",
+          "storyKey": "saudi-yemen-houthi-peace-roadmap-port-threats-20261129",
+          "category": "Australia & World",
+          "title": "Yemen peace rhetoric comes alongside fresh threats to Red Sea ports",
+          "summary": "The Saudi-led coalition says it would end the Yemen war if the Houthis accepted a UN-backed roadmap, while pledging to maintain military pressure until then. The Houthis threatened Saudi Red Sea ports on Sunday in response to what they said was a Saudi attack on a fuel terminal in western Yemen.",
+          "detail": "The important distinction is between a conditional peace offer and an agreed ceasefire: there is no confirmed settlement here. With fighting approaching Aden and threats aimed at economic infrastructure, the immediate risk remains further escalation and disruption around a major shipping corridor.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-29/saudi-coalition-says-war-could-end-tomorrow/107440420",
+          "published": "29 November 2026, 11:32 pm AEDT",
+          "tag": "World"
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "label": "Sunday, 29 November 2026",
       "note": "Morning edition. Times are Sydney local unless stated. Election results replace yesterday's previews; no older launch roundups or repeated storm notices.",
@@ -991,165 +1107,6 @@
           }
         ],
         "morningChecked": "2026-11-24T08:28:30+11:00"
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "label": "Monday, 23 November 2026",
-      "note": "Times are Sydney local unless noted. Material updates, proposals and availability limits are labelled. Categories without noteworthy new stories are omitted.",
-      "checked": "2026-11-23T08:28:17+11:00",
-      "stories": [
-        {
-          "id": "sydney-auburn-fire-ant-nest-november-2026-20261123",
-          "storyKey": "sydney-auburn-fire-ant-nest-november-2026",
-          "category": "Sydney & NSW",
-          "title": "Fire-ant nest found in Auburn, outside the existing control zone",
-          "summary": "A red imported fire-ant nest has been treated in Auburn after a resident reported it over the weekend. Authorities say it sits more than six kilometres from September's Enfield detection and could be around a year old, making this a separate and concerning discovery.",
-          "detail": "Properties within 500 metres will be inspected, with monitoring across a two-kilometre radius and detection dogs to follow. For western and inner-west Sydney residents, the useful action is to report suspicious nests through the Biosecurity Helpline on 1800 680 244; the report does not identify an Epping outbreak.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/red-imported-fire-ants-found-western-sydney/107415336",
-          "published": "23 Nov, 7:18 am; updated 8:03 am",
-          "tag": "Auburn biosecurity"
-        },
-        {
-          "id": "nsw-rental-bond-investment-taskforce-funding-proposal-2026-20261123",
-          "storyKey": "nsw-rental-bond-investment-taskforce-funding-proposal-2026",
-          "category": "Sydney & NSW",
-          "title": "Tenants' Union wants rental-bond returns to fund stronger enforcement",
-          "summary": "The NSW Tenants' Union argues that better investment of the state's $2.3 billion rental-bond pool could generate up to $200 million a year to support rental enforcement. That is the union's estimate and funding proposal, not an adopted government policy or a guaranteed return.",
-          "detail": "The rental commissioner says bond-account funding already supports advocacy, NCAT and regulation, while complaints rose to 10,745 in 2025/26. For renters and landlords, the immediate point is the debate over enforcement resources, not a new bond payment, refund entitlement or change to tenancy rules.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/more-funding-needed-to-equip-nsw-rental-taskforce-says-union/106973144",
-          "published": "23 Nov, 6:35 am",
-          "tag": "Funding proposal"
-        },
-        {
-          "id": "tesla-fsd-v15-december-holiday-wide-release-announcement-20261123",
-          "storyKey": "tesla-fsd-v15-december-holiday-wide-release-announcement",
-          "category": "Tesla",
-          "title": "FSD v15 is reaching cars, with Reality View, but the rollout is narrow",
-          "summary": "The material change since yesterday's December-release promise is an actual rollout of FSD v15.0.1 in software 2026.38.6.11. Not a Tesla App reports that initial availability appears limited to redesigned Model Y vehicles in the US and Canada, rather than a broad release to every owner.",
-          "detail": "Release notes add the AI-generated Reality View, revised route and parking selection, and improved detection of potholes and other hazards. Tesla's claimed 25-fold improvement concerns its critical-intervention measure, not independently demonstrated crash reduction; Australian availability and eligibility for your Model Y are not confirmed, and Tesla's Australian guidance still requires active driver supervision.",
-          "source": "Not a Tesla App; Tesla Australia support",
-          "url": "https://www.notateslaapp.com/news/5065/tesla-fsd-v15-rolls-out-with-incredible-new-reality-view-and-25x-better-safety-video",
-          "published": "22 Nov (publisher date); new rollout reporting",
-          "tag": "Material update; limited rollout"
-        },
-        {
-          "id": "australia-digital-duty-care-small-business-exemption-nov2026-20261123",
-          "storyKey": "australia-digital-duty-care-small-business-exemption-nov2026",
-          "category": "Technology",
-          "title": "Small-business websites will be exempt from the proposed digital duty of care",
-          "summary": "Communications Minister Anika Wells says low-risk small-business websites, such as those of cafés and bookkeepers, will be exempt from the proposed digital duty of care. The clarification follows business concerns about uncertainty over who would be covered.",
-          "detail": "The Greens are negotiating amendments, including individuals' ability to take tech companies to court, so the bill is not yet settled. For customer-engagement conversations, this is a scope clarification to watch, not a blanket exemption for every app, AI chatbot or service operated by a small company.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/federal-politics-live-blog-parliament-nov-23/107415266",
-          "published": "23 Nov, 6:45 am live update",
-          "tag": "Proposed legislation"
-        },
-        {
-          "id": "cop31-electrification-20261109-20261123",
-          "storyKey": "cop31-electrification-20261109",
-          "category": "Australia & World",
-          "title": "COP31 ends without its main deal after countries reject the final draft",
-          "summary": "The climate summit has now ended without agreement on its main pact, moving beyond yesterday afternoon's disputed draft. Australia and Türkiye, the joint presidencies, confirmed they would not offer another version after countries rejected a text that omitted fossil fuels.",
-          "detail": "The EU called it too weak, while developing countries objected to inadequate clarity on adaptation finance. This is a significant failure to agree new action after talks ran 44 hours beyond their scheduled finish, but it does not cancel countries' obligations from previous UN climate agreements.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/cop31-talks-break-down-in-longest-ever-un-climate-debate/107414772",
-          "published": "23 Nov, 12:43 am; updated 5:34 am",
-          "tag": "Material update"
-        },
-        {
-          "id": "australia-pbs-25-dollar-freeze-extension-2030-proposal-20261123",
-          "storyKey": "australia-pbs-25-dollar-freeze-extension-2030-proposal",
-          "category": "Australia & World",
-          "title": "Government proposes keeping the $25 PBS medicines freeze until 2030",
-          "summary": "Anthony Albanese announced this morning that the government will move to extend the $25 PBS medicines price freeze until 2030. He said legislation would be introduced to parliament today, making this a new cost-of-living proposal rather than a measure already passed.",
-          "detail": "Health Minister Mark Butler linked the extension to patients having to choose between medicines and other household expenses, and the Pharmacy Guild welcomed it. The next step is the bill and its passage through parliament; today's announcement alone does not establish that all of its terms are law.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/federal-politics-live-blog-parliament-nov-23/107415266",
-          "published": "23 Nov, 8:17 am live update",
-          "tag": "Announced; legislation to follow"
-        },
-        {
-          "id": "west-bank-village-arson-eisenkot-condemnation-nov2026-20261123",
-          "storyKey": "west-bank-village-arson-eisenkot-condemnation-nov2026",
-          "category": "Australia & World",
-          "title": "West Bank arson attacks draw a sharp condemnation from Eisenkot",
-          "summary": "Israeli settlers set fire to vehicles and homes in Palestinian villages early on Sunday local time, with twelve vehicles reportedly burned across at least five villages. ABC obtained residents' footage from Kafr Malik and spoke to a resident who described families rushing to extinguish the fires.",
-          "detail": "Gadi Eisenkot, the politician trying to form Israel's next government, described the attacks as Jewish terrorism and called for arrests and severe sanctions. This is a fresh violence-and-accountability story, separate from yesterday's coalition-talks invitation; the report does not establish that the perpetrators have been arrested.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/israel-gadi-eisenkot-west-bank-arson-attacks/107415280",
-          "published": "23 Nov, 7:37 am",
-          "tag": "West Bank"
-        },
-        {
-          "id": "timor-leste-greater-sunrise-russia-china-interest-2026-20261123",
-          "storyKey": "timor-leste-greater-sunrise-russia-china-interest-2026",
-          "category": "Australia & World",
-          "title": "Timor-Leste claims Chinese and Russian interest in Greater Sunrise",
-          "summary": "Timor-Leste's petroleum minister says unnamed companies, including some from China and Russia, have approached the government about Greater Sunrise after Woodside's exit. These are claims of interest, not signed investment commitments or a confirmed rescue of the oil and gas project north of Darwin.",
-          "detail": "The unresolved commercial problem is Timor-Leste's insistence on processing gas domestically rather than using existing Darwin infrastructure. Analysts quoted by ABC question the economics and warn that accepting strategically motivated finance could compromise economic independence, making this relevant to Australia's near neighbourhood as well as energy policy.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/greater-sunrise-timor-leste-russia-china-oil-gas/107383394",
-          "published": "23 Nov, 5:47 am; updated 7:31 am",
-          "tag": "Investment interest, not a deal"
-        },
-        {
-          "id": "lowy-asia-power-index-2026-us-china-gap-20261123",
-          "storyKey": "lowy-asia-power-index-2026-us-china-gap",
-          "category": "Australia & World",
-          "title": "Lowy's new Asia index finds the US-China power gap narrowing",
-          "summary": "The Lowy Institute's 2026 Asia Power Index finds US influence has declined while China has gained ground, although Washington still ranks as the region's dominant power. It puts their military-capability gap at its narrowest recorded level and Australia sixth overall, down one place.",
-          "detail": "The authors attribute much of the narrowing to US policy choices and the diversion of resources towards the Middle East, rather than a sudden Chinese leap. Treat this as a research institute's comparative assessment, not proof of an inevitable change in regional leadership or a new government policy.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-22/us-loses-influence-in-asia-as-china-gains-in-lowy-power-index/107411514",
-          "published": "22 Nov, 10:32 pm",
-          "tag": "New research"
-        }
-      ],
-      "afternoon": {
-        "note": "New developments since this morning. Times are Sydney local unless noted.",
-        "checked": "2026-11-23T17:04:48+11:00",
-        "stories": [
-          {
-            "id": "sydney-opera-house-access-concerns-20261123-pm",
-            "storyKey": "sydney-opera-house-accessible-dropoff-changes-2026",
-            "category": "Sydney & NSW",
-            "title": "Opera House access changes prompt safety concerns",
-            "summary": "Some patrons and staff have raised concerns about Sydney Opera House's changed accessible drop-off, which now uses the Macquarie Street Gatehouse and buggies to reach the building. Visitors told ABC the transfer can be difficult for people with limited mobility.",
-            "detail": "The arts workers' union says two incidents caused injuries to staff and a patron. The Opera House says the change avoids a working loading dock and that two of its three enclosed buggies have wheelchair ramps.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-11-23/sydney-opera-house-disabled-access-changes-unsafe/107415688",
-            "published": "23 Nov, 1:27 pm",
-            "tag": "Accessibility"
-          },
-          {
-            "id": "fred-nile-state-funeral-decision-20261123-pm",
-            "storyKey": "fred-nile-death-announcement-november-2026",
-            "category": "Sydney & NSW",
-            "title": "Minns rules out a state funeral for Fred Nile",
-            "summary": "NSW Premier Chris Minns says there will be no state funeral for former MP Fred Nile. Sydney MP Alex Greenwich withdrew his earlier call for a state service and apologised after criticism from the LGBTQ+ community.",
-            "detail": "Greenwich said Nile's later work with him on LGBTQ+ reforms did not erase the hurt caused by his earlier campaigns. Minns said state funerals were reserved for rare circumstances.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-11-23/nsw-fred-nile-state-funeral-ruled-out-alex-greenwich-apologises/107416658",
-            "published": "23 Nov, 3:06 pm; updated 3:18 pm",
-            "tag": "Material update"
-          },
-          {
-            "id": "qld-lnp-news-instagram-authorization-20261123-pm",
-            "storyKey": "queensland-breaking-news-instagram-lnp-disclosure-2026",
-            "category": "Technology",
-            "title": "Queensland news-style Instagram account discloses LNP link",
-            "summary": "An Instagram account called Queensland Breaking News added a disclosure that it was authorised by the Liberal National Party after ABC asked questions about it. The LNP confirmed it uses the page to share information about its government's work.",
-            "detail": "The account had been posting government announcements under a news-style name. Queensland requires authorisation of election material in the 12 months before a state election, so the disclosure is not currently a legal requirement.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-11-23/lnp-social-media-account-authorisation-added-after-questions/107411074",
-            "published": "23 Nov, 2:06 pm",
-            "tag": "Media transparency"
-          }
-        ],
-        "morningChecked": "2026-11-23T08:28:17+11:00"
       }
     }
   ]
