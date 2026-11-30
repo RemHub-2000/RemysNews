@@ -114,7 +114,39 @@
           "published": "29 November 2026, 11:32 pm AEDT",
           "tag": "World"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-11-30T17:03:56+11:00",
+        "stories": [
+          {
+            "id": "spain-sanchez-concedes-20261130-pm",
+            "storyKey": "spain-snap-election-pp-vox-count-20261129",
+            "updatesStoryId": "spain-snap-election-pp-vox-count-20261129-20261130",
+            "category": "Australia & World",
+            "title": "Spain's Sánchez concedes as right-wing bloc secures majority",
+            "summary": "Prime Minister Pedro Sánchez has conceded defeat, with a much later count showing the People's Party and Vox together above the parliamentary majority threshold. That moves the result beyond the early projection in this morning's briefing.",
+            "detail": "The People's Party will still need to negotiate how to secure Vox's support. A deal has not been confirmed, and whether Vox will join the government remains open; its entry would bring the far right into Spain's national government for the first time since the Franco dictatorship.",
+            "source": "ABC News, with Reuters",
+            "url": "https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054",
+            "published": "30 November, 12:50 pm AEDT update",
+            "tag": "Material update"
+          },
+          {
+            "id": "north-korea-kim-state-visit-china-20261130-pm",
+            "storyKey": "north-korea-kim-state-visit-china-announcement-20261130",
+            "category": "Australia & World",
+            "title": "China announces state visit by North Korean leader Kim Jong Un",
+            "summary": "China says Kim Jong Un will make a state visit at President Xi Jinping's invitation. Neither country's state media has announced a date, so the visit remains planned rather than completed.",
+            "detail": "The announcement comes as Pyongyang has been strengthening ties with both Beijing and Moscow. The Associated Press reports that this is the first time China has described a Kim visit as a state visit; what the leaders will discuss has not been officially disclosed.",
+            "source": "Associated Press, checked against Xinhua",
+            "url": "https://apnews.com/article/d9b01e30b718a21fc57fc0971faea288",
+            "published": "30 November, 12:23 pm AEDT (1:23 am UTC)",
+            "tag": "World"
+          }
+        ],
+        "morningChecked": "2026-11-30T08:24:44+11:00"
+      }
     },
     {
       "date": "2026-11-29",
