@@ -1,6 +1,134 @@
 {
   "editions": [
     {
+      "date": "2026-12-01",
+      "label": "Tuesday, 1 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-01T08:21:46+11:00",
+      "stories": [
+        {
+          "id": "kemps-creek-mamre-road-12gw-data-centre-community-objections-20261201-20261201",
+          "storyKey": "kemps-creek-mamre-road-12gw-data-centre-community-objections-20261201",
+          "category": "Sydney & NSW",
+          "title": "Western Sydney residents push back against a proposed mega data centre",
+          "summary": "Residents are opposing a proposed 1.2-gigawatt data centre on Mamre Road at Kemps Creek, with concerns about noise, pollution and its proximity to homes, schools and aged care. ABC's new reporting places the project within a wider expansion of data-centre proposals across Western Sydney.",
+          "detail": "This remains a proposal, not an operating facility or a confirmed impact on Epping's electricity supply. The local significance is where the infrastructure behind AI and cloud services gets built, and how planning decisions balance investment with nearby communities' needs.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-01/western-sydney-caught-up-in-data-centre-boom/107435452",
+          "published": "1 December 2026, 6:38 am AEDT; updated 7:27 am",
+          "tag": "Western Sydney"
+        },
+        {
+          "id": "riverwood-royal-national-park-three-deaths-investigation-20261130-20261201",
+          "storyKey": "riverwood-royal-national-park-three-deaths-investigation-20261130",
+          "category": "Sydney & NSW",
+          "title": "Police investigate the deaths of a woman and two children in Sydney",
+          "summary": "A woman was found in the water near Wedding Cake Rock on Monday, and subsequent police inquiries led officers to a Riverwood unit where a girl and boy were found dead. Police say detectives are not looking for anyone else in connection with the matter.",
+          "detail": "Formal identification and the circumstances of the deaths have not been established publicly in the report. A vehicle has been seized and a report will be prepared for the coroner, so speculation about causes or responsibility would be premature.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-01/nsw-police-investigate-women-children-deaths-in-sydney/107445188",
+          "published": "1 December 2026, 5:41 am AEDT; updated 6:29 am",
+          "tag": "Sydney"
+        },
+        {
+          "id": "apple-product-red-homepod-mini-airpods-max-december-2026-report-20261201",
+          "storyKey": "apple-product-red-homepod-mini-airpods-max-december-2026-report",
+          "category": "Apple",
+          "title": "Apple's new (RED) range is official, with Australian prices confirmed",
+          "summary": "The rumoured range has become a confirmed launch: Apple has announced (RED) versions and bundles across HomePod mini 2, Apple Watch Series 12, AirTag, AirPods Pro 3 and AirPods Max 2. Apple's Australian announcement lists the red HomePod mini 2 at A$229 and AirPods Max 2 at A$999, with retail availability from today.",
+          "detail": "These are new finishes and bundles, not a fresh generation of every product, and the Watch, AirTag and AirPods Pro packages include distinctive red accessories. Importantly, Apple still describes Siri AI on HomePod mini 2 as a future software update, including in Australia, so buying the new colour does not make that feature available now.",
+          "source": "9to5Mac; Apple Australia pricing checked",
+          "url": "https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more/",
+          "published": "30 November 2026, 5:19 am PST, equivalent to 1 December, 12:19 am AEDT; Australian announcement dated 1 December",
+          "tag": "Confirmed launch"
+        },
+        {
+          "id": "ultramob-mysupport-ios-app-store-spyware-disclosure-20261130-20261201",
+          "storyKey": "ultramob-mysupport-ios-app-store-spyware-disclosure-20261130",
+          "category": "Apple",
+          "title": "Apple removes a diagnostics app after researchers uncover spyware",
+          "summary": "Apple has removed MySupport from the App Store after researchers identified it as a surveillance app disguised as a phone-testing and support tool. Osservatorio Nessuno's research describes how an activation code and Shortcut armed its hidden capabilities, while apparently helpful features solicited access to sensitive data.",
+          "detail": "This is a specific app investigation, not evidence that all iPhones are compromised or that Australian users were targeted. If you have installed MySupport, review it and its permissions; more broadly, treat unexpected requests to install support apps, redeem activation codes or run supplied Shortcuts cautiously, even when an app came from the App Store.",
+          "source": "9to5Mac; Osservatorio Nessuno research checked",
+          "url": "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/",
+          "published": "30 November 2026, 12:45 pm PST, equivalent to 1 December, 7:45 am AEDT",
+          "tag": "Security"
+        },
+        {
+          "id": "tesla-spacex-merger-year-end-negotiating-committees-2026-20261201",
+          "storyKey": "tesla-spacex-merger-year-end-negotiating-committees-2026",
+          "category": "Tesla",
+          "title": "New merger reporting puts the Tesla-SpaceX share exchange in focus",
+          "summary": "A new Wall Street Journal report, corroborated in accessible Electrek coverage, describes negotiations for an all-stock Tesla-SpaceX merger, with the exchange ratio still unresolved. The material addition to last week's committee-and-deadline story is the proposed structure and bargaining over what Tesla shareholders would receive, not simply another year-end target.",
+          "detail": "No agreement has been signed or announced, and reported expectations of a shareholder premium are not agreed terms. There is no confirmed change to Australian vehicle servicing, Model Y features or warranties; any effect on future investment priorities remains a potential consequence, not an ownership benefit available today.",
+          "source": "Electrek, reporting on The Wall Street Journal",
+          "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/",
+          "published": "30 November 2026, 6:42 am PST, equivalent to 1 December, 1:42 am AEDT; original WSJ report published 29 November, 21:38 UTC",
+          "tag": "Material update, reported terms"
+        },
+        {
+          "id": "cursor-grok-build-rebrand-agents-window-open-beta-20261130-20261201",
+          "storyKey": "cursor-grok-build-rebrand-agents-window-open-beta-20261130",
+          "category": "AI",
+          "title": "Cursor becomes Grok Build, with a new agent interface in open beta",
+          "summary": "SpaceX has renamed Cursor to Grok Build and released a rewritten Agents Window in open beta, with wider rollout planned over the coming weeks. The official announcement says existing IDE features and sessions carry over, while the terminal product gains third-party models, persistent memory and the ability to resume other coding-agent sessions.",
+          "detail": "The claimed threefold responsiveness improvement is the company's figure, not an independent benchmark, and the announcement does not separately confirm Australian account-level beta access. My suggested work trial: use dummy meeting notes to build a reusable customer-follow-up formatter, keep sending disabled, and review the output and code before using real customer information.",
+          "source": "Grok official announcement",
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "published": "30 November 2026; official release announcement",
+          "tag": "Open beta"
+        },
+        {
+          "id": "queensland-western-downs-anthropic-data-centre-60-day-pause-20261201-20261201",
+          "storyKey": "queensland-western-downs-anthropic-data-centre-60-day-pause-20261201",
+          "category": "Technology",
+          "title": "Queensland pauses the Anthropic-backed Western Downs data-centre decision",
+          "summary": "Queensland's Deputy Premier has ordered a sixty-day delay to the council decision on a proposed A$32 billion data centre near Dalby. He cited the scale of the Western Downs Digital Park and its demand for power and water; developer Zerra DC and Anthropic say they support the pause.",
+          "detail": "This is a delay to consideration of a development application, not cancellation of an operating data centre or an announced interruption to Claude. It is a separate project from the Kemps Creek proposal and illustrates the practical constraints facing Australia's AI-infrastructure ambitions.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382",
+          "published": "1 December 2026, 7:28 am AEDT",
+          "tag": "Australian technology"
+        },
+        {
+          "id": "australia-cotality-november-2026-home-value-index-20261201",
+          "storyKey": "australia-cotality-november-2026-home-value-index",
+          "category": "Australia & World",
+          "title": "New November figures show a deeper national housing downturn",
+          "summary": "Cotality's newly reported November index shows national property values fell 1.7% during the month and 8.5% from April's peak, the largest downturn in its records since the mid-1980s. Sydney fell 2% in November and 5.2% over the quarter, making this a substantive new data release rather than a repeat of Sunday's regional NSW report.",
+          "detail": "The figures show falling transaction prices, not that housing has automatically become affordable: borrowing costs and household finances still matter. Cotality's expectation of another 5% to 9% decline is a forecast, not a settled outcome or a prediction for an individual property.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194",
+          "published": "1 December 2026, 12:01 am AEDT",
+          "tag": "New economic data"
+        },
+        {
+          "id": "gaza-international-stabilization-force-limited-deployment-20261130-20261201",
+          "storyKey": "gaza-international-stabilization-force-limited-deployment-20261130",
+          "category": "Australia & World",
+          "title": "Gaza peacekeepers could arrive in January, but deployment details remain open",
+          "summary": "Reuters reports that foreign peacekeepers could enter Gaza as soon as January after Israel approved a limited initial deployment. The proposed force would begin with security at designated locations and routes, according to an official involved in the plans.",
+          "detail": "The timing comes from sources, not a final deployment announcement, and discussions remain unfinished. Continued attacks and unresolved disarmament make this a tentative step in the ceasefire process, not confirmation that peacekeeping forces are already present or that the conflict has ended.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/",
+          "published": "30 November 2026, 11:42 am UTC, equivalent to 30 November, 10:42 pm AEDT",
+          "tag": "Developing"
+        },
+        {
+          "id": "estonia-russia-road-border-closure-sabotage-20261201-20261201",
+          "storyKey": "estonia-russia-road-border-closure-sabotage-20261201",
+          "category": "Australia & World",
+          "title": "Estonia closes its road border with Russia after alleged sabotage",
+          "summary": "Estonia has shut all five road crossings with Russia for at least six months after suspected sabotage against defence companies, including an attempted arson attack on a drone factory. Estonian authorities link the incidents to Russia, which denies involvement.",
+          "detail": "Freight rail remains open, so this is not a complete halt to every cross-border connection. The move is a significant escalation in a NATO member's response to alleged hybrid attacks, and another restriction on travel between Russia and the European Union.",
+          "source": "ABC News / AFP",
+          "url": "https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528",
+          "published": "1 December 2026, 5:06 am AEDT",
+          "tag": "World"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "label": "Monday, 30 November 2026",
       "note": "Morning edition. Times are Sydney local unless stated. Categories without noteworthy fresh developments are omitted.",
@@ -980,165 +1108,6 @@
           }
         ],
         "morningChecked": "2026-11-25T08:24:52+11:00"
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "label": "Tuesday, 24 November 2026",
-      "note": "Times are Sydney local unless noted. Rumours, future targets and availability limits are labelled.",
-      "checked": "2026-11-24T08:28:30+11:00",
-      "stories": [
-        {
-          "id": "nsw-child-family-violence-reports-2025-26-advocate-report-20261124",
-          "storyKey": "nsw-child-family-violence-reports-2025-26-advocate-report",
-          "category": "Sydney & NSW",
-          "title": "NSW report exposes a major gap in support for children facing family violence",
-          "summary": "New ABC reporting examines more than 91,000 child-protection reports relating to domestic and family violence in NSW in 2025/26. The state's children's advocate says about 66,000 were assessed as involving risk of significant harm, but around 48,000 of those were closed because no caseworker capacity was available.",
-          "detail": "These are reports, not 91,000 individual children, since one child may be reported more than once. The advocate's report, tabled on Friday, makes nine recommendations including specialist youth services and better coordination; today's story highlights the scale of the response gap rather than announcing those reforms have been implemented.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-24/91000-child-protection-reports-domestic-violence-nsw-in-a-year/107404086",
-          "published": "24 Nov, 6:32 am; updated 7:32 am",
-          "tag": "New reporting"
-        },
-        {
-          "id": "australia-rental-affordability-index-november-2026-20261124",
-          "storyKey": "australia-rental-affordability-index-november-2026",
-          "category": "Sydney & NSW",
-          "title": "New rental analysis shows how Sydney's averages conceal much harsher outcomes",
-          "summary": "Fresh SGS Economics and Planning analysis places Sydney among Australia's least affordable rental markets and finds the squeeze extending beyond the lowest-income groups. In Sydney, median rent represents about 84% of a single pensioner's income, while a typical single person on benefits would need more than their entire income.",
-          "detail": "The index compares median rents with different household incomes, so these are modelled affordability measures, not what every household actually pays. Canberra is the strongest capital-city market on the average measure, but even there lower-income renters remain under pressure; this is distinct from yesterday's proposal about investing NSW rental bonds.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-24/rental-affordability-remains-at-crisis-levels-across-australia/107379494",
-          "published": "24 Nov, 12:33 am",
-          "tag": "New affordability data"
-        },
-        {
-          "id": "hunter-bus-crash-parker-managers-safety-breach-fines-2026-20261124",
-          "storyKey": "hunter-bus-crash-parker-managers-safety-breach-fines-2026",
-          "category": "Sydney & NSW",
-          "title": "Former bus managers convicted over safety failures before the Hunter crash",
-          "summary": "Rodney and Katie Parker, former Linq Buslines managers, have each been convicted and fined $7,000 after pleading guilty to heavy-vehicle safety offences. The prosecution concerns failures before the 2023 Hunter wedding-bus crash that killed ten people.",
-          "detail": "The court heard Katie Parker had been told about driver Brett Button's opioid use months before the crash but had not made further enquiries. These are new management-level convictions, separate from Button's existing prison sentence; the judge reduced the fines because of guilty pleas and limited ability to pay.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-23/bus-managers-fined-over-deadly-hunter-bus-crash/107404110",
-          "published": "23 Nov, 6:35 pm",
-          "tag": "Court outcome"
-        },
-        {
-          "id": "apple-product-red-homepod-mini-airpods-max-december-2026-report-20261124",
-          "storyKey": "apple-product-red-homepod-mini-airpods-max-december-2026-report",
-          "category": "Apple",
-          "title": "Report: Product(RED) HomePod mini and AirPods Max versions could arrive next week",
-          "summary": "9to5Mac, citing Bloomberg, reports that Apple plans Product(RED) versions of HomePod mini 2 and AirPods Max 2 around 1 December. The suggested finishes include red speaker mesh and silver headphones with a red Digital Crown.",
-          "detail": "This remains a report, not an Apple announcement, with Australian pricing and availability unconfirmed. Published at 11:28 am Pacific on Monday, it falls at 6:28 am Tuesday in Sydney, inside this edition's 24-hour window.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/11/23/apple-releasing-productred-homepod-mini-and-airpods-max-per-report/",
-          "published": "24 Nov, 6:28 am Sydney (23 Nov, 11:28 am PST)",
-          "tag": "Rumour"
-        },
-        {
-          "id": "tesla-ai45-memory-revision-mid-2027-production-20261124",
-          "storyKey": "tesla-ai45-memory-revision-mid-2027-production",
-          "category": "Tesla",
-          "title": "Tesla scales back the planned memory increase for its next vehicle computer",
-          "summary": "Not a Tesla App reports Musk has revised AI4.5's planned memory from 64GB to 48GB in total, still above AI4's 32GB, citing rising memory costs and bandwidth limits. The upgraded computer is targeted for production around mid-2027, rather than being available now.",
-          "detail": "The report also says Musk continues to position AI5 for Optimus while vehicles use AI4 and AI4.5. For your Model Y, this is a future hardware direction, not a software upgrade: Tesla has not announced a retrofit option or confirmed Australian vehicle availability.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5066/tesla-confirms-its-next-gen-fsd-computer-ai45-will-now-include-less-ram-than-planned",
-          "published": "23 Nov (publisher date)",
-          "tag": "Future hardware"
-        },
-        {
-          "id": "tesla-starlink-vehicle-integration-late-2027-target-20261124",
-          "storyKey": "tesla-starlink-vehicle-integration-late-2027-target",
-          "category": "Tesla",
-          "title": "Musk gives a tentative late-2027 target for wider Tesla Starlink integration",
-          "summary": "Musk says he hopes Starlink can be integrated across Tesla's vehicle range towards the end of 2027, according to Not a Tesla App. The fresh development is a timeline for expansion beyond Cybercab, not confirmation that existing consumer vehicles have received satellite internet.",
-          "detail": "Satellite backup could eventually help connectivity where mobile coverage is weak, although that is a potential benefit, not a confirmed Australian service. There is no announced retrofit, price or eligibility for your Model Y, and this should not be confused with a change to today's Premium Connectivity subscription.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5067/tesla-is-looking-to-add-starlink-to-its-vehicles-next-year",
-          "published": "23 Nov (publisher date)",
-          "tag": "Tentative target, not released"
-        },
-        {
-          "id": "google-gemini-api-native-file-slicing-office-upload-release-20261124",
-          "storyKey": "google-gemini-api-native-file-slicing-office-upload-release",
-          "category": "AI",
-          "title": "Gemini's API can now inspect selected slides, cells and recording segments",
-          "summary": "Google has launched native file slicing across Gemini 4 models, alongside uploads for Office and OpenDocument files. Developers can upload a file once, then request particular pages, spreadsheet ranges or media segments, with tokens billed for the material inspected rather than automatically processing the whole file.",
-          "detail": "Suggested work experiment: skim an approved EBR deck's text, identify the relevant results slide, then inspect just that slide's chart and footnotes before drafting a meeting brief. This is an API capability, not a new button in the consumer Gemini app; Google lists Australia as supported for the Gemini API and AI Studio, while existing file limits and account requirements still apply.",
-          "source": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
-          "published": "23 Nov (Google publication date)",
-          "tag": "Released; developer workflow"
-        },
-        {
-          "id": "nvidia-jensen-huang-resignation-kress-interim-20261124",
-          "storyKey": "nvidia-jensen-huang-resignation-kress-interim",
-          "category": "Technology",
-          "title": "Nvidia reverses course and reinstates Jensen Huang as CEO",
-          "summary": "Nvidia has reinstated Jensen Huang with immediate effect, reversing the board's recent statement that he would not return. The company says the decision was unanimous and followed input from senior US officials, making this a substantial leadership change at the centre of the AI supply chain.",
-          "detail": "The board says it is satisfied about his ability to lead and sees no national-security risk in his return. Those are the board's conclusions, not a blanket resolution of every issue: ABC reports investigations into the company's conduct are continuing, so the reinstatement should not be read as closing the wider Nvidia story.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-24/nvidia-ceo-jensen-huang-reinstated/107419102",
-          "published": "24 Nov, 1:12 am; updated 7:53 am",
-          "tag": "Material leadership update"
-        },
-        {
-          "id": "ukraine-russian-vessels-benghazi-libya-strike-20261122-20261124",
-          "storyKey": "ukraine-russian-vessels-benghazi-libya-strike-20261122",
-          "category": "Australia & World",
-          "title": "Ukraine claims a Russian warship sinking in Libya, widening the conflict's reach",
-          "summary": "Volodymyr Zelenskyy says Ukrainian naval drones sank the Russian corvette Merkury and damaged a military-linked cargo ship near Benghazi on Sunday. The acknowledgement brings Ukraine's operations into the open in Libya, well beyond the usual Black Sea theatre.",
-          "detail": "Libyan officials described serious damage and reported wounded Libyan and Russian nationals; Russian officials made no immediate comment on the Ukrainian account. The UN mission has called for an independent investigation and warned against Libya becoming a battleground for foreign conflicts.",
-          "source": "ABC News / AP, AFP, Reuters",
-          "url": "https://www.abc.net.au/news/2026-11-23/zelensky-says-ukraine-struck-russian-ship-near-libya/107418718",
-          "published": "23 Nov, 9:21 pm; updated 24 Nov, 1:37 am",
-          "tag": "Ukraine war"
-        },
-        {
-          "id": "ukraine-dymer-rescue-death-toll-november-2026-20261124",
-          "storyKey": "ukraine-dymer-rescue-death-toll-november-2026",
-          "category": "Australia & World",
-          "title": "Rescuers find survivors as the Dymer strike death toll reaches eleven",
-          "summary": "Ukrainian officials say a seven-year-old boy and a 79-year-old woman were pulled alive from the rubble after Sunday's Russian strike on an apartment building in Dymer, near Kyiv. By Monday, the reported death toll had reached eleven, with two people's fate still unknown.",
-          "detail": "Search work was repeatedly interrupted by further attack threats. Zelenskyy renewed calls for tighter sanctions and export controls on the foreign components used in Russian drones.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/russian-attack-ukraines-dymer-kyiv-region-kills-11-official-says-2026-11-23/",
-          "published": "23 Nov, 5:24 pm Sydney (6:24 am UTC)",
-          "tag": "Rescue update"
-        }
-      ],
-      "afternoon": {
-        "note": "New developments since this morning. Times are Sydney local unless noted.",
-        "checked": "2026-11-24T17:06:37+11:00",
-        "stories": [
-          {
-            "id": "digital-duty-care-greens-deal-20261124-pm",
-            "storyKey": "australia-digital-duty-care-small-business-exemption-nov2026",
-            "category": "Technology",
-            "title": "Labor and Greens agree stronger online safety bill",
-            "summary": "Labor has secured Greens support for its proposed digital duty of care, including a right for Australians to sue social media companies over harm and maximum penalties of up to 5 per cent of global revenue. The agreement moves the bill closer to passage after negotiations over how strongly to regulate platforms.",
-            "detail": "The proposal would require platforms to take reasonable steps to address specified online harms, and allow users aged 16 and over to switch to a feed of accounts they follow. The bill still needs to pass Parliament, so the new rights and penalties are not yet in force.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-11-24/federal-politics-labor-makes-deal-greens-on-digital-duty-of-care/107420982",
-            "published": "24 Nov, 1:24 pm",
-            "tag": "Deal reached; bill pending"
-          },
-          {
-            "id": "australia-singapore-supply-carbon-treaties-20261124-pm",
-            "storyKey": "australia-singapore-leaders-supply-carbon-agreements-20261124",
-            "category": "Australia & World",
-            "title": "Australia and Singapore expand essential supplies cooperation",
-            "summary": "Australia and Singapore have signed an agreement to support trade in more essential goods during disruptions, extending cooperation beyond fuel and gas to products including food, medicines and telecommunications equipment. The leaders announced it after meeting in Canberra today.",
-            "detail": "They also signed an agreement establishing a framework for moving captured carbon dioxide from Singapore to Australia for offshore geological storage. The agreements set out cooperation and a framework, rather than confirming that a carbon storage project is already operating.",
-            "source": "Prime Minister of Australia",
-            "url": "https://www.pm.gov.au/media/australia-singapore-annual-leaders-meeting-2026",
-            "published": "24 Nov; leaders' announcement after midday",
-            "tag": "Bilateral agreements"
-          }
-        ],
-        "morningChecked": "2026-11-24T08:28:30+11:00"
       }
     }
   ]
