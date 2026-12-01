@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2026-12-02",
+      "label": "Wednesday, 2 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-02T08:28:14+11:00",
+      "stories": [
+        {
+          "id": "sydney-december-heatwave-20261202",
+          "storyKey": "sydney-early-december-2026-severe-heatwave",
+          "category": "Sydney & NSW",
+          "title": "Sydney's first summer heatwave builds towards Friday",
+          "summary": "A severe to extreme heatwave is forecast across Sydney from Wednesday into Sunday, with Friday looking particularly hot: about 37C in the CBD and 41C in Parramatta and Penrith.",
+          "detail": "Those are forecasts, not temperatures already recorded. ABC reports that a weak coastal change should bring some relief over the weekend, but western suburbs could remain in the mid-30s. For Epping, the useful takeaway is to plan around several hot days, rather than expecting a quick cool-down after Friday; check the local forecast again before outdoor plans.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-02/severe-summer-heatwave-hot-weather-hits-australia/107447628",
+          "published": "2 December 2026, 05:08 AEDT; updated 06:49",
+          "tag": "Local forecast"
+        },
+        {
+          "id": "riverside-theatres-approval-20261202",
+          "storyKey": "parramatta-riverside-theatres-redevelopment-final-design-approval-20261201",
+          "category": "Sydney & NSW",
+          "title": "Parramatta approves the new Riverside Theatres design",
+          "summary": "Final designs have been approved for a $288.9 million redevelopment, including a 1,466-seat lyric theatre and a 569-seat playhouse that can convert into a live-music venue.",
+          "detail": "Construction is expected to begin in February 2027. The price has risen by roughly $100 million since the 2024 estimate, with council underwriting the balance after the state's $40 million contribution while seeking philanthropy and other funding. This is a substantial expansion of western Sydney's performance spaces, but approval is a construction milestone, not a new venue opening.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-01/nsw-riverside-theatres-redevelopment-announced-parramatta/107448208",
+          "published": "1 December 2026, 18:28 AEDT",
+          "tag": "Western Sydney"
+        },
+        {
+          "id": "nsw-mental-health-line-staffing-20261202",
+          "storyKey": "nsw-mental-health-line-wait-times-staffing-20261202",
+          "category": "Sydney & NSW",
+          "title": "NSW promises more staff after Mental Health Line delays",
+          "summary": "Mental Health Minister Rose Jackson has called lengthy waits unacceptable after a caller reported spending about six hours across several days trying to secure support for a friend.",
+          "detail": "NSW Health has increased staffing and plans further increases over coming weeks. A separate Clinician Line has also been introduced for health professionals, intended to free capacity for the public service. The important distinction is that these measures are under way, but the minister acknowledges waits remain too long; the report does not establish that the access problem has been fixed.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-02/mental-health-line-concerns-wait-times/107434248",
+          "published": "2 December 2026, 07:32 AEDT",
+          "tag": "Public services"
+        },
+        {
+          "id": "apple-multiseat-documentation-20261202",
+          "storyKey": "apple-app-store-multiseat-subscription-developer-documentation-20261201",
+          "category": "Apple",
+          "title": "Apple sets out how group app subscriptions will work",
+          "summary": "New developer documentation explains subscriptions bought for groups of up to 100 people, alongside volume purchasing for businesses and schools. One buyer pays for the seats, with everyone renewing on the same billing date.",
+          "detail": "9to5Mac's new report concerns implementation details, not a universal launch across existing apps. Apple says much of the new interface requires iOS 27.3 or its platform equivalents, although some purchasing support reaches older systems. Potentially useful for shared productivity tools, but developers must adopt it and there is no confirmed Australian launch date for any particular app.",
+          "source": "9to5Mac; Apple developer documentation checked",
+          "url": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/",
+          "published": "1 December 2026, 12:39 PST; 2 December, 07:39 AEDT",
+          "tag": "Developer rollout"
+        },
+        {
+          "id": "tesla-semi-roadex-delivery-20261202",
+          "storyKey": "tesla-semi-roadex-first-four-delivery-20261130",
+          "category": "Tesla",
+          "title": "Four Tesla Semis reach a working Californian port fleet",
+          "summary": "RoadEx America has confirmed delivery of its first four Tesla Semis, adding electric trucks to an 80-truck container-haulage fleet. Electrek's new report follows the customer's Monday handover announcement.",
+          "detail": "The significance is real customer deployment rather than another production target: RoadEx works around major Californian ports, with Forum Mobility involved in the handover. Four trucks do not establish Tesla's wider manufacturing rate, and the customer has not specified a further order total. This is a US freight development, with no confirmed Australian Semi availability or direct Model Y feature change.",
+          "source": "Electrek; RoadEx America announcement checked",
+          "url": "https://electrek.co/2026/12/01/tesla-semi-delivery-roadex-america-port-drayage/",
+          "published": "1 December 2026, 06:26 PST; 2 December, 01:26 AEDT",
+          "tag": "Confirmed deliveries"
+        },
+        {
+          "id": "claude-apple-watch-launch-20261202",
+          "storyKey": "claude-apple-watch-app-launch-20261201",
+          "category": "AI",
+          "title": "Claude reaches Apple Watch, including the Australian App Store",
+          "summary": "Anthropic's new Watch app supports voice conversations and lets you resume earlier chats, with controls for the model and voice. The Australian App Store listing confirms Apple Watch support, requiring watchOS 26 or later and a compatible iPhone.",
+          "detail": "This is an available app update, not just a future announcement; account and plan limits still apply. One idea to try: talk through three questions for an upcoming customer meeting, then refine them on your phone. That's a suggested workflow, not a reported Braze integration, and confidential customer information should stay out of unapproved tools.",
+          "source": "9to5Mac; Australian App Store listing checked",
+          "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/",
+          "published": "1 December 2026, 11:22 PST; 2 December, 06:22 AEDT",
+          "tag": "Released"
+        },
+        {
+          "id": "amazon-ergo-ga-20261202",
+          "storyKey": "amazon-ergo-open-weight-bedrock-general-availability-20261201",
+          "category": "AI",
+          "title": "Amazon launches Ergo for coding and multistep agent work",
+          "summary": "Amazon Ergo is now generally available through Bedrock, with downloadable model weights and customisation through SageMaker. AWS is pitching it at software engineering and workflows that require agents to carry out several steps.",
+          "detail": "For an Australian trial, the regional detail matters: Sydney supports the Global cross-Region profile, not Sydney-only inference, so requests may leave Australia. This is a developer platform rather than a new consumer chat app. A practical experiment would be turning sanitised meeting notes into draft follow-ups, with human approval before sending; check your organisation's data and access policies first.",
+          "source": "AWS announcement and Bedrock documentation",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+          "published": "1 December 2026; official announcement",
+          "tag": "Generally available"
+        },
+        {
+          "id": "nvidia-congress-hearing-20261202",
+          "storyKey": "nvidia-jensen-huang-congress-export-controls-hearing-20261201",
+          "category": "Technology",
+          "title": "Nvidia faces Congress over chip-export security concerns",
+          "summary": "Jensen Huang appeared at a closed-door US House hearing on Tuesday, denying that he shared sensitive information or knew of Nvidia chips being diverted to China through Megaspeed.",
+          "detail": "A public Senate appearance is scheduled for Thursday, US time. Nvidia has also pledged tougher national-security and export-control compliance. These are allegations and company responses, not findings that wrongdoing has been proved. The industry significance is scrutiny of access to advanced AI chips, rather than a newly announced change to Australian product availability.",
+          "source": "ABC News / AFP",
+          "url": "https://www.abc.net.au/news/2026-12-02/huang-appears-before-us-committee/107449668",
+          "published": "2 December 2026, 02:05 AEDT; updated 02:37",
+          "tag": "Regulatory scrutiny"
+        },
+        {
+          "id": "ukraine-missile-attack-20261202",
+          "storyKey": "ukraine-december1-missile-strikes-six-killed-2026",
+          "category": "Australia & World",
+          "title": "Russian missile attacks kill six across Ukraine",
+          "summary": "A fresh wave of strikes killed five people in Kyiv and one in Zaporizhzhia, with dozens injured and power disrupted across nine regions. Shrapnel also damaged the British ambassador's residence; staff were safe.",
+          "detail": "President Volodymyr Zelenskyy said the attack involved ballistic and cruise missiles and nearly 100 drones. Britain summoned Russia's envoy following the damage to its diplomatic residence. This is a new attack, separate from the late-November strikes covered previously; the six deaths reported here are across Ukraine, not all in Kyiv.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-01/russia-ukraine-hit-by-ballistic-missiles-zelenskyy/107449482",
+          "published": "1 December 2026, 23:19 AEDT; updated 2 December, 03:56",
+          "tag": "Ukraine"
+        },
+        {
+          "id": "trump-iran-agreement-20261202",
+          "storyKey": "trump-iran-not-seeking-agreement-statement-20261201",
+          "category": "Australia & World",
+          "title": "Trump says he is not seeking an agreement with Iran",
+          "summary": "Donald Trump told reporters on Tuesday that he was not looking for an agreement with Iran, saying he wanted a lasting end rather than a short-term outcome.",
+          "detail": "He also said regime change was not his objective, although he would accept it. The immediate development is a presidential statement about negotiating intent, not an announced settlement, ceasefire or new military operation. It signals continuing uncertainty around diplomacy rather than a resolved change on the ground.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/markets/commodities/trump-says-us-is-not-looking-an-agreement-with-iran-2026-12-01/",
+          "published": "1 December 2026, 18:13 UTC; 2 December, 05:13 AEDT",
+          "tag": "Middle East"
+        },
+        {
+          "id": "michael-caine-obituary-20261202",
+          "storyKey": "michael-caine-death-aged93-20261201",
+          "category": "Australia & World",
+          "title": "Michael Caine dies aged 93",
+          "summary": "The British actor's family announced his death on Tuesday in London. His career spanned more than 160 films, from The Italian Job and Get Carter to Alfred in Christopher Nolan's Batman trilogy.",
+          "detail": "Caine won supporting-actor Oscars for Hannah and Her Sisters and The Cider House Rules, and retired from acting in 2023. His family said he died at home surrounded by relatives.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-02/michael-caine-actor-of-italian-job-and-batman-fame-dies/106879550",
+          "published": "2 December 2026, 04:27 AEDT; updated 07:30",
+          "tag": "Culture"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "label": "Tuesday, 1 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -945,213 +1085,6 @@
           }
         ],
         "morningChecked": "2026-11-26T08:23:38+11:00"
-      }
-    },
-    {
-      "date": "2026-11-25",
-      "label": "Wednesday, 25 November 2026",
-      "note": "Morning edition. Times are Sydney local unless noted. Reported plans, beta rollouts and unreleased features are labelled separately from available products.",
-      "checked": "2026-11-25T08:24:52+11:00",
-      "stories": [
-        {
-          "id": "western-sydney-young-voices-survey-2026-20261125",
-          "storyKey": "western-sydney-young-voices-survey-2026",
-          "category": "Sydney & NSW",
-          "title": "Western Sydney's young adults say investment is not easing everyday pressures",
-          "summary": "A new Western Sydney Leadership Dialogue survey finds 70% of respondents struggling with living costs, while around half identify housing affordability and job security as problems. Its author says major infrastructure spending has not translated into tangible short-term improvements for young people.",
-          "detail": "Published this morning, the survey covers 160 people aged 18 to 29 who live, work or study in the region, so it is a useful snapshot rather than a census of Western Sydney. A quarter also identify negative safety stereotypes as a barrier, adding a reputational burden to the financial squeeze.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-25/nsw-western-sydney-young-voice-survey-results/107421594",
-          "published": "25 November, 6:31 am AEDT",
-          "tag": "New survey"
-        },
-        {
-          "id": "ama-mental-health-public-hospital-report-card-2026-20261125",
-          "storyKey": "ama-mental-health-public-hospital-report-card-2026",
-          "category": "Sydney & NSW",
-          "title": "Mental health report finds longer emergency waits and more acute NSW cases",
-          "summary": "The AMA's new national hospital report card says one in ten mental health patients waits almost 24 hours in emergency before admission, with more than half of those ultimately admitted waiting over seven hours. In NSW, the share of presentations classified as an emergency rose from 11% to 20% over the past decade.",
-          "detail": "The report puts national capacity at 27 specialised public mental health beds per 100,000 people. Doctors are calling for earlier intervention, a stronger workforce and better coordination across services, with a new federal-state mental health agreement currently being negotiated.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-25/ama-mental-health-report-card-emergency/107420650",
-          "published": "25 November, 6:31 am AEDT",
-          "tag": "Health"
-        },
-        {
-          "id": "apple-eu-browser-engine-commission-dialogue-nov2026-20261125",
-          "storyKey": "apple-eu-browser-engine-commission-dialogue-nov2026",
-          "category": "Apple",
-          "title": "EU browser dispute escalates as Google backs Mozilla's complaint",
-          "summary": "Google's Chrome developer team has backed Mozilla's criticism of Apple's EU browser rules, while the European Commission says it is discussing the restrictions with Apple. The complaint is that developers cannot move existing iPhone users to an independent browser engine without making them install a separate app.",
-          "detail": "MacRumors published the Google development at 1 pm PST on 24 November, which is 8 am today in Sydney. Apple argues its approval conditions protect security and privacy; its documentation still restricts these alternative-engine entitlements to EU distribution, so this is regulatory pressure, not a new browser capability released for Australian iPhones.",
-          "source": "MacRumors",
-          "url": "https://www.macrumors.com/2026/11/24/google-ios-eu-browser-rules/",
-          "published": "25 November, 8:00 am AEDT (24 November, 1:00 pm PST)",
-          "tag": "Regulatory update"
-        },
-        {
-          "id": "tesla-spacex-merger-year-end-negotiating-committees-2026-20261125",
-          "storyKey": "tesla-spacex-merger-year-end-negotiating-committees-2026",
-          "category": "Tesla",
-          "title": "Report: Tesla and SpaceX negotiators target a possible year-end agreement",
-          "summary": "The Financial Times has identified five directors overseeing Tesla-SpaceX merger negotiations, with talks reportedly working towards a possible 31 December deadline. Electrek's account stresses that an agreement is not close, despite the target, and that shareholder approval and regulatory scrutiny would still lie ahead.",
-          "detail": "This is a potentially major change to Tesla's corporate structure, not routine share-price news or a completed deal. There is no confirmed change to Australian vehicle sales, servicing or your Model Y's features; any longer-term implications for investment priorities remain uncertain.",
-          "source": "Electrek, reporting the Financial Times",
-          "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/",
-          "published": "25 November, 1:43 am AEDT (24 November, 6:43 am PST)",
-          "tag": "Reported talks"
-        },
-        {
-          "id": "tesla-robotaxi-app-extended-wait-scheduled-pickups-26115-20261125",
-          "storyKey": "tesla-robotaxi-app-extended-wait-scheduled-pickups-26115",
-          "category": "Tesla",
-          "title": "Robotaxi riders gain extra waiting time, but scheduled pickups are not live yet",
-          "summary": "Not a Tesla App reports that Robotaxi riders can now extend the pickup countdown in two-minute increments. Separately, code in app version 26.11.5 points to future scheduled pickups, including selecting and adjusting a pickup time.",
-          "detail": "The distinction matters: the waiting-time button has been observed working, whereas advance booking is still an unreleased feature found in code. This concerns Tesla's separate Robotaxi service, not a software upgrade for privately owned Model Ys, and the report does not establish Australian availability.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5071/tesla-updates-robotaxi-app-add-extra-wait-time-and-scheduled-pickups-coming-soon",
-          "published": "24 November, US publication date",
-          "tag": "Live feature + unreleased code"
-        },
-        {
-          "id": "anthropic-claude-artifacts-install-as-desktop-app-beta-20261125",
-          "storyKey": "anthropic-claude-artifacts-install-as-desktop-app-beta",
-          "category": "AI",
-          "title": "Claude artifacts can now become personal Mac and Windows apps",
-          "summary": "Anthropic is rolling out an 'Install as app' beta across plans, giving artifacts their own window and icon, with optional notifications and connectors. They still require an online, signed-in Claude session, and requests count towards your existing usage limits rather than running as independent offline software.",
-          "detail": "Australia is a supported region, but rollout and organisation settings still apply; Enterprise owners must enable the feature. My suggested experiment: build a customer meeting-prep app using approved calendar and account data, initially keeping permissions restricted rather than granting full computer access.",
-          "source": "Anthropic",
-          "url": "https://claude.com/resources/articles/install-as-app",
-          "published": "24 November, official announcement",
-          "tag": "Beta rolling out"
-        },
-        {
-          "id": "anthropic-skills-over-mcp-tasks-elicitation-release-20261124-20261125",
-          "storyKey": "anthropic-skills-over-mcp-tasks-elicitation-release-20261124",
-          "category": "AI",
-          "title": "Claude connectors can deliver workflow expertise alongside their tools",
-          "summary": "Anthropic has launched Skills over MCP in public beta, allowing connected services to supply reusable workflow instructions as well as actions. Tasks and Elicitation are generally available for supported individual plans, letting servers handle longer jobs and request input, while file uploads are still coming soon.",
-          "detail": "Skills are enabled by default for Pro, Max and Ultra, require Team admin approval and are not yet available to Enterprise; Tasks and Elicitation are rolling out to organisational plans. Australia is supported, with no special Australian exclusion stated; the practical opportunity is more consistent account research and follow-up workflows, provided the connector implements these capabilities.",
-          "source": "Anthropic",
-          "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-          "published": "24 November, official announcement",
-          "tag": "Beta + released capabilities"
-        },
-        {
-          "id": "abc-2027-strategy-entertains-closure-youtube-20261124-20261125",
-          "storyKey": "abc-2027-strategy-entertains-closure-youtube-20261124",
-          "category": "Technology",
-          "title": "ABC plans to close Entertains and make a bigger move onto YouTube",
-          "summary": "The ABC's newly announced 2027 strategy will reduce its broadcast TV channels from four to three by discontinuing ABC Entertains. Managing director Hugh Marks also wants YouTube to become a primary distribution platform, with more channels and content created for audiences already watching there.",
-          "detail": "The channel closure is a planned change, not an overnight loss of service. The broadcaster expects its broader measures to redirect around $50 million a year into priorities including distinctive, live and local programming; separate news and current-affairs changes are due to be announced in early 2027.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-24/abc-to-discontinue-entertains-tv-channel-pursue-youtube-content/107419672",
-          "published": "24 November, 4:30 pm AEDT; updated 5:27 pm",
-          "tag": "Media strategy"
-        },
-        {
-          "id": "nvidia-jensen-huang-resignation-kress-interim-20261125",
-          "storyKey": "nvidia-jensen-huang-resignation-kress-interim",
-          "category": "Technology",
-          "title": "Nvidia's leadership reversal now faces a stronger congressional challenge",
-          "summary": "The new development after yesterday's reinstatement is bipartisan pressure for investigations, including Republican demands to explain the government's assurances to Nvidia's board. The scrutiny concerns suspected chip-export violations and the administration's involvement, rather than treating the CEO's return as the end of the matter.",
-          "detail": "ABC reports that Jensen Huang is scheduled for closed-door questioning by three House committees on 1 December and public Senate testimony on 3 December. The alleged export breaches remain allegations, and Nvidia's independent investigation is unfinished; this is a governance and AI-supply-chain story, not another recap of his return.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-25/republicans-challenge-trump-over-huang-nvidia-return/107423590",
-          "published": "25 November, 6:14 am AEDT; updated 7:07 am",
-          "tag": "Material update"
-        },
-        {
-          "id": "ukraine-sparta-ii-gulf-finland-acknowledgement-nov2026-20261125",
-          "storyKey": "ukraine-sparta-ii-gulf-finland-acknowledgement-nov2026",
-          "category": "Australia & World",
-          "title": "Norway urges caution after Ukraine acknowledges a Gulf of Finland ship strike",
-          "summary": "Ukraine has acknowledged striking the Russian cargo vessel Sparta II, with Norway saying it has raised regional stability and international-law concerns with Kyiv. This is a separate operation from the Libya attack covered yesterday, and the latest development is the acknowledgement and allied response, not a claim that the strike happened overnight.",
-          "detail": "The attack occurred on Saturday; Finnish, Estonian and Russian vessels helped fight the resulting fire before the ship was towed back to Russian waters. Zelenskyy calls it a legitimate military target, while the episode adds to fears that the war could spread beyond its existing boundaries.",
-          "source": "ABC News / Reuters",
-          "url": "https://www.abc.net.au/news/2026-11-25/ukraine-gulf-of-finland-russian-ship-norway/107423526",
-          "published": "25 November, 3:31 am AEDT; updated 7:27 am",
-          "tag": "International"
-        }
-      ],
-      "afternoon": {
-        "note": "New developments since this morning. Times are Sydney local unless noted.",
-        "checked": "2026-11-25T17:03:36+11:00",
-        "stories": [
-          {
-            "id": "auburn-fire-ants-expanded-response-20261125-pm",
-            "storyKey": "sydney-auburn-fire-ant-nest-november-2026",
-            "category": "Sydney & NSW",
-            "title": "Auburn fire ant response expands after further detections",
-            "summary": "Further surveillance has found a more extensive fire ant presence in Auburn, prompting NSW to establish a taskforce and intensify treatment. Authorities say the ants are a multiple-queen form that is more complex to eradicate.",
-            "detail": "The government says this colony type has not previously been detected in NSW and tracing of high-risk materials is being expanded. If you spot a suspicious nest, leave it undisturbed, photograph it safely and report it to the Biosecurity Helpline on 1800 680 244.",
-            "source": "ABC News; NSW Government",
-            "url": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
-            "published": "25 Nov, 11:53 am",
-            "tag": "Material update"
-          },
-          {
-            "id": "nsw-corrective-services-icac-operation-targo-20261125-pm",
-            "storyKey": "nsw-corrective-services-icac-operation-targo-november-2026",
-            "category": "Sydney & NSW",
-            "title": "ICAC identifies entrenched misogynistic culture in NSW prisons",
-            "summary": "The NSW corruption watchdog's new report identifies a widespread culture of sexual harassment and misogyny in Corrective Services NSW, alongside poor complaint handling and fear of reprisals. It makes 10 recommendations to improve accountability and workplace processes.",
-            "detail": "ICAC made no corrupt conduct findings because the evidence did not meet the required threshold. Corrective Services NSW and the Department of Communities and Justice have accepted the recommendations.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-11-25/corrective-services-nsw-sexual-misconduct-icac-investigation/107424734",
-            "published": "25 Nov, 1:30 pm",
-            "tag": "ICAC report"
-          },
-          {
-            "id": "sydney-baird-davies-lamarre-condon-verdict-20261125-pm",
-            "storyKey": "sydney-baird-davies-lamarre-condon-murder-trial-verdict-2026",
-            "category": "Sydney & NSW",
-            "title": "Jury finds Beau Lamarre-Condon guilty of murdering Sydney couple",
-            "summary": "A jury has found former police officer Beau Lamarre-Condon guilty of murdering Jesse Baird and Luke Davies. The unanimous verdicts followed about two hours of deliberations.",
-            "detail": "Lamarre-Condon had pleaded not guilty and argued that he acted in self-defence. The verdict follows a lengthy NSW Supreme Court trial.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-11-25/beau-lamarre-condon-verdict-found-guilty-jesse-baird-luke-davies/107420442",
-            "published": "25 Nov, 12:06 pm",
-            "tag": "Court verdict"
-          },
-          {
-            "id": "australia-october-inflation-cpi-20261125-pm",
-            "storyKey": "australia-october-2026-consumer-price-index",
-            "category": "Australia & World",
-            "title": "Inflation rises to 4.9% ahead of the RBA's December meeting",
-            "summary": "Annual inflation rose to 4.9% in October from 4.3% in September, according to the ABS figures released today. The trimmed mean measure of underlying inflation also rose, from 3.6% to 3.8%.",
-            "detail": "Housing was the largest contributor to annual inflation. The figures will be among the information considered by the Reserve Bank at its next meeting, but they do not determine its interest-rate decision on their own.",
-            "source": "Australian Bureau of Statistics",
-            "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/oct-2026",
-            "published": "25 Nov, 11:30 am",
-            "tag": "October CPI"
-          },
-          {
-            "id": "australia-solomon-islands-treaty-signed-20261125-pm",
-            "storyKey": "australia-solomon-islands-comprehensive-security-treaty-2026",
-            "category": "Australia & World",
-            "title": "Australia and Solomon Islands sign security and cooperation treaty",
-            "summary": "Anthony Albanese and Solomon Islands Prime Minister Matthew Wale have signed a wide-ranging treaty covering security and cooperation. Solomon Islands has committed to consult Australia on sensitive infrastructure and not allow a foreign military or security base on its territory.",
-            "detail": "Australia also plans support for Solomon Islands policing and education, and new pathways for Solomon Islanders to work in aged care and childcare. Wale declined to confirm reports about the future of his country's China security pact, citing a non-disclosure clause.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-11-25/australia-signs-pact-with-solomon-islands-in-blow-to-china/107424550",
-            "published": "25 Nov, 12:22 pm; updated 12:56 pm",
-            "tag": "Pacific security"
-          },
-          {
-            "id": "private-health-pensioner-rebate-carveout-20261125-pm",
-            "storyKey": "australia-private-health-rebate-pensioner-carveout-2026",
-            "category": "Australia & World",
-            "title": "Pensioners exempted in deal on private health rebate cuts",
-            "summary": "The federal government has agreed to exempt full and part pensioners from its proposed cuts to private health insurance rebates for over-65s. The concession secures Greens support for the legislation in the Senate.",
-            "detail": "The government expects to forgo about half of the original $3 billion in projected savings over four years, while saying its planned aged-care investment will continue. The changes still need to pass Parliament.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-11-25/pensioners-carved-out-of-cuts-to-private-health-insurance-rebate/107424452",
-            "published": "25 Nov, 11:46 am",
-            "tag": "Proposed legislation"
-          }
-        ],
-        "morningChecked": "2026-11-25T08:24:52+11:00"
       }
     }
   ]
