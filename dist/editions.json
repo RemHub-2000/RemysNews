@@ -126,7 +126,51 @@
           "published": "1 December 2026, 5:06 am AEDT",
           "tag": "World"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-01T16:58:07+11:00",
+        "stories": [
+          {
+            "id": "riverwood-police-update-father-drowning-20261201-pm",
+            "storyKey": "riverwood-royal-national-park-three-deaths-investigation-20261130",
+            "updatesStoryId": "riverwood-royal-national-park-three-deaths-investigation-20261130-20261201",
+            "category": "Sydney & NSW",
+            "title": "Police link Riverwood deaths to father's earlier drowning",
+            "summary": "Police say the children's father drowned while fishing on Sunday night, before the deaths of their mother and two children. Investigators are treating his death as a misadventure and are investigating the other deaths as a possible murder-suicide.",
+            "detail": "Police said the family had not been known to them and that the causes of the children's deaths remain unconfirmed. Post-mortem examinations and reports to the coroner will form part of the investigation.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-01/nsw-police-investigate-women-children-deaths-in-sydney/107445188",
+            "published": "1 December, police briefing at 11:26 am AEDT",
+            "tag": "Material update"
+          },
+          {
+            "id": "liverpool-sheriff-officer-stabbed-20261201-pm",
+            "storyKey": "liverpool-sheriff-officer-stabbed-eviction-20261201",
+            "category": "Sydney & NSW",
+            "title": "Sheriff’s officer stabbed while serving eviction warrant in Liverpool",
+            "summary": "A NSW sheriff's officer was stabbed while serving an eviction warrant at a Liverpool unit at about 9:30 am. Police say a 28-year-old man was arrested after negotiators and tactical officers attended the scene.",
+            "detail": "The officer was taken to hospital in a stable condition. Police said the man was expected to be charged later today, so the investigation is still developing.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-01/nsw-sheriff-officer-stabbed-during-eviction-in-liverpool/107446380",
+            "published": "1 December, 12:49 pm AEDT; updated 4:26 pm",
+            "tag": "Sydney"
+          },
+          {
+            "id": "victoria-greens-projected-opposition-williamstown-20261201-pm",
+            "storyKey": "victorian-state-election-polling-day-20261128",
+            "category": "Australia & World",
+            "title": "Greens projected to form Victoria’s opposition",
+            "summary": "The ABC now projects the Greens will form Victoria's next opposition after its count put them ahead of Labor in lower-house seats. Greens leader Ellen Sandell is expected to become opposition leader, an Australian first for the party if confirmed.",
+            "detail": "The ABC's projection follows its call that the Greens will gain Williamstown, taking their projected total to eight seats. Counting continues and the position is ultimately determined by the parliament, so this is a projection rather than a formal appointment.",
+            "source": "ABC News election live coverage",
+            "url": "https://www.abc.net.au/news/2026-12-01/victoria-election-results-greens-opposition-williamstown-victory/107445198",
+            "published": "1 December, 1:10 pm AEDT projection",
+            "tag": "Election update"
+          }
+        ],
+        "morningChecked": "2026-12-01T08:21:46+11:00"
+      }
     },
     {
       "date": "2026-11-30",
