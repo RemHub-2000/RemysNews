@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2026-12-03",
+      "label": "Thursday, 3 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-03T08:22:22+11:00",
+      "stories": [
+        {
+          "id": "australia-data-centre-electricity-price-oxford-modelling-20261203-20261203",
+          "storyKey": "australia-data-centre-electricity-price-oxford-modelling-20261203",
+          "category": "Sydney & NSW",
+          "title": "New modelling puts a NSW price tag on the data-centre power squeeze",
+          "summary": "NSW households could pay an extra $110 to $210 a year for electricity by 2030 if data-centre demand grows faster than new supply, according to new Oxford Economics Australia modelling.",
+          "detail": "These are conditional examples, not announced bill increases: the study assumes a higher-end demand scenario and was commissioned by clean-energy advocacy group Carbon Zero Initiative. Industry representatives contest that demand outlook and point to operators funding renewables. For Sydney, the new issue is the potential household cost of a supply gap, separate from the individual development disputes covered earlier.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680",
+          "published": "3 December 2026, 05:22 AEDT",
+          "tag": "Energy costs"
+        },
+        {
+          "id": "bluebottlewatch-three-day-beach-forecast-launch-20261203-20261203",
+          "storyKey": "bluebottlewatch-three-day-beach-forecast-launch-20261203",
+          "category": "Sydney & NSW",
+          "title": "A three-day bluebottle forecast arrives for NSW beaches",
+          "summary": "UNSW's BluebottleWatch has launched forecasts for NSW and Queensland, combining historic sting records, beach observations and weather predictions to estimate whether bluebottles are unlikely, possible or likely.",
+          "detail": "UNSW says forecasts can be accessed through Beachsafe's website, with integration into its app under way; ABC reports trials at more than 250 patrolled beaches. It's a useful extra check before a beach trip, not a guarantee of clear water. Follow current beach conditions and lifesavers' advice rather than treating an AI forecast as a safety clearance.",
+          "source": "ABC News; UNSW launch announcement checked",
+          "url": "https://www.abc.net.au/news/2026-12-03/ai-bluebottle-forecast-tool-predicts-beach-presence/107453914",
+          "published": "3 December 2026, 06:33 AEDT; updated 07:42",
+          "tag": "New local tool"
+        },
+        {
+          "id": "apple-fake-meta-ads-manager-apps-removal-20261202-20261203",
+          "storyKey": "apple-fake-meta-ads-manager-apps-removal-20261202",
+          "category": "Apple",
+          "title": "Apple removes 19 fake Meta advertising apps",
+          "summary": "Apple has removed 19 apps impersonating Meta Ads Manager after researcher Hussein Saleh documented how they could switch from harmless-looking business tools to fake Meta interfaces after approval; two had bought sponsored App Store positions.",
+          "detail": "Saleh's analysis found that an embedded Facebook login could expose session cookies, potentially bypassing the protection of a second authentication step. This is a separate investigation from the diagnostics spyware reported earlier this week. For anyone managing customer advertising accounts, the practical lesson is to verify the developer and use links from Meta's own channels, not assume a sponsored search result is official.",
+          "source": "9to5Mac; Hussein Saleh investigation checked",
+          "url": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation/",
+          "published": "2 December 2026, 12:46 PST; 3 December, 07:46 AEDT",
+          "tag": "Security"
+        },
+        {
+          "id": "tesla-spacex-terafab-equipment-delay-report-20261202-20261203",
+          "storyKey": "tesla-spacex-terafab-equipment-delay-report-20261202",
+          "category": "Tesla",
+          "title": "Tesla and SpaceX's chip-factory venture reportedly slips",
+          "summary": "New reporting says delivery of an ASML lithography machine for Terafab has moved from late 2026 into early 2027 because the test facility is not ready, while Tesla has discussed backup chip manufacturing with Intel.",
+          "detail": "Electrek's accessible report draws on The Information's paywalled reporting, so this remains reported project information, not a confirmed Tesla timetable revision. The significance is execution risk in a costly venture tied to future AI and robotics chips and the proposed Tesla-SpaceX combination. It does not establish any new Australian Model Y hardware requirement or change to software availability.",
+          "source": "Electrek, citing The Information (paywalled)",
+          "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+          "published": "2 December 2026, 12:11 PST; 3 December, 07:11 AEDT",
+          "tag": "Reported development"
+        },
+        {
+          "id": "chatgpt-dots-plus-global-expansion-20261202-20261203",
+          "storyKey": "chatgpt-dots-plus-global-expansion-20261202",
+          "category": "AI",
+          "title": "ChatGPT's proactive Dots assistant expands to Plus worldwide",
+          "summary": "OpenAI is bringing Dots to Plus globally, including Australia, alongside wider business-plan availability and a refreshed mobile interface; the change lowers the subscription barrier to an assistant that can take on ongoing responsibilities.",
+          "detail": "A useful CSM experiment would be tracking promises in approved meeting notes and drafting overdue follow-ups, with you approving messages before sending. That's a suggested application, not a Braze integration. Some capabilities remain separate: Wallet purchases are US-only, live meeting assistance is still being developed, and work started in Codex or ChatGPT Work still uses the relevant plan allowance.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "published": "2 December 2026; official announcement",
+          "tag": "Rolling out"
+        },
+        {
+          "id": "grok-bot-small-business-connectors-20261202-20261203",
+          "storyKey": "grok-bot-small-business-connectors-20261202",
+          "category": "AI",
+          "title": "Grok Bot adds connections for advertising and business workflows",
+          "summary": "Grok's new small-business announcement highlights recently added QuickBooks, Google Analytics, Search Console and Google Ads connectors, alongside existing tools for sales, messaging and online stores.",
+          "detail": "Its reported customer examples include lead qualification and passing Shopify orders through Slack before updating tracking, illustrating work across several systems rather than just answering questions. The company says to connect apps from the Bot interface and set approval boundaries. It does not specify Australian eligibility for every connector, so check availability and account permissions before planning a workflow around it.",
+          "source": "Grok",
+          "url": "https://grok.com/news/grok-bot-small-business-connectors",
+          "published": "2 December 2026; official announcement",
+          "tag": "Connector rollout"
+        },
+        {
+          "id": "spotify-wrapped-2026-launch-audio-twin-20261203",
+          "storyKey": "spotify-wrapped-2026-launch-audio-twin",
+          "category": "Technology",
+          "title": "Spotify Wrapped returns with an anonymous musical match",
+          "summary": "Wrapped 2026 is live for Free and Premium listeners in nearly all Spotify markets, adding Audio Twin, deeper listening receipts and a look back through previous years.",
+          "detail": "Audio Twin matches eligible adults with a listener in another country and recommends a song from their listening history without sharing identifying information. Update the mobile app and look for Wrapped on Home. From a customer-engagement perspective, it's another example of turning behavioural data into a shareable story, rather than presenting a dashboard of statistics.",
+          "source": "Spotify",
+          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+          "published": "2 December 2026; official launch",
+          "tag": "Consumer technology"
+        },
+        {
+          "id": "us-cairns-airport-fuel-storage-market-research-20261203-20261203",
+          "storyKey": "us-cairns-airport-fuel-storage-market-research-20261203",
+          "category": "Australia & World",
+          "title": "US explores military fuel storage at civilian Cairns Airport",
+          "summary": "US tender documents seek interest in around 11 million litres of jet-fuel storage and refuelling infrastructure at Cairns Airport, extending attention beyond existing military bases in northern Australia.",
+          "detail": "ABC reports that the airport had not received formal correspondence on this proposal and the RAAF is not involved. Australian Defence characterises the activity as market research, so this is not approval for a completed depot or a new US base. The strategic significance is the possible use of civilian infrastructure to support a larger regional logistics presence.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-03/cairns-airport-earmarked-for-us-military/107453564",
+          "published": "3 December 2026, 06:30 AEDT",
+          "tag": "Australian defence"
+        },
+        {
+          "id": "ukraine-december2-strikes-kyiv-kharkiv-nineteen-killed-2026-20261203",
+          "storyKey": "ukraine-december2-strikes-kyiv-kharkiv-nineteen-killed-2026",
+          "category": "Australia & World",
+          "title": "New strikes kill at least 19 across Ukraine",
+          "summary": "Wednesday's attacks killed ten people in Kyiv, six at a Kharkiv bus station and three elsewhere, according to Ukrainian authorities, with damage reported at the National Opera House and German embassy in Kyiv.",
+          "detail": "This is a new day's assault, not an increased toll from the attack in yesterday's briefing. More than 50 people were injured in Kyiv, where drones struck during the afternoon rush. The damage to another diplomatic site adds to international concern as Russia continues attacking urban and energy infrastructure ahead of winter.",
+          "source": "ABC News / AP / Reuters",
+          "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308",
+          "published": "3 December 2026, 00:40 AEDT; updated 07:52",
+          "tag": "Ukraine"
+        },
+        {
+          "id": "gaza-december-2026-storm-tents-hospital-flooding-20261203",
+          "storyKey": "gaza-december-2026-storm-tents-hospital-flooding",
+          "category": "Australia & World",
+          "title": "Floods worsen conditions in Gaza's displacement camps",
+          "summary": "Heavy rain has flooded thousands of tents and hospital departments, with Gaza's government media office reporting more than 20,000 tents damaged or inundated.",
+          "detail": "The new report describes Tuesday night's storm and continuing shelter shortages, rather than a new ceasefire agreement. Israel says it has facilitated tents and winter supplies, while aid agencies are pressing for more weather-resistant shelters and equipment. Damage to drainage, buildings and infrastructure leaves displaced families particularly exposed even where major fighting has paused.",
+          "source": "ABC News / Reuters",
+          "url": "https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798",
+          "published": "3 December 2026, 07:54 AEDT",
+          "tag": "Humanitarian crisis"
+        },
+        {
+          "id": "warren-buffett-death-aged96-20261202-20261203",
+          "storyKey": "warren-buffett-death-aged96-20261202",
+          "category": "Australia & World",
+          "title": "Warren Buffett dies aged 96",
+          "summary": "Berkshire Hathaway has announced the death of its chairman emeritus, whose investment approach and shareholder letters influenced generations of business leaders.",
+          "detail": "Buffett transformed Berkshire from a struggling textile company into a vast conglomerate and donated tens of billions of dollars to charity. Greg Abel had already taken over as chief executive, so the death does not itself create a vacancy in that role.",
+          "source": "ABC News / Reuters / AP",
+          "url": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556",
+          "published": "2 December 2026, 10:20 AEDT; updated 12:00",
+          "tag": "Business"
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "label": "Wednesday, 2 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -933,189 +1073,6 @@
           }
         ],
         "morningChecked": "2026-11-27T08:23:34+11:00"
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "label": "Thursday, 26 November 2026",
-      "note": "Morning edition. Times are Sydney local unless noted. Quiet categories are omitted; reported plans and staged rollouts are labelled.",
-      "checked": "2026-11-26T08:23:38+11:00",
-      "stories": [
-        {
-          "id": "nsw-artc-regional-interstate-rail-industrial-action-nov2026-20261126",
-          "storyKey": "nsw-artc-regional-interstate-rail-industrial-action-nov2026",
-          "category": "Sydney & NSW",
-          "title": "Regional and interstate trains face a week-long shutdown from Friday",
-          "summary": "NSW regional and interstate passenger services could be suspended from Friday 27 November for a week unless an urgent bid to stop industrial action succeeds. Affected routes include Sydney-Melbourne and Sydney-Brisbane XPT services, plus the Hunter and Southern Highlands lines.",
-          "detail": "ARTC is seeking a Fair Work Commission suspension of the action, with a hearing requested for today. TrainLink is arranging alternative services and refunds, but warns it may not find enough replacement coaches; this is not a reported shutdown of every Sydney suburban line, so check your specific service rather than assuming an Epping-wide disruption.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-25/train-disruptions-nsw-strike-planned/107425948",
-          "published": "25 November, 6:47 pm AEDT; updated 7:03 pm",
-          "tag": "Travel disruption"
-        },
-        {
-          "id": "virgin-australia-asu-airport-stoppages-20261126-20261126",
-          "storyKey": "virgin-australia-asu-airport-stoppages-20261126",
-          "category": "Sydney & NSW",
-          "title": "Virgin airport workers strike today, with conflicting claims about passenger impact",
-          "summary": "Virgin Australia staff are staging short stoppages at Sydney, Brisbane, Melbourne and Adelaide airports today. The union warns of delays and cancellations, while Virgin says contingency plans mean it does not expect passengers to be affected.",
-          "detail": "Sydney and Brisbane stoppages are scheduled for 7 am to 9 am and 5 pm to 7 pm in each airport's local time, an important distinction between NSW and Queensland. If flying today, check the airline's live flight information before leaving, since industrial action does not establish that your particular flight is cancelled.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-26/virgin-australia-workers-industrial-action/107428072",
-          "published": "26 November, 7:27 am AEDT; updated 7:40 am",
-          "tag": "Today"
-        },
-        {
-          "id": "bondi-sharing-light-anniversary-installation-dec2026-20261126",
-          "storyKey": "bondi-sharing-light-anniversary-installation-dec2026",
-          "category": "Sydney & NSW",
-          "title": "Bondi's anniversary memorial will illuminate Archer Park with community-made vessels",
-          "summary": "More than 6,000 handmade clay vessels will form Sharing Light, a temporary memorial marking the first anniversary of the Bondi Beach terror attack. The free installation is due to be lit nightly from 4 to 14 December at Archer Park.",
-          "detail": "Organisers say the project is intended to help people return to a place associated with grief and create new shared memories. More than 100 community groups have contributed, and the work will be fully illuminated by 9 pm each evening; it is an upcoming commemoration, not an event taking place tonight.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-26/sharing-light-art-installation-bondi-terror-attack-anniversary/107240280",
-          "published": "26 November, 6:30 am AEDT; updated 7:14 am",
-          "tag": "Sydney community"
-        },
-        {
-          "id": "apple-macbook-air-oled-redesign-gurman-nov2026-20261126",
-          "storyKey": "apple-macbook-air-oled-redesign-gurman-nov2026",
-          "category": "Apple",
-          "title": "Rumour: MacBook Air redesign could follow a simpler chip refresh",
-          "summary": "In a new podcast discussion, Bloomberg's Mark Gurman anticipates a conventional MacBook Air chip update in northern spring 2027, followed by a larger redesign in 2027 or 2028. He suggests OLED could be part of that later overhaul, rather than promising it for the next model.",
-          "detail": "9to5Mac published the report at 8:34 am PST on 25 November, which is 3:34 am today in Sydney. Apple has announced neither the redesign nor its timing or Australian pricing, so this is a useful indication of possible direction, not a confirmed product worth delaying an urgent purchase for.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/11/25/major-macbook-air-overhaul-could-launch-next-year-per-gurman/",
-          "published": "26 November, 3:34 am AEDT (25 November, 8:34 am PST)",
-          "tag": "Rumour"
-        },
-        {
-          "id": "tesla-eu-assisted-driving-committee-dec15-delay-2026-20261126",
-          "storyKey": "tesla-eu-assisted-driving-committee-dec15-delay-2026",
-          "category": "Tesla",
-          "title": "EU assisted-driving meeting moves to 15 December, with approval still uncertain",
-          "summary": "The European Commission has confirmed that the committee meeting expected to consider Tesla Assisted Driving has moved from 1 to 15 December. A meeting does not guarantee a vote, and bloc-wide approval is still unresolved despite approvals in individual countries.",
-          "detail": "The new date is a regulatory timetable change, not a software release. Electrek reports that EU approval requires support from at least 15 member states representing 65% of the population; this European process does not establish new Australian availability or eligibility for your Model Y, and the system still requires driver supervision.",
-          "source": "Electrek, citing the European Commission and Reuters",
-          "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/",
-          "published": "26 November, 2:45 am AEDT (25 November, 7:45 am PST)",
-          "tag": "Regulatory delay"
-        },
-        {
-          "id": "tesla-dallas-robotaxi-geofence-150-square-miles-20261125-20261126",
-          "storyKey": "tesla-dallas-robotaxi-geofence-150-square-miles-20261125",
-          "category": "Tesla",
-          "title": "Dallas Robotaxi coverage expands by roughly 83%",
-          "summary": "Not a Tesla App reports that Tesla's Dallas Robotaxi service area has grown from about 82 to 150 square miles, extending north towards Carrollton and Richardson. This is a substantial coverage expansion, separate from last week's Cybercab launch.",
-          "detail": "The figures come from reported service-map observations rather than a published Tesla fleet count, and a larger geofence does not tell us how quickly rides arrive. It is a US service development, not confirmation that Australian owners can add their Model Ys to a Robotaxi network or access new autonomous capabilities.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5081/tesla-nearly-doubles-dallas-robotaxi-service-area",
-          "published": "25 November, US publication date",
-          "tag": "US service expansion"
-        },
-        {
-          "id": "whatsapp-scheduled-messages-global-rollout-20261125-20261126",
-          "storyKey": "whatsapp-scheduled-messages-global-rollout-20261125",
-          "category": "Technology",
-          "title": "WhatsApp starts rolling out scheduled messages globally",
-          "summary": "WhatsApp now lets users schedule messages from ten minutes to fourteen days ahead by holding the send button and choosing a time. The feature covers individual and group chats, including photos and videos, and scheduled messages remain end-to-end encrypted.",
-          "detail": "The official announcement says rollout will take several weeks globally, so Australian accounts may not have it immediately. Messages can still arrive if your phone is off; a simple personal use is queuing a birthday greeting or travel reminder, rather than treating this consumer feature as a replacement for governed customer-engagement campaigns.",
-          "source": "WhatsApp",
-          "url": "https://blog.whatsapp.com/say-it-at-the-right-time-with-scheduled-messages",
-          "published": "25 November, official announcement",
-          "tag": "Global staged rollout"
-        },
-        {
-          "id": "spacex-starmind-fcc-million-satellite-approval-nov2026-20261126",
-          "storyKey": "spacex-starmind-fcc-million-satellite-approval-nov2026",
-          "category": "Technology",
-          "title": "SpaceX wins US approval for a huge orbital data-centre constellation",
-          "summary": "The US Federal Communications Commission has approved SpaceX's proposed Starmind constellation of up to one million satellites for orbital computing. SpaceX argues solar-powered infrastructure could help meet growing AI demand, but approval is not evidence that the system has been built or its economics proven.",
-          "detail": "ABC reports substantial deployment obligations stretching into the 2030s, while rivals question whether the proposed scale is realistic. The significant change is regulatory permission for a new infrastructure approach, not a new AI model, consumer subscription or Australian service available to try.",
-          "source": "ABC News / Reuters",
-          "url": "https://www.abc.net.au/news/2026-11-26/musk-spacex-datacentres-fcc/107428024",
-          "published": "26 November, 6:21 am AEDT; updated 7:36 am",
-          "tag": "Approved, not deployed"
-        },
-        {
-          "id": "us-section301-excess-capacity-tariff-package-20261125-20261126",
-          "storyKey": "us-section301-excess-capacity-tariff-package-20261125",
-          "category": "Australia & World",
-          "title": "Trump announces more tariffs, with Australia outside the latest group",
-          "summary": "The US has announced new excess-capacity tariffs targeting fourteen trading partners, including China, the EU, India and Japan, with separate measures against some Brazilian exports. Australia is not included in this latest package, although that does not remove earlier US duties on Australian goods.",
-          "detail": "For some Chinese products, the additional 20% levy would bring total duties to 45%; rates for other partners vary and interact with existing trade deals. The immediate significance is renewed uncertainty for global trade and supply chains, rather than a new across-the-board tariff on Australian exports.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-26/trump-new-tariffs-major-trading-partners/107425504",
-          "published": "26 November, 12:59 am AEDT; updated 1:00 am",
-          "tag": "Global trade"
-        },
-        {
-          "id": "leah-blyth-liberal-one-nation-defection-20261126-20261126",
-          "storyKey": "leah-blyth-liberal-one-nation-defection-20261126",
-          "category": "Australia & World",
-          "title": "Liberal senator Leah Blyth defects to One Nation",
-          "summary": "South Australian senator Leah Blyth has left the Liberals for One Nation, becoming Pauline Hanson's first senator from the state. A member of the opposition's shadow ministry and a former SA Liberal president, she says she has lost confidence in the party's ability to address the country's problems.",
-          "detail": "The move is a fresh parliamentary setback for Angus Taylor's Coalition, rather than another update on NSW coalition speculation. ABC reports that Blyth entered the Senate in February 2025 to fill Simon Birmingham's vacancy; reactions this morning underline growing competition for conservative voters.",
-          "source": "ABC News live",
-          "url": "https://www.abc.net.au/news/2026-11-26/federal-politics-live-blog-november-26/107427220",
-          "published": "26 November, morning live coverage from 6:20 am AEDT",
-          "tag": "Australian politics"
-        },
-        {
-          "id": "gaza-mohammad-abuelouf-family-strike-20261125-20261126",
-          "storyKey": "gaza-mohammad-abuelouf-family-strike-20261125",
-          "category": "Australia & World",
-          "title": "Israeli strike kills a Hamas security official and his family in Gaza",
-          "summary": "Gaza's Interior Ministry and medics say an Israeli strike killed senior Hamas security official Mohammad Abuelouf, his wife and two children in their apartment on Wednesday. Israel confirmed killing Abuelouf and said he had helped advance attacks.",
-          "detail": "Reuters describes it as the second killing of a senior Hamas security official within 24 hours. The deaths highlight continuing violence despite the ceasefire agreed in October 2025.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/israeli-strike-kills-hamas-official-his-wife-children-2026-11-25/",
-          "published": "25 November, 8:05 pm AEDT (9:05 am UTC)",
-          "tag": "International"
-        }
-      ],
-      "afternoon": {
-        "note": "New developments since this morning. Times are Sydney local unless noted.",
-        "checked": "2026-11-26T17:04:35+11:00",
-        "stories": [
-          {
-            "id": "australia-bom-summer-outlook-20261126-pm",
-            "storyKey": "australia-bom-summer-outlook-november-2026",
-            "category": "Australia & World",
-            "title": "Bureau forecasts a hotter than average summer across most of Australia",
-            "summary": "The Bureau of Meteorology's new summer outlook says above-average daytime and overnight temperatures are very likely across most of Australia. Its forecast comes as an active El Niño strengthens.",
-            "detail": "The bureau also expects below-average rainfall across much of the north-west and parts of the far south-east, including Tasmania. A seasonal outlook describes the odds over months, so local conditions and individual heatwaves will vary.",
-            "source": "ABC News; Bureau of Meteorology",
-            "url": "https://www.abc.net.au/news/2026-11-26/weather-bureau-predicts-another-long-hot-australian-summer/107424992",
-            "published": "26 Nov, 1:10 pm",
-            "tag": "Summer outlook"
-          },
-          {
-            "id": "australia-pbs-25-freeze-passes-parliament-20261126-pm",
-            "storyKey": "australia-pbs-25-dollar-freeze-extension-2030-proposal",
-            "category": "Australia & World",
-            "title": "Parliament passes the $25 PBS medicines freeze to 2030",
-            "summary": "The Senate has passed legislation extending the $25 maximum PBS co-payment for general patients until the end of 2030. The bill passed without amendment, completing its passage through Parliament.",
-            "detail": "The freeze keeps the general co-payment from rising with annual indexation over that period. Concession cardholders have a separate $7.70 co-payment freeze through the same period.",
-            "source": "Australian Government Department of Health",
-            "url": "https://www.health.gov.au/ministers/the-hon-mark-butler-mp/media/press-conference-with-minister-butler-canberra-26-november-2026",
-            "published": "26 Nov, 11:11 am live coverage",
-            "tag": "Legislation passed"
-          },
-          {
-            "id": "australia-gas-reservation-coalition-support-20261126-pm",
-            "storyKey": "australia-domestic-gas-reservation-senate-2026",
-            "category": "Australia & World",
-            "title": "Coalition says it will not oppose gas reservation bill",
-            "summary": "The Coalition has confirmed it will not oppose the government's domestic gas reservation legislation, giving the proposal a path through the Senate. The scheme aims to require major exporters to reserve up to 20% of gas production for Australian use.",
-            "detail": "The Coalition says it still has concerns about effects on investment and supply and is seeking amendments. Debate continues, so the support does not itself establish the final terms or an immediate reduction in household gas bills.",
-            "source": "The Guardian",
-            "url": "https://www.theguardian.com/australia-news/live/2026/nov/26/labor-anthony-albanese-pauline-hanson-one-nation-angus-taylor-coalition-ntwnfb",
-            "published": "26 Nov, 11:11 am live coverage",
-            "tag": "Coalition support"
-          }
-        ],
-        "morningChecked": "2026-11-26T08:23:38+11:00"
       }
     }
   ]
