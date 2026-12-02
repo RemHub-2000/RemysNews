@@ -138,7 +138,38 @@
           "published": "2 December 2026, 04:27 AEDT; updated 07:30",
           "tag": "Culture"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-02T17:02:57+11:00",
+        "stories": [
+          {
+            "id": "zip-proposed-demerger-us-australia-20261202-pm",
+            "storyKey": "zip-proposed-us-australia-demerger-20261202",
+            "category": "Technology",
+            "title": "Zip proposes splitting its Australian and US businesses",
+            "summary": "Zip is considering a demerger that would create two separately listed companies: Zip Australia would remain on the ASX, while Zip US would list on Nasdaq with depositary interests also quoted on the ASX. The company says each would have its own board, management and funding arrangements.",
+            "detail": "For your Zip account, the proposed structure makes future ownership and contracting arrangements worth watching, although the announcement does not say how existing supplier contracts would be handled. The split still requires final board and other approvals; if it proceeds and conditions are met, Zip expects completion by the end of 2027, with an update at its 19 February 2027 results.",
+            "source": "Zip Co ASX announcement",
+            "url": "https://announcements.asx.com.au/asxpdf/20261202/pdf/077c98dg4l96dp.pdf",
+            "published": "2 December, 8:36 am AEDT",
+            "tag": "Proposed demerger"
+          },
+          {
+            "id": "australia-september-quarter-gdp-20261202-pm",
+            "storyKey": "australia-september-2026-quarter-gdp-release",
+            "category": "Australia & World",
+            "title": "Australian growth slows to 0.3% in September quarter",
+            "summary": "The economy grew 0.3% in the September quarter, down from 0.5% in the previous quarter, according to the ABS. Growth was 1.9% over the year, while household consumption remained subdued.",
+            "detail": "Business investment rose 6.6% in the quarter, supported by data centres and energy projects, but imported equipment offset some of that contribution to GDP. These figures describe activity up to September, so they are a snapshot of earlier conditions rather than a reading on the economy today.",
+            "source": "Australian Bureau of Statistics",
+            "url": "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter",
+            "published": "2 December, 11:30 am AEDT",
+            "tag": "New economic data"
+          }
+        ],
+        "morningChecked": "2026-12-02T08:28:14+11:00"
+      }
     },
     {
       "date": "2026-12-01",
