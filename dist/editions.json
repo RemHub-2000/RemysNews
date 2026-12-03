@@ -138,7 +138,50 @@
           "published": "2 December 2026, 10:20 AEDT; updated 12:00",
           "tag": "Business"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-03T17:02:25+11:00",
+        "stories": [
+          {
+            "id": "sydney-heatwave-train-speed-restrictions-20261203-pm",
+            "storyKey": "sydney-early-december-2026-severe-heatwave",
+            "category": "Sydney & NSW",
+            "title": "Heat-related speed restrictions may delay Sydney trains",
+            "summary": "Transport for NSW has warned of possible train delays as speeds are adjusted for heat's effect on tracks. The restrictions add a practical travel impact as Sydney's heatwave continues.",
+            "detail": "Allow extra time and check your service before travelling, particularly during the afternoon. The Bureau also expects a hot night across Sydney, with minimum temperatures around 25C; actual conditions and service disruptions can change.",
+            "source": "The Guardian; Transport for NSW guidance",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
+            "published": "3 December, 3:02 pm AEDT (4:02 am UTC)",
+            "tag": "Travel update"
+          },
+          {
+            "id": "tesla-ai45-cancellation-report-20261203-pm",
+            "storyKey": "tesla-ai45-memory-revision-mid-2027-production",
+            "category": "Tesla",
+            "title": "Tesla reportedly scraps planned AI4.5 vehicle computer",
+            "summary": "Tesla has abandoned its planned AI4.5 vehicle chip after memory-bandwidth problems, The Information reports, citing people familiar with the matter. This is a more significant reported change than last month's reduction in its planned memory.",
+            "detail": "Reuters says Tesla is considering adapting AI5 or AI6 for vehicles, but has not decided on a replacement; Tesla did not provide Reuters with an immediate comment. Neither the report nor Tesla confirms a change to your Model Y, an upgrade programme or Australian software availability.",
+            "source": "Reuters, citing The Information",
+            "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
+            "published": "3 December, 11:40 am AEDT (12:40 am UTC)",
+            "tag": "Reported development"
+          },
+          {
+            "id": "openai-grok-build-model-access-agreement-20261203-pm",
+            "storyKey": "cursor-grok-build-rebrand-agents-window-open-beta-20261130",
+            "category": "AI",
+            "title": "OpenAI agrees to keep its models available in Grok Build",
+            "summary": "OpenAI and SpaceX have reached a new agreement to keep OpenAI models available in Grok Build, the coding product formerly known as Cursor, Reuters reports. The deal reverses OpenAI's earlier plan to end access and expands availability of its Astra models.",
+            "detail": "Grok Build says the GPT-6 family, including Astra and Sol 6.2, will be available. That gives developers another model choice inside the coding tool, although the report does not establish when every Australian account will see the models or what plan limits apply.",
+            "source": "Reuters; Grok Build product page",
+            "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
+            "published": "3 December, 11:04 am AEDT (12:04 am UTC)",
+            "tag": "Model access"
+          }
+        ],
+        "morningChecked": "2026-12-03T08:22:22+11:00"
+      }
     },
     {
       "date": "2026-12-02",
