@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2026-12-04",
+      "label": "Friday, 4 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-04T08:20:33+11:00",
+      "stories": [
+        {
+          "id": "nsw-native-forest-logging-2030-election-commitment-20261204-20261204",
+          "storyKey": "nsw-native-forest-logging-2030-election-commitment-20261204",
+          "category": "Sydney & NSW",
+          "title": "NSW Labor promises to end public native forest logging by 2030",
+          "summary": "The Minns government has committed to ending public native forest logging by 2030 if re-elected in March, with a $310 million transition package and $500 million to expand softwood plantations.",
+          "detail": "Most existing wood-supply agreements expire in December 2028, with the remaining regions following by June 2030. The announcement affects an estimated 800 to 1,000 workers in mills, harvesting and haulage, with compensation and transition support proposed. It's a major election commitment, not an immediate shutdown or a completed legislative change.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-04/nsw-labor-commits-to-ending-native-forest-logging-by-2030/107456852",
+          "published": "4 December 2026, 06:07 AEDT; updated 07:05",
+          "tag": "NSW policy"
+        },
+        {
+          "id": "asio-bondi-anniversary-hanukkah-copycat-threat-assessment-20261203-20261204",
+          "storyKey": "asio-bondi-anniversary-hanukkah-copycat-threat-assessment-20261203",
+          "category": "Sydney & NSW",
+          "title": "ASIO warns of copycat risk ahead of Bondi anniversary",
+          "summary": "ASIO has sent Jewish groups and NSW Police a threat assessment warning that Hanukkah and the first anniversary of the Bondi attack could heighten the risk of antisemitic violence over the coming fortnight.",
+          "detail": "NSW Police says it has strengthened operations around more than 30 public festival events. The anniversary falls on 14 December, with the antisemitism royal commission report due on 18 December. This is a new security assessment and policing response, separate from the earlier reporting about ASIO's priorities before the attack; it is not confirmation that a particular attack has been uncovered.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-03/asio-warns-copycat-bondi-terror-attack-risk/107459306",
+          "published": "3 December 2026, 20:05 AEDT; updated 20:09",
+          "tag": "Local security"
+        },
+        {
+          "id": "apple-app-store-awards-2026-winners-announced-20261203-20261204",
+          "storyKey": "apple-app-store-awards-2026-winners-announced-20261203",
+          "category": "Apple",
+          "title": "Apple names its App Store winners, with productivity in the mix",
+          "summary": "Apple's 2026 awards recognise (Not Boring) Camera on iPhone, Things 3 on Mac, Bevel on Apple Watch and Letterboxd on Apple TV, alongside games and cultural-impact selections.",
+          "detail": "The useful distinction is that these are awards for existing apps, not a batch of newly launched products. For work, Things 3's project and task organisation is the relevant pick; Hearing Buddy also received recognition for live captions processed on device. The new development is today's winners announcement, verified against Apple's own release, rather than an older feature roundup.",
+          "source": "9to5Mac; Apple announcement checked",
+          "url": "https://9to5mac.com/2026/12/03/2026-app-store-awards-winners/",
+          "published": "3 December 2026, 06:00 PST; 4 December, 01:00 AEDT",
+          "tag": "New announcement"
+        },
+        {
+          "id": "tesla-robotaxi-highway-operations-coming-soon-20261203-20261204",
+          "storyKey": "tesla-robotaxi-highway-operations-coming-soon-20261203",
+          "category": "Tesla",
+          "title": "Tesla signals highway rides for Robotaxi, without a launch date",
+          "summary": "Elon Musk says highway operations for Tesla's Robotaxi service are coming soon, a potentially important extension beyond the slower surface-street routes available to riders.",
+          "detail": "Not a Tesla App reports that no start date or first city was specified, so this is an announced intention, not confirmation that highway rides are live. It concerns Tesla's US ride-hailing service, not a newly enabled capability for privately owned Australian Model Ys; no Australian applicability has been confirmed.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5125/musk-tesla-cybercabs-to-start-driving-on-highways-soon",
+          "published": "3 December 2026",
+          "tag": "Announced, not released"
+        },
+        {
+          "id": "tesla-supercharger-voting-in-app-release-20261203-20261204",
+          "storyKey": "tesla-supercharger-voting-in-app-release-20261203",
+          "category": "Tesla",
+          "title": "Supercharger voting moves into the Tesla app",
+          "summary": "Tesla Charging has announced in-app Supercharger voting, with automatic sign-in replacing the separate website login; Not a Tesla App reports support in app version 4.63.0 and later.",
+          "detail": "Tesla's Australian voting site confirms five votes per quarterly round, with one vote per proposed location. The new app entry is reported under Charging, Badges and the 2026 Milestones section, although the tile's availability on every Australian account is not independently confirmed. If it is missing, the Australian website remains an option; votes help prioritise sites but do not guarantee construction.",
+          "source": "Not a Tesla App; Tesla Australia voting rules checked",
+          "url": "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app",
+          "published": "3 December 2026",
+          "tag": "App feature"
+        },
+        {
+          "id": "gemini-api-mid-conversation-instructions-tools-preview-20261203-20261204",
+          "storyKey": "gemini-api-mid-conversation-instructions-tools-preview-20261203",
+          "category": "AI",
+          "title": "Gemini agents can change rules and tools without restarting",
+          "summary": "Google has opened a developer preview that lets Gemini 4 agents update system instructions and available function tools partway through a conversation while retaining the earlier prompt cache, reducing repeated processing.",
+          "detail": "The Interactions API feature is available through the Gemini API, which supports Australia; it is not a setting in the consumer Gemini app, and MCP tool updates are not supported yet. A practical support-workflow idea is switching from drafting to approved account actions only after authentication. Google explicitly says the application must still authorise each action on the backend.",
+          "source": "Google; Gemini API regional documentation checked",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "published": "3 December 2026; official announcement",
+          "tag": "Developer preview"
+        },
+        {
+          "id": "google-labs-pillowfort-game-creation-launch-20261203-20261204",
+          "storyKey": "google-labs-pillowfort-game-creation-launch-20261203",
+          "category": "AI",
+          "title": "Google launches an editable AI game canvas, but Australia is waitlisted",
+          "summary": "Pillowfort is a new Google Labs experiment for creating and remixing playable 2D and 3D games, including changes made by sketching directly on the game canvas rather than relying only on chat prompts.",
+          "detail": "Projects can be shared as browser links or exported as ZIP files, but direct publishing to Google's Playground is still coming later. Access is rolling out to adults in seven initial countries, not Australia, where the announcement points to a waitlist. A future idea is a small interactive customer-engagement demo, but it is not something Australian users can assume they can open today.",
+          "source": "Google Labs",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "published": "3 December 2026; official launch announcement",
+          "tag": "Australia waitlist"
+        },
+        {
+          "id": "tech-firms-post-quantum-cryptography-joint-statement-dec2026-20261204",
+          "storyKey": "tech-firms-post-quantum-cryptography-joint-statement-dec2026",
+          "category": "Technology",
+          "title": "Major tech companies jointly urge faster encryption migration",
+          "summary": "Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Cloudflare and Oracle have backed US guidance urging organisations to accelerate adoption of NIST's post-quantum cryptography standards.",
+          "detail": "Fresh reporting follows the companies' late-Wednesday US statement, with the official text confirming their support for migration across internet infrastructure. This is an infrastructure-security call to organisations, not a consumer software release, and the statement does not disclose a working attack against a particular app or service. The relevant business question is how critical vendors are planning the transition, rather than assuming one password change resolves it.",
+          "source": "OpenAI joint statement; Reuters reporting checked",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "published": "2 December 2026, US-dated statement; reported 3 December, 04:07 UTC",
+          "tag": "Cybersecurity"
+        },
+        {
+          "id": "india-delimitation-reform-upper-house-passage-20261203-20261204",
+          "storyKey": "india-delimitation-reform-upper-house-passage-20261203",
+          "category": "Australia & World",
+          "title": "India passes a major parliamentary and electoral overhaul",
+          "summary": "India's upper house has passed the bills enabling a larger lower house, redrawn constituencies and implementation of a one-third reservation of seats for women, completing parliamentary passage on Thursday.",
+          "detail": "The lower house is expected to grow from 543 members to nearly 850, using 2011 census figures to redraw boundaries. Narendra Modi's government argues the changes reflect population shifts, while opponents fear boundaries could be manipulated to favour the ruling party. The reform is a major change to representation ahead of the 2029 election, not an election result.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-04/india-delimitation-bill-passes/107454390",
+          "published": "4 December 2026, 01:28 AEDT; updated 02:29",
+          "tag": "India"
+        },
+        {
+          "id": "kyiv-obolon-shopping-centre-strike-20261203-20261204",
+          "storyKey": "kyiv-obolon-shopping-centre-strike-20261203",
+          "category": "Australia & World",
+          "title": "A new Kyiv strike hits a shopping centre and kills four",
+          "summary": "Four people were killed at a shopping centre in Kyiv's Obolon district and another person died elsewhere in the capital during Thursday's attacks, Ukrainian authorities said; twenty people were taken to hospital.",
+          "detail": "This is a separate attack from Wednesday's strikes reported yesterday, not a revised version of that casualty count. Infrastructure was damaged across seven regions and six lost power, according to Ukrainian officials. Repair crews are working on energy and transport links as repeated attacks deepen the pressure on civilians.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-04/russian-strike-on-kyiv-shopping-mall-kills-four/107459536",
+          "published": "4 December 2026, 00:30 AEDT; updated 05:05",
+          "tag": "Ukraine"
+        },
+        {
+          "id": "nepal-august-flood-missing-3915-declared-dead-20261203-20261204",
+          "storyKey": "nepal-august-flood-missing-3915-declared-dead-20261203",
+          "category": "Australia & World",
+          "title": "Nepal declares 3,915 flood-missing people dead",
+          "summary": "Nepal has formally declared dead thousands of people missing since the August floods, including 623 foreigners from nineteen countries, allowing families to obtain death certificates and seek financial assistance.",
+          "detail": "The new development is the legal declaration, not a new flood or the recovery of thousands of bodies. ABC reports that an Australian family remains among those missing, with a relative criticising the communication and end of search efforts. Authorities say further cases will be verified as identification work continues.",
+          "source": "ABC News / Reuters",
+          "url": "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216",
+          "published": "3 December 2026, 19:19 AEDT; updated 21:07",
+          "tag": "Disaster aftermath"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "label": "Thursday, 3 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -956,166 +1096,6 @@
           }
         ],
         "morningChecked": "2026-11-28T08:24:50+11:00"
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "label": "Friday, 27 November 2026",
-      "note": "Morning edition. Times are Sydney local unless noted. Material follow-ups lead with what changed; staged releases and unproven claims are labelled.",
-      "checked": "2026-11-27T08:23:34+11:00",
-      "stories": [
-        {
-          "id": "nsw-artc-regional-interstate-rail-industrial-action-nov2026-20261127",
-          "storyKey": "nsw-artc-regional-interstate-rail-industrial-action-nov2026",
-          "category": "Sydney & NSW",
-          "title": "NSW rail strike called off after late Fair Work hearing",
-          "summary": "The planned week-long rail action was suspended after Thursday evening's Fair Work Commission hearing, reversing yesterday's shutdown warning. Sydney Trains says the Hunter and Southern Highlands lines can run their normal Friday timetables.",
-          "detail": "The dispute is not resolved: the union says it will comply with the order but is warning of further action once it lifts. If you have a regional or interstate booking, confirm the specific service with TrainLink, since alternative arrangements had already been planned; do not assume the earlier blanket cancellation warning still applies.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-26/nsw-passenger-trains-strike-suspended-after-fair-work-hearing/107428948",
-          "published": "26 November, 7:17 pm AEDT; substantive update 10:17 pm",
-          "tag": "Material update"
-        },
-        {
-          "id": "sydney-landmark-missing-apartment-deposits-nov2026-20261127",
-          "storyKey": "sydney-landmark-missing-apartment-deposits-nov2026",
-          "category": "Sydney & NSW",
-          "title": "Almost 300 Sydney apartment buyers face uncertainty over missing deposits",
-          "summary": "Developer Landmark is pursuing a law firm and solicitor over more than $24 million in missing deposits affecting developments at Dee Why and Blacktown. Buyers had expected to settle between this week and early next year, but the alleged failure to transfer trust money has left them in limbo.",
-          "detail": "The Law Society of NSW has suspended the solicitor's practising certificate and appointed a manager to the firm. The Supreme Court matter returns on 30 November; these are ongoing proceedings, not a finding about where the funds went or a guarantee that buyers will recover them.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-26/landmark-dee-why-blacktown-projects-missing-unit-deposits-sydney/107431556",
-          "published": "26 November, 7:23 pm AEDT",
-          "tag": "Sydney housing"
-        },
-        {
-          "id": "apple-australia-black-friday-event-live-20261127-20261127",
-          "storyKey": "apple-australia-black-friday-event-live-20261127",
-          "category": "Apple",
-          "title": "Apple's Australian Black Friday event is live, but the benefit is future credit",
-          "summary": "Apple's four-day shopping event has started in Australia, offering gift cards of up to A$420 with eligible purchases from 27 to 30 November. This is credit for a later purchase, not an immediate reduction in the advertised hardware price.",
-          "detail": "MacRumors reported the Australian launch at 8:37 am PST on 26 November, which is 3:37 am today in Sydney, and Apple's Australian page confirms the dates and local maximum. Eligibility varies by product, with many newer models excluded; this is not an advertised Apple TV 4K price cut, so compare the actual checkout price and how useful the gift card would be.",
-          "source": "MacRumors, checked against Apple Australia",
-          "url": "https://www.macrumors.com/2026/11/26/apple-2026-black-friday-offer-now-rolling-out/",
-          "published": "27 November, 3:37 am AEDT (26 November, 8:37 am PST)",
-          "tag": "Live in Australia"
-        },
-        {
-          "id": "tesla-manual-fast-charge-preconditioning-release-20264431-20261127",
-          "storyKey": "tesla-manual-fast-charge-preconditioning-release-20264431",
-          "category": "Tesla",
-          "title": "Tesla's new release notes turn manual battery preconditioning from code hint into feature",
-          "summary": "Release notes for software 2026.44.3.1 now describe manual battery preparation before fast charging, including a mobile-app control at Charging > Precondition for Fast Charging. The app route requires version 4.63.0, and Model Y is among the listed compatible models.",
-          "detail": "Not a Tesla App labels the feature worldwide, but the release is at an early stage and I have not independently confirmed an Australian rollout to your car. This is more substantive than the earlier unreleased-code reports: the feature is now documented in a software release, although receiving it still depends on the vehicle update and compatibility.",
-          "source": "Not a Tesla App, published vehicle release notes",
-          "url": "https://www.notateslaapp.com/software-updates/version/2026.44.3.1/release-notes",
-          "published": "26 November, release date",
-          "tag": "Early software release"
-        },
-        {
-          "id": "tesla-fsd-v15-december-holiday-wide-release-announcement-20261127",
-          "storyKey": "tesla-fsd-v15-december-holiday-wide-release-announcement",
-          "category": "Tesla",
-          "title": "FSD v15 reaches some older AI4 Model Ys without a bumper camera",
-          "summary": "The latest reported expansion of FSD v15 includes pre-refresh Model Ys equipped with AI4 hardware but no front bumper camera. That widens the group beyond the newer vehicles seen in the initial rollout, rather than establishing that every older Model Y is now eligible.",
-          "detail": "Owner reports describe improved parking alongside lag and visual artefacts in Reality View, so these are early impressions, not independent safety results. The report does not confirm Australian availability or support for other hardware generations; your car's model year alone is not enough to infer eligibility, and driver supervision remains essential.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras",
-          "published": "26 November, US publication date",
-          "tag": "Staged rollout update"
-        },
-        {
-          "id": "sydney-ante-ai-operated-software-business-nov2026-20261127",
-          "storyKey": "sydney-ante-ai-operated-software-business-nov2026",
-          "category": "AI",
-          "title": "Sydney's 'zero-human company' experiment still has humans doing the work",
-          "summary": "ABC reports that Sydney entrepreneur Lambros Photios has launched Ante, using chatbots to sell AI-created productivity software, with a goal of removing daily human input by March. He says the team currently spends about two hours a day on it, so the fully autonomous business is an ambition, not a demonstrated outcome.",
-          "detail": "The useful design detail is that AI agents are kept away from payments and security-critical systems, while conventional scripts handle billing. My suggested application for customer success: let an agent triage routine product questions and draft a response, but retain human review for commitments, sensitive data and anything affecting a customer's money.",
-          "source": "ABC Science",
-          "url": "https://www.abc.net.au/news/science/2026-11-27/what-is-a-zero-human-company/107410116",
-          "published": "27 November, 5:00 am AEDT",
-          "tag": "Reported experiment"
-        },
-        {
-          "id": "flight-centre-third-party-accommodation-cyberincident-20261126-20261127",
-          "storyKey": "flight-centre-third-party-accommodation-cyberincident-20261126",
-          "category": "Technology",
-          "title": "Flight Centre investigates a third-party breach involving customer travel details",
-          "summary": "Flight Centre says unusual activity in an accommodation-booking system may have exposed a significant number of customer records, including limited passport details in a small proportion. Its leisure brands include Flight Centre, Travel Associates and Cruiseabout; the company says flight and corporate travel bookings were not affected.",
-          "detail": "The number of records actually extracted is still unknown, and payment or banking information had not been affected at the time of the statement. The immediate practical risk is convincing booking-related phishing: verify unexpected requests through an independently opened official channel, and do not assume a message is genuine because it knows your itinerary.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-26/flight-centre-investigating-cyber-breach-passports-details/107432534",
-          "published": "26 November, 9:41 pm AEDT; updated 10:32 pm",
-          "tag": "Cybersecurity"
-        },
-        {
-          "id": "australia-domestic-gas-reservation-senate-2026-20261127",
-          "storyKey": "australia-domestic-gas-reservation-senate-2026",
-          "category": "Australia & World",
-          "title": "Final gas-reservation vote slips to February despite Senate progress",
-          "summary": "The new development after yesterday's Coalition support is a delay: Reuters reports that the final vote on the gas-reservation legislation has been deferred until February 2027. The Senate passed its second reading, but the measure is not yet law.",
-          "detail": "The proposal would reserve up to a fifth of LNG output for domestic use, with the scheme intended to start in January 2028. It is designed to improve supply, not deliver an immediate reduction in household gas bills.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/business/energy/australia-set-pass-law-lng-exporters-reserve-more-gas-domestic-use-2026-11-26/",
-          "published": "26 November, report updated after the Senate debate",
-          "tag": "Material update"
-        },
-        {
-          "id": "kuwait-italian-technicians-gulf-shipping-attacks-20261126-20261127",
-          "storyKey": "kuwait-italian-technicians-gulf-shipping-attacks-20261126",
-          "category": "Australia & World",
-          "title": "Two Italian technicians killed in Kuwait as Gulf attacks continue",
-          "summary": "Two Italian workers at an air-defence surveillance station in Kuwait have died after a drone strike that Kuwait and Italy attributed to Iran. Iran denies responsibility, so the attribution remains disputed.",
-          "detail": "Separately, a British maritime monitor says two tankers were hit by unidentified projectiles near the Strait of Hormuz, with their crews reported safe. Together with reported Houthi attacks on Saudi oil infrastructure, the incidents underline continuing risks to regional civilians and energy shipping; they do not establish who carried out every attack.",
-          "source": "ABC News / Reuters / AP",
-          "url": "https://www.abc.net.au/news/2026-11-27/italians-killed-in-kuwait-attack-iran/107432996",
-          "published": "27 November, 2:19 am AEDT; updated 4:58 am",
-          "tag": "International"
-        },
-        {
-          "id": "trump-putin-pullback-ukraine-energy-warning-20261126-20261127",
-          "storyKey": "trump-putin-pullback-ukraine-energy-warning-20261126",
-          "category": "Australia & World",
-          "title": "Trump urges a Russian pullback, while Ukraine warns of more energy attacks",
-          "summary": "Donald Trump has publicly urged Vladimir Putin to end military aggression across Europe, but the latest comments do not amount to a ceasefire or agreed territorial settlement. US mediator Jared Kushner says talks remain deadlocked over territory.",
-          "detail": "Ukraine says Russia is preparing another major strike on energy infrastructure, while crews are restoring electricity in six regions after Wednesday night's missile and drone attacks. The substantive picture is continued military pressure alongside stalled diplomacy, rather than a breakthrough following last week's meetings in China.",
-          "source": "ABC News / Reuters / AP",
-          "url": "https://www.abc.net.au/news/2026-11-27/trump-urges-putin-to-pull-back-military-aggression/107433138",
-          "published": "27 November, 4:03 am AEDT",
-          "tag": "Ukraine"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless noted.",
-        "checked": "2026-11-27T16:58:17+11:00",
-        "stories": [
-          {
-            "id": "australia-gas-reservation-passes-parliament-20261127-pm",
-            "storyKey": "australia-domestic-gas-reservation-senate-2026",
-            "updatesStoryId": "australia-domestic-gas-reservation-senate-2026-20261127",
-            "category": "Australia & World",
-            "title": "Gas reservation scheme passes Parliament",
-            "summary": "Parliament has passed the national gas reservation scheme, with the House of Representatives approving the amended bills this morning. That changes the position reported in this morning's briefing, which said the final vote had been pushed to February.",
-            "detail": "From January 2028, the scheme is intended to require Australia's largest gas exporters to reserve up to 20 per cent of their product for domestic use. The government expects more local supply to put downward pressure on prices, but has not promised a specific reduction in household bills.",
-            "source": "ABC News, with Region Canberra",
-            "url": "https://www.abc.net.au/news/2026-11-27/federal-politics-live-blog-november-27/107431796",
-            "published": "27 November, 8:50 am AEDT update",
-            "tag": "Material update"
-          },
-          {
-            "id": "queensland-frances-crawford-murder-verdict-20261127-pm",
-            "storyKey": "queensland-frances-crawford-murder-verdict-20261127",
-            "category": "Australia & World",
-            "title": "Robert Crawford found guilty of murdering Frances Crawford",
-            "summary": "A Brisbane jury has found former RAAF pilot Robert Crawford guilty of murdering his wife, Frances Crawford, at their Queensland home in 2024. The verdict followed a five-week trial and more than three days of jury deliberations.",
-            "detail": "Prosecutors alleged Crawford killed his wife and staged the scene to resemble a lawnmower accident. His defence had argued that her death was an accident.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-11-27/ex-raaf-pilot-robert-crawford-found-guilty-of-wife-s-murder/107430874",
-            "published": "27 November, 3:07 pm AEDT",
-            "tag": "Court verdict"
-          }
-        ],
-        "morningChecked": "2026-11-27T08:23:34+11:00"
       }
     }
   ]
