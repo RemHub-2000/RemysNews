@@ -1,6 +1,134 @@
 {
   "editions": [
     {
+      "date": "2026-12-05",
+      "label": "Saturday, 5 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-05T08:21:50+11:00",
+      "stories": [
+        {
+          "id": "nsw-social-housing-register-october-73121-record-20261205",
+          "storyKey": "nsw-social-housing-register-october-73121-record",
+          "category": "Sydney & NSW",
+          "title": "NSW social housing queue reaches a record 73,121 households",
+          "summary": "New ABC reporting this morning puts October's social housing waiting list at a record 73,121 households. More than 4,000 households joined the register over the last financial year, while 1,757 new social homes were built, illustrating how far demand is running ahead of supply.",
+          "detail": "Housing Minister Rose Jackson points to the existing $6.6 billion programme for 8,400 new public homes and repairs to about 33,500 more, not a new funding announcement today. The pressure extends beyond Sydney: community providers warn that regional areas are missing out on much of the new investment.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-05/social-housing-waiting-list-record-nsw/107443872",
+          "published": "5 December 2026, 7:32 am AEDT",
+          "tag": "Housing"
+        },
+        {
+          "id": "cadia-contamination-class-action-discovery-hearing-20261204-20261205",
+          "storyKey": "cadia-contamination-class-action-discovery-hearing-20261204",
+          "category": "Sydney & NSW",
+          "title": "Cadia contamination case progresses, with trial expected in 2028",
+          "summary": "A NSW Supreme Court directions hearing on Friday advanced the discovery process in the community class action against Newmont's Cadia goldmine near Orange. Neighbours allege arsenic, heavy metals and PFAS have reached more than 2,000 properties; Newmont denies contaminating surrounding land and water.",
+          "detail": "The company accepts that tailings dust became airborne in 2019 and acknowledges historical use of PFAS-containing firefighting foam, but disputes the alleged offsite contamination and harm. These remain contested allegations, not court findings: further directions are expected in April 2027, with trial in March 2028, and the defence itself was filed in May.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-04/goldmine-denies-class-action-pollution-allegations/107463148",
+          "published": "4 December 2026, 7:18 pm AEDT",
+          "tag": "Environment"
+        },
+        {
+          "id": "tesla-fsd-v14-china-rollout-partial-approval-20261204-20261205",
+          "storyKey": "tesla-fsd-v14-china-rollout-partial-approval-20261204",
+          "category": "Tesla",
+          "title": "FSD v14 starts reaching Chinese owners after a lengthy wait",
+          "summary": "Not a Tesla App reports that Chinese owners with Hardware 4 Model S, 3, X and Y vehicles are receiving FSD v14.3.8, following reported partial regulatory approval. This is an actual reported software rollout, rather than another forecast of approval, although its scale and the precise regulatory conditions remain unclear.",
+          "detail": "The system is marketed locally as Tesla Assisted Driving and still requires supervision; this is not permission for driverless operation. It is significant progress in a major Tesla market, but does not confirm a new Australian release or entitlement for your Model Y: Tesla's Australian guidance says eligibility and software delivery vary by vehicle.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5132/tesla-fsd-v14-finally-starts-rolling-out-in-china",
+          "published": "4 December 2026, source publication date",
+          "tag": "Staged overseas rollout"
+        },
+        {
+          "id": "gemini-4-neon-google-search-ai-mode-rollout-20261204-20261205",
+          "storyKey": "gemini-4-neon-google-search-ai-mode-rollout-20261204",
+          "category": "AI",
+          "title": "Gemini 4 Neon moves into Search for paying subscribers",
+          "summary": "Google is rolling Gemini 4 Neon into Search's AI Mode for Google AI Pro and Ultra subscribers worldwide, with selection through the model menu. The new development is Search access, not a new model launch: Neon itself arrived in November, while Hydrogen remains the default.",
+          "detail": "Australia has Google AI Pro, but a worldwide rollout does not guarantee the new menu is already visible on your particular account. Suggested work experiment: ask it to assemble a pre-meeting brief from a customer's latest public announcements, with a dated source for each claim and three questions to explore, then check the links before using it.",
+          "source": "9to5Google",
+          "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+          "published": "4 December 2026, 3:00 am PST, equivalent to 10:00 pm AEDT",
+          "tag": "Rolling out"
+        },
+        {
+          "id": "grok-bot-apple-health-connector-20261204-20261205",
+          "storyKey": "grok-bot-apple-health-connector-20261204",
+          "category": "AI",
+          "title": "Grok Bot can now read selected Apple Health data",
+          "summary": "Grok Bot's latest iPhone update adds an Apple Health connector for questions about steps, sleep and workouts. The Australian App Store listing now advertises the integration, and 9to5Mac reports it appears under Connect apps, then iPhone, after updating.",
+          "detail": "Access is permission-based and read-only, but permitted health data is sent to Grok to answer your questions, so this is not on-device-only processing. Suggested personal experiment: request a simple comparison of this week's activity with last week's, sharing only the categories needed; treat the result as a convenience summary, not medical advice.",
+          "source": "9to5Mac and Australian App Store",
+          "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
+          "published": "4 December 2026, 12:47 pm PST, equivalent to 5 December, 7:47 am AEDT",
+          "tag": "Released"
+        },
+        {
+          "id": "qwen4-35b-a3b-open-weight-model-release-20261204-20261205",
+          "storyKey": "qwen4-35b-a3b-open-weight-model-release-20261204",
+          "category": "AI",
+          "title": "Qwen 4 gives self-hosted AI another practical option",
+          "summary": "Hugging Face's 4 December launch notes announce Alibaba's open-weight Qwen4-35B-A3B, supporting text, image and video input with a native one-million-token context window under Apache 2.0. Day-one support includes common deployment tools and Apple Silicon's MLX ecosystem.",
+          "detail": "The useful distinction is downloadable weights rather than access limited to a hosted chat service; that creates a route to self-hosted document and transcript workflows, including in Australia. Suggested experiment: compare action-item extraction on a synthetic meeting transcript, but check hardware requirements and the chosen hosting service's data handling before considering real customer material.",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/qwen4",
+          "published": "4 December 2026, launch post date",
+          "tag": "Open-weight release"
+        },
+        {
+          "id": "woolworths-customer-database-breach-20261204-20261205",
+          "storyKey": "woolworths-customer-database-breach-20261204",
+          "category": "Technology",
+          "title": "Woolworths breach exposes customer details, with scale still being assessed",
+          "summary": "Woolworths says criminals accessed a database containing 14 million customers, although the actual number affected is still being established. Accessed information includes names, birth dates, addresses, email addresses, phone numbers and Everyday Rewards numbers; the company says passwords, bank details and credit card information were not affected.",
+          "detail": "The database has been contained and Everyday Rewards app and website access was restricted as a precaution, while shopping continued. Be particularly cautious about convincing rewards, delivery or account-verification messages: my practical suggestion is to open the retailer's app or website directly rather than following an unsolicited link.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
+          "published": "4 December 2026, 3:20 pm AEDT; updated 5:10 pm",
+          "tag": "Data breach"
+        },
+        {
+          "id": "papua-independence-anniversary-riots-death-toll-20261204-20261205",
+          "storyKey": "papua-independence-anniversary-riots-death-toll-20261204",
+          "category": "Australia & World",
+          "title": "At least 62 killed in unrest across Indonesia's Papua region",
+          "summary": "Indonesian authorities say at least 62 people have died in Papua following riots around the independence declaration's anniversary, with the largest reported toll in Wamena. Homes, businesses and public infrastructure were attacked, and residents have fled to police and military facilities.",
+          "detail": "Police say false claims that 18 Papuan students were killed on Sulawesi helped inflame the violence; that claim should not be repeated as an established casualty count. President Prabowo Subianto has ordered an investigation, while the national human rights commission has urged restraint and protection against further communal violence.",
+          "source": "ABC News and Reuters",
+          "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336",
+          "published": "4 December 2026, 5:45 pm AEDT",
+          "tag": "Regional crisis"
+        },
+        {
+          "id": "uk-france-russia-alleged-transcript-diplomatic-dispute-20261204-20261205",
+          "storyKey": "uk-france-russia-alleged-transcript-diplomatic-dispute-20261204",
+          "category": "Australia & World",
+          "title": "Britain and France reject alleged call transcript as Russia summons envoys",
+          "summary": "Britain and France accuse Moscow of using disinformation to obstruct Ukraine peace efforts after Russia summoned their ambassadors over an alleged leaders' phone transcript. London and Paris say the document is fabricated, while the Kremlin maintains it is authentic without providing evidence.",
+          "detail": "The immediate significance is diplomatic: Russia is invoking the alleged conversation to challenge Europe's participation in peace negotiations, which European officials insist cannot proceed without them. There is no verified recording establishing the purported conversation, so its claims should not be treated as evidence of European policy.",
+          "source": "ABC News and AFP",
+          "url": "https://www.abc.net.au/news/2026-12-05/uk-and-france-accuse-russia-over-fake-transcript/107465078",
+          "published": "5 December 2026, 5:54 am AEDT",
+          "tag": "Ukraine diplomacy"
+        },
+        {
+          "id": "woolworths-prices-dropped-federal-court-judgment-20261204-20261205",
+          "storyKey": "woolworths-prices-dropped-federal-court-judgment-20261204",
+          "category": "Australia & World",
+          "title": "Federal Court rules Woolworths' advertised discounts misled shoppers",
+          "summary": "In a separate development from the cyber incident, the Federal Court found the 12 sample Prices Dropped promotions tested at trial were misleading. The judge said the higher reference prices had not applied for a reasonable period, identifying 12 weeks as the benchmark in this case.",
+          "detail": "The ACCC will seek substantial penalties, but no fine has yet been set and further case management is due in February. For anyone working in customer engagement, the practical takeaway is that a discount claim must be supported by the price customers genuinely experienced, not merely an accurately printed previous price.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396",
+          "published": "4 December 2026, 10:38 am AEDT; updated 3:42 pm",
+          "tag": "Consumer protection"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "label": "Friday, 4 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -1003,142 +1131,6 @@
           }
         ],
         "morningChecked": "2026-11-29T08:28:46+11:00"
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "label": "Saturday, 28 November 2026",
-      "note": "Morning edition. Times are Sydney local unless noted. Election outcomes remain pending; proposed transactions and released features are distinguished.",
-      "checked": "2026-11-28T08:24:50+11:00",
-      "stories": [
-        {
-          "id": "sydney-east-australia-weekend-storms-20261128-20261128",
-          "storyKey": "sydney-east-australia-weekend-storms-20261128",
-          "category": "Sydney & NSW",
-          "title": "Sydney faces an afternoon and evening storm risk",
-          "summary": "Heavy rain and severe thunderstorms are possible in Sydney this afternoon and evening as a moisture-laden system crosses eastern Australia. ABC's meteorologist says flash flooding is the main concern, with damaging winds and hail a lesser risk.",
-          "detail": "The broader rainband stretches through NSW, with river rises also possible in several already-wet catchments. If you are planning an outdoor afternoon around Epping or driving out of Sydney, check the latest Bureau warnings and radar before leaving; this is a forecast risk, not confirmation that every suburb will be hit.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-28/australia-wild-weekend-weather-caps-off-wettest-el-nino-spring/107435544",
-          "published": "28 November, 6:14 am AEDT",
-          "tag": "Today"
-        },
-        {
-          "id": "rory-amon-child-sexual-assault-sentencing-20261127-20261128",
-          "storyKey": "rory-amon-child-sexual-assault-sentencing-20261127",
-          "category": "Sydney & NSW",
-          "title": "Former NSW MP Rory Amon sentenced to two years in prison",
-          "summary": "Former Pittwater Liberal MP Rory Amon has been jailed for the rape and indecent assault of a 13-year-old boy, following guilty verdicts earlier this month. He must serve at least one year and three months before becoming eligible for parole.",
-          "detail": "Friday's sentencing is the new development, rather than a fresh allegation or the start of a trial. The judge said imprisonment was necessary to deter offending of this nature, and Amon will be eligible for parole in February 2028.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-27/former-nsw-liberal-mp-rory-amon-jailed-2-years-rape-13yo-boy/107435644",
-          "published": "27 November, 4:36 pm AEDT; updated 4:56 pm",
-          "tag": "Sentencing"
-        },
-        {
-          "id": "apple-chile-fne-app-store-antitrust-lawsuit-20261127-20261128",
-          "storyKey": "apple-chile-fne-app-store-antitrust-lawsuit-20261127",
-          "category": "Apple",
-          "title": "Chile seeks an App Store overhaul and US$80 million fine against Apple",
-          "summary": "Chile's competition watchdog has filed an antitrust case alleging Apple abuses its position in iPhone app distribution and in-app payments. It is seeking a fine of roughly US$80 million and orders allowing competing app stores, sideloading and alternative payment arrangements.",
-          "detail": "This is a lawsuit and a request for remedies, not a court ruling or an Australian App Store change. 9to5Mac published its report at 12:31 pm PST on 27 November, which is 7:31 am today in Sydney, and links the regulator's complaint; the wider significance is another jurisdiction challenging Apple's control of app commerce.",
-          "source": "9to5Mac, with the Chilean regulator's complaint",
-          "url": "https://9to5mac.com/2026/11/27/apple-faces-potential-80-million-fine-and-app-store-overhaul-in-chile/",
-          "published": "28 November, 7:31 am AEDT (27 November, 12:31 pm PST)",
-          "tag": "New antitrust case"
-        },
-        {
-          "id": "tesla-emag-manufacturing-assets-acquisition-filing-2026-20261128",
-          "storyKey": "tesla-emag-manufacturing-assets-acquisition-filing-2026",
-          "category": "Tesla",
-          "title": "Tesla seeks approval for an acquisition involving German machine-tool maker EMAG",
-          "summary": "Tesla has filed a proposed acquisition involving EMAG, a German supplier of precision manufacturing equipment, with Germany's competition regulator. Reporting that surfaced on Friday connects the move with Tesla's push into robotics, but the transaction still needs approval and financial terms have not been disclosed.",
-          "detail": "The strategic possibility is greater control over specialist machinery used to make complex metal components, including parts relevant to humanoid robots. A direct link to specific Optimus production targets is not confirmed by either company, and there is no announced change to Australian vehicle servicing or your Model Y's capabilities.",
-          "source": "Not a Tesla App, corroborated by Reuters-syndicated reporting",
-          "url": "https://www.notateslaapp.com/news/5099/tesla-moves-to-buy-german-robotics-manufacturer",
-          "published": "27 November, US publication date; filing reported publicly on Friday",
-          "tag": "Proposed acquisition"
-        },
-        {
-          "id": "macwhisper-16-voice-recognition-and-1601-release-2026-20261128",
-          "storyKey": "macwhisper-16-voice-recognition-and-1601-release-2026",
-          "category": "AI",
-          "title": "MacWhisper can remember named speakers across recordings",
-          "summary": "New reporting highlights MacWhisper 16's ability to learn the voices of people you have named, then suggest or assign their names in later transcripts and after live meetings. The developer's release notes confirm that voice analysis and storage happen on the Mac, and a subsequent 16.0.1 update fixes YouTube download errors.",
-          "detail": "Voice matching requires Pro, Apple silicon and on-device transcription with speaker detection; no Australian-specific restriction was identified, but optional cloud AI services are a separate privacy consideration. My suggested experiment: with participants' consent and work approval, transcribe two recurring customer calls, confirm the voice matches, then use the corrected transcript to draft actions and follow-ups for human review.",
-          "source": "9to5Mac, checked against the developer's release notes",
-          "url": "https://9to5mac.com/2026/11/27/macwhisper-now-remembers-speakers-voices-across-recordings/",
-          "published": "28 November, 8:08 am AEDT reporting; version 16 released this week",
-          "tag": "Released Mac feature"
-        },
-        {
-          "id": "meta-india-automated-content-takedowns-disclosures-nov2026-20261128",
-          "storyKey": "meta-india-automated-content-takedowns-disclosures-nov2026",
-          "category": "Technology",
-          "title": "Meta's automated restrictions in India face a political and court challenge",
-          "summary": "Reuters reports that Meta restricted 5.44 million items in India in the first half of 2026, a roughly 130-fold rise on the preceding six months. Meta attributes the increase to automated removal of identical content under Indian law.",
-          "detail": "The opposition Congress party alleges the system is also blocking unrelated political posts and is challenging it in court. Those allegations are disputed; the story highlights how automation can amplify both compliance demands and potential moderation mistakes.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/what-is-modis-automated-takedown-law-which-has-embroiled-meta-political-storm-2026-11-27/",
-          "published": "27 November, 10:57 pm AEDT (11:57 am UTC)",
-          "tag": "Platform governance"
-        },
-        {
-          "id": "victorian-state-election-polling-day-20261128-20261128",
-          "storyKey": "victorian-state-election-polling-day-20261128",
-          "category": "Australia & World",
-          "title": "Victoria votes today, with the result still to come",
-          "summary": "Victorians are choosing their next state government today, with Labor's Ben Carroll seeking a fourth consecutive term for the party and Liberal leader Jess Wilson trying to end twelve years of Labor rule. Polling booths run from 8 am to 6 pm AEDT, with results expected to start arriving after that.",
-          "detail": "A late Coalition proposal for a 90-year lease over Melbourne's sewerage network has become a prominent campaign dispute, with One Nation messaging voters against it. Heavy rain may complicate travel to voting centres, but no result is known this morning and campaign forecasts should not be treated as one.",
-          "source": "ABC News live",
-          "url": "https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038",
-          "published": "28 November, live coverage from 7:00 am AEDT",
-          "tag": "Election day"
-        },
-        {
-          "id": "un-fao-wfp-hunger-hotspots-dec2026-may2027-20261128",
-          "storyKey": "un-fao-wfp-hunger-hotspots-dec2026-may2027",
-          "category": "Australia & World",
-          "title": "UN agencies warn hunger will worsen in sixteen global hotspots",
-          "summary": "The FAO and World Food Programme warn that hunger is likely to worsen in sixteen hotspots over the next six months, up from thirteen in their previous report. Sudan, South Sudan, Somalia, northern Nigeria and Yemen face the gravest threats.",
-          "detail": "The new assessment combines conflict, displacement, extreme weather and shrinking aid budgets. It warns of famine risks in parts of Africa, rather than declaring that every listed hotspot is already experiencing famine.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/business/environment/un-warns-famine-risks-rising-hunger-hotspots-increase-2026-11-27/",
-          "published": "27 November, 8:02 pm AEDT (9:02 am UTC)",
-          "tag": "Humanitarian warning"
-        },
-        {
-          "id": "taiwan-nine-in-one-local-elections-20261128-20261128",
-          "storyKey": "taiwan-nine-in-one-local-elections-20261128",
-          "category": "Australia & World",
-          "title": "Taiwan's local elections carry wider political and energy implications",
-          "summary": "Taiwan votes today for more than 11,000 local government positions, in elections seen as a test of President Lai Ching-te's governing party ahead of the 2028 presidential race. Housing, jobs and transport dominate many campaigns, even as Beijing closely watches the outcome.",
-          "detail": "A nuclear-power referendum is being held alongside the local elections, making energy policy another issue to watch. For Australia, Taiwan's role in semiconductor supply chains and its purchases of Australian coal and LNG give the results significance beyond local politics; results are expected later today, not available this morning.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-28/what-are-taiwan-nine-in-one-elections/107433590",
-          "published": "28 November, 5:00 am AEDT",
-          "tag": "Regional election"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local. Weather warnings can change quickly.",
-        "checked": "2026-11-28T16:57:50+11:00",
-        "stories": [
-          {
-            "id": "nsw-storm-warning-issued-20261128-pm",
-            "storyKey": "sydney-east-australia-weekend-storms-20261128",
-            "updatesStoryId": "sydney-east-australia-weekend-storms-20261128-20261128",
-            "category": "Sydney & NSW",
-            "title": "Severe storm warning issued for parts of NSW",
-            "summary": "The Bureau has issued a severe thunderstorm warning for parts of NSW, with heavy rain and damaging winds expected in some districts. Its 4:21 pm warning includes parts of the Hunter, Central Tablelands, north-west and South Coast, and warns that heavy rain could cause flash flooding.",
-            "detail": "Sydney was not among the districts listed in that warning. In a separate midday update, the Bureau said heavier storms could reach Sydney and the coast this evening. Check the latest warnings and radar before travelling, as warning areas can change quickly.",
-            "source": "Bureau of Meteorology warning via Weatherzone",
-            "url": "https://www.weatherzone.com/au/warning/IDN21033",
-            "published": "28 November, 4:21 pm AEDT warning",
-            "tag": "Material update"
-          }
-        ],
-        "morningChecked": "2026-11-28T08:24:50+11:00"
       }
     }
   ]
