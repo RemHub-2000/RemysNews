@@ -138,7 +138,50 @@
           "published": "3 December 2026, 19:19 AEDT; updated 21:07",
           "tag": "Disaster aftermath"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-04T17:03:33+11:00",
+        "stories": [
+          {
+            "id": "canley-heights-pub-fatal-shooting-20261204-pm",
+            "storyKey": "canley-heights-pub-fatal-shooting-20261204",
+            "category": "Sydney & NSW",
+            "title": "Man shot dead in Canley Heights pub",
+            "summary": "A man was shot dead at the Canley Hotel in Sydney's south-west shortly before midday. Police describe the shooting as a targeted attack and have called in the homicide squad.",
+            "detail": "Police have closed the surrounding area and are investigating who was involved. Their description of the attack is part of an ongoing investigation, not a court finding.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-04/man-shot-dead-at-canley-heights-pub-sydney/107461916",
+            "published": "4 December, 1:57 pm AEDT; updated 3:36 pm",
+            "tag": "Sydney"
+          },
+          {
+            "id": "sydney-heatwave-parramatta-40-20261204-pm",
+            "storyKey": "sydney-early-december-2026-severe-heatwave",
+            "category": "Sydney & NSW",
+            "title": "Parramatta passes 40C as heatwave peaks",
+            "summary": "Parramatta reached 40.3C and Sydney Airport 41.7C around 1 pm, as the forecast heat arrived. Cumberland City Council is offering free entry to pools at Wentworthville, Granville, Merrylands and Auburn until Sunday.",
+            "detail": "The temperatures are observed readings, not a forecast for every suburb. Conditions are expected to ease across the weekend, though the timing varies by location; check current forecasts and pool opening hours before heading out.",
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+            "published": "4 December, afternoon update",
+            "tag": "Heatwave update"
+          },
+          {
+            "id": "tesla-agm-mirroring-fsd-transfer-20261204-pm",
+            "storyKey": "tesla-2026-annual-shareholder-meeting-december3",
+            "category": "Tesla",
+            "title": "Tesla meeting brings possible phone projection and FSD transfer",
+            "summary": "At Tesla's shareholder meeting, Elon Musk said the company wants to make it easy to project a phone or laptop onto a vehicle screen. He also supported the idea of allowing some owners who bought FSD outright on older HW3 vehicles to transfer it to a newer car with a discount.",
+            "detail": "Neither proposal came with a launch date or full eligibility details, and Musk did not name CarPlay or confirm supported vehicles. Australian availability and relevance to your Model Y remain unconfirmed. Tesla chair Robyn Denholm also said the SpaceX merger talks had not reached an agreement.",
+            "source": "Tesla meeting transcript; TeslaNorth coverage",
+            "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+            "published": "4 December AEDT (3 December US meeting)",
+            "tag": "Shareholder meeting"
+          }
+        ],
+        "morningChecked": "2026-12-04T08:20:33+11:00"
+      }
     },
     {
       "date": "2026-12-03",
