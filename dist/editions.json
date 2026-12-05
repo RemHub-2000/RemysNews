@@ -1,6 +1,122 @@
 {
   "editions": [
     {
+      "date": "2026-12-06",
+      "label": "Sunday, 6 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-06T08:19:13+11:00",
+      "stories": [
+        {
+          "id": "great-koala-national-park-official-opening-20261205-20261206",
+          "storyKey": "great-koala-national-park-official-opening-20261205",
+          "category": "Sydney & NSW",
+          "title": "Great Koala National Park officially opens on the Mid North Coast",
+          "summary": "The 478,000-hectare Great Koala National Park officially opened on Saturday, becoming NSW's second-largest national park and protecting forests between Kempsey and Grafton. Environment Minister Penny Sharpe says the area supports more than 12,000 koalas and 36,000 gliders, with habitat protection extending to other threatened species.",
+          "detail": "The park combines existing reserves with more than 178,000 hectares of state forest and crown land; it was legislated in October, so yesterday's development is the official opening rather than a newly approved boundary. Ahead of summer, the government says it has assigned 50 firefighting-skilled staff, 14 small fire trucks, two water tankers and remote cameras.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-05/koala-park-officially-opens/107456868",
+          "published": "5 December 2026, 8:21 pm AEDT",
+          "tag": "Conservation"
+        },
+        {
+          "id": "nsw-adhd-gp-diagnosis-access-outcomes-20261206-20261206",
+          "storyKey": "nsw-adhd-gp-diagnosis-access-outcomes-20261206",
+          "category": "Sydney & NSW",
+          "title": "Trained NSW GPs are cutting some ADHD assessment waits",
+          "summary": "New ABC reporting examines the practical effect of NSW's GP-led ADHD pathway, with one regional patient receiving an assessment within three weeks instead of facing a possible 18-month specialist wait. The first cohort of 300 GPs has completed training, but that does not mean all of them can diagnose ADHD: prescribing and assessment authority depends on their qualifications.",
+          "detail": "Fifteen free assessment clinics for people experiencing financial hardship are planned for 2027, following funding announced in November, with access through a regular GP referral. The distinction matters: this is evidence of an existing reform reaching patients, not a new statewide entitlement to an immediate or free diagnosis, and specialist demand remains high.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-06/adhd-diagnosis-general-practitioners-reduce-waiting-times-cost/107428658",
+          "published": "6 December 2026, 6:02 am AEDT",
+          "tag": "Health access"
+        },
+        {
+          "id": "applecare-mac-us-pricing-adjustment-december2026-20261206",
+          "storyKey": "applecare-mac-us-pricing-adjustment-december2026",
+          "category": "Apple",
+          "title": "US Mac AppleCare+ subscriptions rise, while some fixed-term plans fall",
+          "summary": "9to5Mac reports revised US AppleCare+ prices for several Macs, with affected subscriptions generally increasing by US$0.50 a month or US$5 a year. Some fixed-term plans have become cheaper instead, so the direction depends on both the Mac and the payment arrangement.",
+          "detail": "The report was published within the past 24 hours, although its price table took effect on 3 December. These are US prices, not confirmed Australian increases, so they should not be treated as a change to your Australian cover.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
+          "published": "4 December 2026, 2:54 pm PST, equivalent to 5 December, 9:54 am AEDT",
+          "tag": "US pricing"
+        },
+        {
+          "id": "nhtsa-dp23002-tesla-acceleration-petition-denial-dec2026-20261206",
+          "storyKey": "nhtsa-dp23002-tesla-acceleration-petition-denial-dec2026",
+          "category": "Tesla",
+          "title": "US regulator rejects acceleration recall petition covering 2.2 million Teslas",
+          "summary": "US safety regulator NHTSA has closed a petition seeking a recall of about 2.2 million Model S, 3, X and Y vehicles built between 2013 and 2023. Reuters and Not a Tesla App report that the agency found no basis for the alleged electronics fault and considered driver error the likely explanation for the incidents reviewed.",
+          "detail": "The June 2023 petition's closure is a significant regulatory outcome, not a new recall or a software update requiring action. It applies to this particular US investigation, not every Tesla safety complaint, and does not establish whether your Australian Model Y is covered by any separate campaign or has particular hardware.",
+          "source": "Not a Tesla App and Reuters",
+          "url": "https://www.notateslaapp.com/news/5136/nhtsa-rejects-petition-to-recall-22-million-tesla-vehicles",
+          "published": "5 December 2026, source publication date",
+          "tag": "US safety decision"
+        },
+        {
+          "id": "china-humanoid-robot-controls-new-footage-report-20261206-20261206",
+          "storyKey": "china-humanoid-robot-controls-new-footage-report-20261206",
+          "category": "Technology",
+          "title": "Humanoid robots become another front in US-China technology tensions",
+          "summary": "Fresh ABC reporting examines Chinese state television footage of a Norinco humanoid robot crawling under wire and placing a mock charge, alongside new Chinese controls on heavy-duty robot technology. The report does not establish autonomous operation or production numbers, an important limitation behind the striking demonstration.",
+          "detail": "The export measures were announced days ago and take effect later this month, rather than being a new ban announced this morning. For the wider industry, the issue is the overlap between civilian and military robotics: experts caution that impressive controlled demonstrations are not proof robots can reliably handle unfamiliar real-world tasks.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
+          "published": "6 December 2026, 5:00 am AEDT",
+          "tag": "Robotics and trade"
+        },
+        {
+          "id": "pakistan-reko-diq-mine-hostages-20261205-20261206",
+          "storyKey": "pakistan-reko-diq-mine-hostages-20261205",
+          "category": "Australia & World",
+          "title": "Australian killed at Pakistan mine, second Australian's welfare unclear",
+          "summary": "In a major overnight development to yesterday's hostage crisis, Pakistani officials say one Australian is among eight employees or contractors killed at the Reko Diq mining camp. ABC reports the welfare of another Australian remains unknown, and the identity of the Australian who died has not been confirmed.",
+          "detail": "Pakistani authorities say security forces killed seven attackers and ended the operation, while Barrick says it is working with authorities to secure its remaining personnel. Earlier militant claims that the Australians were safe must not be treated as current confirmation, given the subsequent official report of an Australian death.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834",
+          "published": "6 December 2026, 6:16 am AEDT; updated 8:00 am",
+          "tag": "Major overnight update"
+        },
+        {
+          "id": "rba-private-credit-risk-foi-disclosure-20261206-20261206",
+          "storyKey": "rba-private-credit-risk-foi-disclosure-20261206",
+          "category": "Australia & World",
+          "title": "Newly disclosed RBA papers reveal concern about private-credit contagion",
+          "summary": "Documents obtained by the ABC show the RBA has been examining whether problems in non-bank lending could spread through banks, insurers and financial markets. The papers flag opaque exposures, withdrawal restrictions and growing links to the AI investment boom, while noting that Australian banks' connections appeared contained.",
+          "detail": "This is newly reported internal analysis prepared ahead of October's Financial Stability Review, not a new interest-rate decision or a declaration that a crisis is underway. The central concern is that hard-to-sell assets and investor withdrawals could amplify another downturn, with exposure and transparency more important than headline growth alone.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292",
+          "published": "6 December 2026, 5:00 am AEDT; updated 6:57 am",
+          "tag": "Financial stability"
+        },
+        {
+          "id": "iran-us-f16-friendly-fire-claim-gulf-attacks-20261205-20261206",
+          "storyKey": "iran-us-f16-friendly-fire-claim-gulf-attacks-20261205",
+          "category": "Australia & World",
+          "title": "Iran claims friendly fire downed US jet as Gulf incidents multiply",
+          "summary": "Iran says an American F-16 that crashed near the Strait of Hormuz on Friday was hit by another US aircraft, but the claim remains unconfirmed. The US says the pilot was rescued and is in good condition; Donald Trump said the cause was not yet known.",
+          "detail": "Separately, the Saudi-led coalition reports a Houthi missile strike at Farasan port and subsequent military action, while UK maritime authorities report tanker strikes off the UAE. These are distinct incidents with different levels of confirmation, not evidence establishing Iran's account of the aircraft loss, but together they underline continuing regional and shipping risks.",
+          "source": "ABC News and Reuters",
+          "url": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188",
+          "published": "6 December 2026, 2:02 am AEDT; updated 6:16 am",
+          "tag": "Gulf security"
+        },
+        {
+          "id": "fort-hood-nidal-hasan-execution-20261205-20261206",
+          "storyKey": "fort-hood-nidal-hasan-execution-20261205",
+          "category": "Australia & World",
+          "title": "US military carries out its first execution in 65 years",
+          "summary": "The US Army says Fort Hood gunman Nidal Hasan has been executed by firing squad at the Texas base where he killed 13 people in 2009. It is the military's first execution since 1961 and its first firing-squad execution since the Second World War.",
+          "detail": "Hasan was convicted and sentenced to death in 2013, and final legal appeals failed shortly before the execution. A previously proposed livestream was cancelled; survivors and victims' relatives attended alongside media witnesses.",
+          "source": "ABC News, Reuters and AP",
+          "url": "https://www.abc.net.au/news/2026-12-06/foot-hood-shooter-nidal-hasan-executed-by-army-firing-squad/107466866",
+          "published": "6 December 2026, 6:38 am AEDT; updated 7:37 am",
+          "tag": "United States"
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "label": "Saturday, 5 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -1014,154 +1130,6 @@
           }
         ],
         "morningChecked": "2026-11-30T08:24:44+11:00"
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "label": "Sunday, 29 November 2026",
-      "note": "Morning edition. Times are Sydney local unless stated. Election results replace yesterday's previews; no older launch roundups or repeated storm notices.",
-      "checked": "2026-11-29T08:28:46+11:00",
-      "stories": [
-        {
-          "id": "asio-burgess-counterterrorism-resourcing-bondi-investigation-20261129-20261129",
-          "storyKey": "asio-burgess-counterterrorism-resourcing-bondi-investigation-20261129",
-          "category": "Sydney & NSW",
-          "title": "ABC investigation raises questions about ASIO's priorities before Bondi",
-          "summary": "A new ABC investigation, based on interviews with 23 current and former national security figures, reports that counterterrorism staffing, investigations and warrants fell as ASIO shifted towards technology and foreign interference. Former officers say senior staff warned those changes could put lives at risk.",
-          "detail": "These are reported concerns, not a finding that the Bondi attack could have been prevented: the royal commission's assessment is due next month. Mike Burgess declined the ABC's questions through the Home Affairs Minister, citing the commission's secrecy orders, and has previously said the attack did not necessarily mean officers made mistakes.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-29/asio-burgess-bondi-terror-insiders-tech-counterintelligence/107431296",
-          "published": "29 November 2026, 4:30 am AEDT; updated 8:20 am",
-          "tag": "New investigation"
-        },
-        {
-          "id": "bondi-terror-attack-bravery-awards-20261129-20261129",
-          "storyKey": "bondi-terror-attack-bravery-awards-20261129",
-          "category": "Sydney & NSW",
-          "title": "Bondi rescuers recognised with Australia's highest bravery honours",
-          "summary": "Ahmed Al Ahmed has received the Cross of Valour for disarming a gunman during the Bondi Beach terror attack, becoming only the sixth Australian to receive the award. Boris and Sofia Gurman were posthumously awarded the Star of Courage, while Reuven Morrison received the Bravery Medal.",
-          "detail": "The honours recognise specific acts of courage ahead of the attack's first anniversary on 14 December. They are a separate development from the continuing scrutiny of intelligence and policing before the shooting.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-29/nsw-bondi-beach-terror-attack-bravery-recognised-with-awards/107437660",
-          "published": "29 November 2026, 6:18 am AEDT; updated 7:04 am",
-          "tag": "Sydney"
-        },
-        {
-          "id": "regional-nsw-cotality-housing-downturn-october2026-20261129",
-          "storyKey": "regional-nsw-cotality-housing-downturn-october2026",
-          "category": "Sydney & NSW",
-          "title": "Regional NSW's housing downturn is hitting coastal towns hardest",
-          "summary": "ABC reports regional NSW dwelling values fell 2% in the three months to October, with Ballina down 3.9%, Nelson Bay 3.2% and Port Macquarie 2.2%, according to Cotality. Inland markets have held up better: Dubbo slipped just 0.2% over the quarter.",
-          "detail": "For anyone weighing a move out of Sydney, the useful distinction is between expensive coastal markets and more affordable inland centres, rather than one uniform regional market. This morning's report concerns earlier price data, not a sudden overnight fall or a guarantee that buying has become easier.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-29/sea-change-towns-lead-fall-as-housing-downturn-hits-regions/107368920",
-          "published": "29 November 2026, 7:00 am AEDT",
-          "tag": "Housing"
-        },
-        {
-          "id": "telegram-outdated-ios-security-warning-20261128-20261129",
-          "storyKey": "telegram-outdated-ios-security-warning-20261128",
-          "category": "Apple",
-          "title": "Telegram urges iPhone users to update, but its attack claims remain unsubstantiated",
-          "summary": "A fresh 9to5Mac report says Telegram is warning users on older iOS versions to update, following Pavel Durov's claim that iPhones are being hacked widely. He supplied no details about the scale, affected vulnerabilities or evidence, so this should not be read as confirmation of a new widespread exploit.",
-          "detail": "The practical step is to check Settings > General > Software Update and install the latest version offered for your device. Apple's security page confirms iOS 27.2.1 is current, with supported older branches also available; these are existing releases, not an update launched overnight.",
-          "source": "9to5Mac; Apple Support checked",
-          "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/",
-          "published": "28 November 2026, 6:40 am PST, equivalent to 29 November, 1:40 am AEDT",
-          "tag": "Security"
-        },
-        {
-          "id": "tesla-fsd-v15-reality-view-point-to-drive-announcement-20261128-20261129",
-          "storyKey": "tesla-fsd-v15-reality-view-point-to-drive-announcement-20261128",
-          "category": "Tesla",
-          "title": "Tesla plans tap-to-drive controls for FSD's Reality View",
-          "summary": "Elon Musk says a forthcoming FSD v15 point release will let drivers select a location directly in Reality View and have the car move there, with more precise parking-space selection also planned. Not a Tesla App reports a target of one or two weeks, but no release number or confirmed delivery date.",
-          "detail": "This is an announced capability, not a released feature or proof of unsupervised driving. Australian availability and compatibility with your particular Model Y cannot be confirmed, so it is a potentially useful future interface change rather than something to expect on your car today.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5102/tesla-fsd-v15-to-get-point-to-drive-in-upcoming-update",
-          "published": "28 November 2026; announcement reported that day",
-          "tag": "Announced, not released"
-        },
-        {
-          "id": "simon-willison-code-driven-editable-svg-illustration-demo-20261128-20261129",
-          "storyKey": "simon-willison-code-driven-editable-svg-illustration-demo-20261128",
-          "category": "AI",
-          "title": "A useful presentation trick: ask AI for editable graphics, not flattened images",
-          "summary": "In a demonstration published overnight, Simon Willison used Gemini 4 Neon in AI Studio to build a conservation poster as SVG code, leaving its text and visual elements directly editable. He still had to supply screenshots and request fixes because AI Studio did not render the SVG for the model to inspect.",
-          "detail": "This is a fresh practical example, not a new model release: Google already lists Neon in AI Studio, and its supported-region documentation includes Australia. My suggested application: ask an approved work tool for an editable customer-journey diagram for an EBR, using fictional labels first, then check the layout and every claim before adding customer information or presenting it.",
-          "source": "Simon Willison; Google availability checked",
-          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-          "published": "28 November 2026, 17:45 UTC, equivalent to 29 November, 4:45 am AEDT",
-          "tag": "Practical use case"
-        },
-        {
-          "id": "uk-dwp-confirmed-cyberattack-services-offline-20261128-20261129",
-          "storyKey": "uk-dwp-confirmed-cyberattack-services-offline-20261128",
-          "category": "Technology",
-          "title": "UK benefits department confirms cyberattack, but says payments will continue",
-          "summary": "Britain's Department for Work and Pensions confirmed that a cyberattack prompted it to take online services offline. Its spokesperson said benefit and pension payments would continue as normal while specialists investigated and worked to restore access.",
-          "detail": "The important distinction is between an unavailable digital service and an interrupted payment: the department has not said the latter has happened. Reuters' report does not establish who was responsible or whether personal data was stolen.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/business/finance/uk-pensions-department-says-it-was-targeted-cyberattack-2026-11-28/",
-          "published": "28 November 2026, 16:36 UTC, equivalent to 29 November, 3:36 am AEDT",
-          "tag": "Cybersecurity"
-        },
-        {
-          "id": "victorian-state-election-polling-day-20261128-20261129",
-          "storyKey": "victorian-state-election-polling-day-20261128",
-          "category": "Australia & World",
-          "title": "Jess Wilson wins Victoria as Labor loses power after twelve years",
-          "summary": "The result is now clear: Jess Wilson's Coalition has defeated Labor, making her Victoria's first female premier elected directly into office at a state election. Ben Carroll conceded on Saturday night and lost his own seat of Niddrie.",
-          "detail": "This materially replaces yesterday's polling-day outlook, rather than repeating it: the immediate question is implementing Wilson's programme of spending changes and privatisation. Counting continues, with many seats still uncertain and no official VEC declarations yet, so final seat totals should not be treated as settled.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
-          "published": "28 November 2026, 7:44 pm AEDT; updated 29 November, 2:57 am; counting status checked against Sunday's live coverage",
-          "tag": "Election result"
-        },
-        {
-          "id": "taiwan-nine-in-one-local-elections-20261128-20261129",
-          "storyKey": "taiwan-nine-in-one-local-elections-20261128",
-          "category": "Australia & World",
-          "title": "Taiwan's ruling party gains ground, while the opposition retains Taipei",
-          "summary": "Taiwan's Democratic Progressive Party won at least nine city and county contests, up from five in 2022, and regained Taichung. The opposition Kuomintang retained Taipei, with incumbent Chiang Wan-an defeating Puma Shen.",
-          "detail": "These results are the substantive update to yesterday's election preview. They strengthen the DPP's local position before the 2028 presidential contest, but campaigning focused heavily on domestic issues, so the outcome should not be reduced to a simple referendum on China.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
-          "published": "28 November 2026; results update checked after Saturday's vote",
-          "tag": "Election result"
-        },
-        {
-          "id": "ukraine-russia-drone-attacks-nizhyn-kyiv-20261128-20261129",
-          "storyKey": "ukraine-russia-drone-attacks-nizhyn-kyiv-20261128",
-          "category": "Australia & World",
-          "title": "Deadly drone attacks continue across Ukraine",
-          "summary": "Ukrainian officials reported at least ten civilians killed in Russian drone attacks on Saturday, including seven at an enterprise in Nizhyn. Kyiv authorities also reported damage to critical infrastructure and warned of possible power and water disruptions.",
-          "detail": "Russia separately claimed it intercepted 1,246 Ukrainian drones overnight, a near-record total, but that is a Russian military claim rather than an independently verified count. The new attacks underline the continuing civilian and infrastructure toll as winter approaches.",
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2",
-          "published": "28 November 2026, 13:00 UTC report, equivalent to 29 November, 12:00 am AEDT",
-          "tag": "World"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local. Election projections may change as counting continues.",
-        "checked": "2026-11-29T16:57:30+11:00",
-        "stories": [
-          {
-            "id": "victoria-election-greens-preston-count-20261129-pm",
-            "storyKey": "victorian-state-election-polling-day-20261128",
-            "updatesStoryId": "victorian-state-election-polling-day-20261128-20261129",
-            "category": "Australia & World",
-            "title": "Greens gain Preston as Victorian opposition remains uncertain",
-            "summary": "The ABC now projects the Greens will take the previously safe Labor seat of Preston, bringing their projected lower house total to seven. The result adds to the prospect that the Greens could finish ahead of Labor and potentially form the opposition, although many seats remain undecided.",
-            "detail": "The electoral commissioner said this afternoon that some two-candidate-preferred counts may need to be rerun using the candidates now most likely to finish in the top two. That is a recalculation of the indicative count, not a formal recount; the final seat totals and opposition are not yet settled.",
-            "source": "ABC News live results",
-            "url": "https://www.abc.net.au/news/2026-11-29/vic-election-results-jess-wilson-liberal-victory-one-nation/107438988",
-            "published": "29 November, 3:57 pm and 1:24 pm AEDT updates",
-            "tag": "Material update"
-          }
-        ],
-        "morningChecked": "2026-11-29T08:28:46+11:00"
       }
     }
   ]
