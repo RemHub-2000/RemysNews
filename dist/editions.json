@@ -126,7 +126,38 @@
           "published": "4 December 2026, 10:38 am AEDT; updated 3:42 pm",
           "tag": "Consumer protection"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-05T17:03:44+11:00",
+        "stories": [
+          {
+            "id": "pakistan-reko-diq-mine-australians-hostages-20261205-pm",
+            "storyKey": "pakistan-reko-diq-mine-hostages-20261205",
+            "category": "Australia & World",
+            "title": "Australians among hostages taken at Pakistan mine",
+            "summary": "At least two Australians are among 30 miners reportedly taken hostage after militants attacked the Reko Diq copper and gold project in Pakistan's Balochistan province, Australia's Department of Foreign Affairs and Trade says.",
+            "detail": "Pakistani authorities say security forces are working to secure the hostages' release. DFAT says it is urgently establishing the circumstances and is in contact with local authorities and mine operator Barrick Mining; the situation remains fluid.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-05/at-least-two-australians-among-hostages-taken-at-pakistan-mine/107465848",
+            "published": "5 December, 3:37 pm AEDT",
+            "tag": "Pakistan"
+          },
+          {
+            "id": "china-fujian-jikeng-tunnel-fire-26-deaths-20261205-pm",
+            "storyKey": "china-fujian-jikeng-tunnel-fire-december-2026",
+            "category": "Australia & World",
+            "title": "China tunnel fire leaves 26 dead",
+            "summary": "Chinese state media reports that 26 people died after a truck caught fire in the Jikeng road tunnel in Fujian province, trapping vehicles and people in heavy smoke. Four people were taken to hospital.",
+            "detail": "Authorities say the fire has been extinguished and an investigation is under way. The cause has not yet been established.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778",
+            "published": "5 December, 2:56 pm AEDT",
+            "tag": "China"
+          }
+        ],
+        "morningChecked": "2026-12-05T08:21:50+11:00"
+      }
     },
     {
       "date": "2026-12-04",
