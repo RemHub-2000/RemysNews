@@ -114,7 +114,38 @@
           "published": "6 December 2026, 6:38 am AEDT; updated 7:37 am",
           "tag": "United States"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-06T17:05:32+11:00",
+        "stories": [
+          {
+            "id": "narooma-shark-attack-search-discovery-20261206-pm",
+            "storyKey": "narooma-handkerchief-beach-shark-attack-20261206",
+            "category": "Sydney & NSW",
+            "title": "Human remains found after Narooma shark attack",
+            "summary": "Human remains and part of a surfboard were found during the search for a missing surfer at Handkerchief Beach on the NSW south coast. Police say the man was in his 20s and people who knew him witnessed the incident.",
+            "detail": "NSW shark scientists say an examination of the board indicates a white shark was responsible. Beaches between Dalmeny and Bermagui are closed, with Handkerchief Beach to remain closed for at least 24 hours; a report will be prepared for the coroner.",
+            "source": "ABC News and NSW Police",
+            "url": "https://www.abc.net.au/news/2026-12-06/surfer-missing-after-shark-sighting/107466990",
+            "published": "6 December, updated 1:53 pm AEDT",
+            "tag": "NSW coast"
+          },
+          {
+            "id": "barwon-heads-charter-boat-capsize-20261206-pm",
+            "storyKey": "barwon-heads-charter-boat-capsize-20261206",
+            "category": "Australia & World",
+            "title": "Two dead after charter boat capsizes in Victoria",
+            "summary": "Two people died after a charter boat carrying eight people capsized near Thirteenth Beach at Barwon Heads, on Victoria's Bellarine Peninsula, shortly after 9:30 am. Six others were rescued and taken to hospital in a stable condition.",
+            "detail": "Police say the circumstances are still being investigated and the two people who died have yet to be formally identified. A report will be prepared for the coroner.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-06/charter-boat-barwon-heads-deaths-victoria-police/107467296",
+            "published": "6 December, 1:00 pm AEDT; updated 1:28 pm",
+            "tag": "Victoria"
+          }
+        ],
+        "morningChecked": "2026-12-06T08:19:13+11:00"
+      }
     },
     {
       "date": "2026-12-05",
