@@ -1,6 +1,122 @@
 {
   "editions": [
     {
+      "date": "2026-12-07",
+      "label": "Monday, 7 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-07T08:25:47+11:00",
+      "stories": [
+        {
+          "id": "western-sydney-airport-digital-tower-faults-investigation-20261207-20261207",
+          "storyKey": "western-sydney-airport-digital-tower-faults-investigation-20261207",
+          "category": "Sydney & NSW",
+          "title": "Leaked reports expose faults in Western Sydney Airport's digital tower",
+          "summary": "ABC's 7.30 has obtained reports of at least 10 camera-related faults during October and November, including a camera becoming unusable for five minutes. Controllers also describe image-resolution problems, while the project's projected cost has risen from $27.1 million to more than $80 million.",
+          "detail": "The important qualification is that the controllers' union says the airport is safe under current operating restrictions, with CASA requiring wider aircraft spacing that limits arrivals to about 10 to 14 an hour. Airservices and contractor Frequentis say operational measures and tuning are in place; this is a fresh investigation into capacity and technology problems, not an announcement that passenger operations have stopped.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-07/western-sydney-airport-digital-tower-plagued-with-faults/107466208",
+          "published": "7 December 2026, 5:50 am AEDT; updated 6:55 am",
+          "tag": "Western Sydney"
+        },
+        {
+          "id": "bondi-we-are-one-hanukkah-return-20261206-20261207",
+          "storyKey": "bondi-we-are-one-hanukkah-return-20261206",
+          "category": "Sydney & NSW",
+          "title": "Thousands return to Bondi for remembrance and Hanukkah celebrations",
+          "summary": "Sunday night's We Are One gathering brought survivors, bereaved families and thousands of supporters back to Bondi Beach for the third night of Hanukkah. A minute's silence for the 16 victims of last year's attack was followed by candle lighting, music and dancing, with political and community leaders calling for unity against antisemitism.",
+          "detail": "The event marked the community's return to its Hanukkah gathering, not the exact anniversary of the attack, which falls on 14 December. That distinction matters as commemorations continue: last night's focus was both remembrance and the community's determination to celebrate publicly again.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-06/nsw-we-are-one-hanukkah-event-honour-bondi-terror-attack-victims/107467442",
+          "published": "6 December 2026, 9:35 pm AEDT; updated 10:19 pm",
+          "tag": "Community"
+        },
+        {
+          "id": "nsw-returned-traveller-ebola-testing-20261207-20261207",
+          "storyKey": "nsw-returned-traveller-ebola-testing-20261207",
+          "category": "Sydney & NSW",
+          "title": "NSW traveller being tested for Ebola, diagnosis not confirmed",
+          "summary": "A traveller returning from the Democratic Republic of Congo is being assessed for Ebola and other infections after developing non-specific symptoms. NSW Health says the person is stable, has been isolating at home on the Mid North Coast and is to be transferred to Westmead's specialised biocontainment facility.",
+          "detail": "Results are expected later today, so this is a suspected infection under investigation, not a confirmed Australian Ebola case. Chief Health Officer Kerry Chant says the traveller was not infectious on the flight home even if Ebola is subsequently diagnosed; household contacts are being monitored while testing also considers illnesses such as malaria and typhoid.",
+          "source": "ABC News, reporting NSW Health",
+          "url": "https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576",
+          "published": "7 December 2026, 6:48 am AEDT; source update 7:42 am",
+          "tag": "Testing underway"
+        },
+        {
+          "id": "apple-mycelium-case-material-development-rumour-20261206-20261207",
+          "storyKey": "apple-mycelium-case-material-development-rumour-20261206",
+          "category": "Apple",
+          "title": "Rumour: Apple explores a mushroom-based alternative to TechWoven",
+          "summary": "Bloomberg's Mark Gurman reports that Apple is developing a mycelium-based imitation leather, initially targeting iPhone cases. 9to5Mac says the material could more closely resemble leather than the current woven accessories.",
+          "detail": "This remains a development project reportedly far from mass production, not an announced product or Australian launch. There is no confirmed release date or reason to change a purchase plan around it yet.",
+          "source": "9to5Mac, citing Bloomberg",
+          "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
+          "published": "6 December 2026, 7:21 am PST, equivalent to 7 December, 2:21 am AEDT",
+          "tag": "Rumour"
+        },
+        {
+          "id": "datasette-agent-advent-chart-annotation-demo-20261205-20261207",
+          "storyKey": "datasette-agent-advent-chart-annotation-demo-20261205",
+          "category": "AI",
+          "title": "A new demo shows AI analysing data and explaining a chart",
+          "summary": "Simon Willison's weekend demonstration shows Datasette Agent querying a SQLite database and working with Datasette Charts, including adding annotations to explain a gap in the visualised data. This is a fresh practical walkthrough of an existing tool, not a new model or a newly launched agent.",
+          "detail": "The public preview offers GitHub sign-in, and the open-source plugin can also run in your own Datasette installation with a suitable model configured, rather than requiring an Australia-specific app launch. Suggested CSM experiment: use synthetic campaign results to ask where conversion dropped, generate an annotated chart and check the underlying SQL and totals before turning the result into a presentation.",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "published": "5 December 2026, 11:57 pm UTC, equivalent to 6 December, 10:57 am AEDT",
+          "tag": "Practical demo"
+        },
+        {
+          "id": "nsa-ai-cryptography-research-restrictions-report-20261206-20261207",
+          "storyKey": "nsa-ai-cryptography-research-restrictions-report-20261206",
+          "category": "Technology",
+          "title": "NSA reportedly weighs restrictions on AI cryptography research",
+          "summary": "Reuters reports that the US National Security Agency is considering security clearances for sensitive AI cryptography research and a requirement to review significant findings first. Its account relies on two unnamed sources; the scope, legal mechanism and enforceability remain unclear.",
+          "detail": "These are reported proposals, not confirmed new rules, and the NSA and companies did not immediately comment. Anthropic and OpenAI separately say their discoveries are not an immediate public threat and do not affect NIST's post-quantum standards, so this is not evidence that ordinary encrypted services have suddenly become unsafe.",
+          "source": "Reuters and Anthropic/OpenAI statement",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "published": "6 December 2026, source publication date",
+          "tag": "Reported proposals"
+        },
+        {
+          "id": "meta-australia-additional-under16-account-removals-20261206-20261207",
+          "storyKey": "meta-australia-additional-under16-account-removals-20261206",
+          "category": "Technology",
+          "title": "Meta reports another 750,000 underage account removals in Australia",
+          "summary": "Meta says it has removed a further 750,000 accounts since July under Australia's under-16 social media rules, taking its reported total to 1.5 million across Instagram and Facebook. The government welcomes progress but says too many children can still access restricted platforms.",
+          "detail": "The eSafety Commissioner's investigation into Meta, Snapchat, TikTok and YouTube is ongoing, with no findings or penalties announced, so removals are not proof that compliance has been achieved. For customer engagement teams, the practical distinction is between a platform's account-cleanup figures and verified audience eligibility: the former cannot establish the age of every remaining user.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-06/meta-removes-750-000-more-under-16s-accounts/107467630",
+          "published": "6 December 2026, 6:50 pm AEDT",
+          "tag": "Australian platforms"
+        },
+        {
+          "id": "israel-eisenkot-coalition-formation-declaration-20261206-20261207",
+          "storyKey": "israel-eisenkot-coalition-formation-declaration-20261206",
+          "category": "Australia & World",
+          "title": "Eisenkot declares a coalition deal, but Israel's handover is not complete",
+          "summary": "Gadi Eisenkot has told Israel's president he is ready to present a new government, shortly before his initial negotiating mandate expired on Sunday. His proposed coalition still lacks an assured parliamentary majority, so Benjamin Netanyahu has not yet been replaced as prime minister.",
+          "detail": "The Knesset must approve the government, with Israeli media reporting Wednesday as the earliest likely opportunity for a vote. Outside support from Arab Israeli parties and objections within the prospective coalition remain central uncertainties, making this a major step towards a possible transfer of power rather than a completed transition.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730",
+          "published": "7 December 2026, 6:33 am AEDT; updated 7:22 am",
+          "tag": "Coalition negotiations"
+        },
+        {
+          "id": "gaza-nafez-sbeih-killed-airstrike-20261206-20261207",
+          "storyKey": "gaza-nafez-sbeih-killed-airstrike-20261206",
+          "category": "Australia & World",
+          "title": "Hamas confirms military chief killed in Gaza strike",
+          "summary": "Israel says it killed Hamas armed-wing leader Nafez Sbeih in an overnight strike on a Gaza City apartment building, and Hamas has confirmed his death. Palestinian health officials say six people were killed, including two children, with another 12 injured.",
+          "detail": "Netanyahu and his defence minister say they ordered the attack; Israel's military says it took measures to minimise civilian harm. The strike marks another major leadership loss for Hamas while underlining the continuing civilian toll and fragility of the ceasefire, rather than signalling that the conflict has ended.",
+          "source": "ABC News and Reuters",
+          "url": "https://www.abc.net.au/news/2026-12-07/israeli-military-kills-hamas-senior-leader-nafez-sbeih/107468408",
+          "published": "7 December 2026, 7:13 am AEDT; updated 7:14 am",
+          "tag": "Gaza"
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "label": "Sunday, 6 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -1013,154 +1129,6 @@
           }
         ],
         "morningChecked": "2026-12-01T08:21:46+11:00"
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "label": "Monday, 30 November 2026",
-      "note": "Morning edition. Times are Sydney local unless stated. Categories without noteworthy fresh developments are omitted.",
-      "checked": "2026-11-30T08:24:44+11:00",
-      "stories": [
-        {
-          "id": "powerhouse-parramatta-visitor-numbers-business-impact-nov2026-20261130",
-          "storyKey": "powerhouse-parramatta-visitor-numbers-business-impact-nov2026",
-          "category": "Sydney & NSW",
-          "title": "Powerhouse Parramatta's early crowds are boosting nearby businesses",
-          "summary": "The new Powerhouse recorded 123,498 visits in its first sixteen days, according to museum figures reported this morning by ABC. Nearby restaurants and shops say the extra foot traffic is translating into stronger trade, giving Parramatta an early economic lift from the $915 million project.",
-          "detail": "That is a fresh update on how the museum is performing, rather than another opening announcement, and a nearby option for a day out from Epping. The success with visitors sits alongside unresolved governance concerns: a report released on Friday identified significant procurement weaknesses, and investigations continue.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-30/powerhouse-parramatta-financial-boost-for-local-businesses/107438278",
-          "published": "30 November 2026, 6:32 am AEDT; updated 7:17 am",
-          "tag": "Western Sydney"
-        },
-        {
-          "id": "city-sydney-kerbside-parking-street-tree-canopy-plan-20261129-20261130",
-          "storyKey": "city-sydney-kerbside-parking-street-tree-canopy-plan-20261129",
-          "category": "Sydney & NSW",
-          "title": "Inner Sydney plans to exchange some street parking for shade",
-          "summary": "City of Sydney says roughly 1,500 kerbside parking spaces will be removed or relocated over the next decade to make room for street trees. Consultation is underway on proposals affecting up to 89 spaces by the end of this financial year, as the council pursues 27% canopy cover by 2050.",
-          "detail": "This concerns the City of Sydney council area, not a new parking policy for Epping or Parramatta. It puts a practical trade-off on the table for CBD trips: cooler, more walkable streets versus access for residents, businesses and people who still need to drive.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-29/city-of-sydney-council-digs-up-car-parking-for-street-trees/107430594",
-          "published": "29 November 2026, 9:33 am AEDT",
-          "tag": "City planning"
-        },
-        {
-          "id": "snowy2-john-stone-negligence-case-safety-report-20261130-20261130",
-          "storyKey": "snowy2-john-stone-negligence-case-safety-report-20261130",
-          "category": "Sydney & NSW",
-          "title": "Snowy 2.0 worker's negligence case puts site safety under scrutiny",
-          "summary": "Former mechanic John Stone is suing Snowy 2.0's main contractor after a concrete truck fell from a hoist and narrowly missed him and two colleagues in 2023. In new ABC reporting, he alleges inadequate equipment training and safety procedures; the civil case is next due in the NSW Supreme Court in March 2027.",
-          "detail": "These are allegations, not a court finding of negligence or a new accident. Joint-venture partner Webuild says the project's accident statistics are below the federal safety benchmark and points to substantial training investment, while Snowy Hydro says workforce safety must come first.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-30/former-employee-sues-snowy-hydro-over-workplace-incident/107369102",
-          "published": "30 November 2026, 7:35 am AEDT",
-          "tag": "Workplace safety"
-        },
-        {
-          "id": "tesla-supercharger-waitlist-queue-jumping-warning-20261129-20261130",
-          "storyKey": "tesla-supercharger-waitlist-queue-jumping-warning-20261129",
-          "category": "Tesla",
-          "title": "Tesla warns Supercharger queue-jumpers about possible access restrictions",
-          "summary": "Not a Tesla App reports a new notification warning drivers who skip a Supercharger waitlist that repeated violations could restrict their access to busy sites. The report does not establish how many breaches trigger restrictions or exactly how Tesla would enforce them, so it is not confirmation of a blanket charging ban.",
-          "detail": "Tesla's official support page confirms Waitlist operates only at selected locations and prioritises when drivers join the queue. Its current availability list names US sites and four locations outside the US, none in Australia, so this is an owner-relevant global development, not a confirmed change at your local Model Y charging stops.",
-          "source": "Not a Tesla App; Tesla Support checked",
-          "url": "https://www.notateslaapp.com/news/5105/what-happens-if-you-cut-in-front-of-someone-at-a-supercharger-queue",
-          "published": "29 November 2026",
-          "tag": "Overseas availability"
-        },
-        {
-          "id": "abc-online-sexual-abuse-networks-regulatory-blindspot-20261130-20261130",
-          "storyKey": "abc-online-sexual-abuse-networks-regulatory-blindspot-20261130",
-          "category": "Technology",
-          "title": "New reporting highlights gaps in tackling online abuse networks",
-          "summary": "ABC's reporting this morning examines international online groups that facilitate drug-assisted sexual abuse, with lawyers and researchers warning that the networks fall between domestic-abuse, sexual-violence and online-safety enforcement. Australian Federal Police says it is aware of reports and shares intelligence with international and local partners.",
-          "detail": "The technology issue is how harmful communities adapt to takedowns and evade fragmented regulation, not just whether an individual post gets removed. The article discusses sexual violence; it is new reporting on an ongoing problem, not an announcement that a platform has eliminated the networks or that new protections are already operating.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-30/online-rape-academies-hiding-in-plain-sight/107337218",
-          "published": "30 November 2026, 5:00 am AEDT",
-          "tag": "Online safety"
-        },
-        {
-          "id": "nyrstar-trafigura-multibillion-government-support-request-20261130-20261130",
-          "storyKey": "nyrstar-trafigura-multibillion-government-support-request-20261130",
-          "category": "Australia & World",
-          "title": "Nyrstar seeks billions in support as its existing funding deal expires",
-          "summary": "South Australia's Treasurer says Nyrstar's owner is seeking multiple billions of dollars to expand and subsidise its Australian smelters, with the current funding agreement ending today. Around 1,350 people work at the Port Pirie and Hobart operations, and negotiations with federal and state governments remain unresolved.",
-          "detail": "This is a request under negotiation, not an approved new bailout or an announcement that the plants have closed. The wider significance is whether Australia will pay to preserve domestic metals processing and develop critical-minerals capacity, a question already facing other industrial sites including Tomago in NSW.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-30/smelter-owner-nyrstar-asks-for-billions-in-funding/107436926",
-          "published": "30 November 2026, 5:57 am AEDT",
-          "tag": "Australian industry"
-        },
-        {
-          "id": "spain-snap-election-pp-vox-count-20261129-20261130",
-          "storyKey": "spain-snap-election-pp-vox-count-20261129",
-          "category": "Australia & World",
-          "title": "Spain's early count points towards a possible PP and Vox majority",
-          "summary": "With 26.3% of votes counted in Reuters' latest report, Spain's centre-right People's Party was projected to win 133 seats and far-right Vox 48, together above the 176 needed for a parliamentary majority. The ruling Socialists were projected on 114 seats.",
-          "detail": "These are early counting projections, not a final result or a coalition agreement. A PP-Vox government would bring the far right into Spain's national government for the first time since democracy was restored, making the negotiations significant beyond Spain.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
-          "published": "29 November 2026; counting update checked on 30 November Sydney time",
-          "tag": "Developing election"
-        },
-        {
-          "id": "israel-netanyahu-eisenkot-unity-talks-no-agreement-20261129-20261130",
-          "storyKey": "israel-netanyahu-eisenkot-unity-talks-no-agreement-20261129",
-          "category": "Australia & World",
-          "title": "Israeli power-sharing talks end without an agreement",
-          "summary": "Benjamin Netanyahu and Gadi Eisenkot met for two hours on Sunday but did not agree on a unity government, following Netanyahu's proposal to rotate the prime ministership with Eisenkot going first. Eisenkot's spokesperson confirmed reporting that he remains committed to his opposition partners.",
-          "detail": "Eisenkot has until 6 December to form a government, with a possible fourteen-day extension, so the political outcome is still open. The immediate development is the lack of a breakthrough in coalition talks, not a completed transfer of power or a new government already in place.",
-          "source": "ABC News / Reuters",
-          "url": "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948",
-          "published": "30 November 2026, 6:14 am AEDT",
-          "tag": "World"
-        },
-        {
-          "id": "saudi-yemen-houthi-peace-roadmap-port-threats-20261129-20261130",
-          "storyKey": "saudi-yemen-houthi-peace-roadmap-port-threats-20261129",
-          "category": "Australia & World",
-          "title": "Yemen peace rhetoric comes alongside fresh threats to Red Sea ports",
-          "summary": "The Saudi-led coalition says it would end the Yemen war if the Houthis accepted a UN-backed roadmap, while pledging to maintain military pressure until then. The Houthis threatened Saudi Red Sea ports on Sunday in response to what they said was a Saudi attack on a fuel terminal in western Yemen.",
-          "detail": "The important distinction is between a conditional peace offer and an agreed ceasefire: there is no confirmed settlement here. With fighting approaching Aden and threats aimed at economic infrastructure, the immediate risk remains further escalation and disruption around a major shipping corridor.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-29/saudi-coalition-says-war-could-end-tomorrow/107440420",
-          "published": "29 November 2026, 11:32 pm AEDT",
-          "tag": "World"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-11-30T17:03:56+11:00",
-        "stories": [
-          {
-            "id": "spain-sanchez-concedes-20261130-pm",
-            "storyKey": "spain-snap-election-pp-vox-count-20261129",
-            "updatesStoryId": "spain-snap-election-pp-vox-count-20261129-20261130",
-            "category": "Australia & World",
-            "title": "Spain's Sánchez concedes as right-wing bloc secures majority",
-            "summary": "Prime Minister Pedro Sánchez has conceded defeat, with a much later count showing the People's Party and Vox together above the parliamentary majority threshold. That moves the result beyond the early projection in this morning's briefing.",
-            "detail": "The People's Party will still need to negotiate how to secure Vox's support. A deal has not been confirmed, and whether Vox will join the government remains open; its entry would bring the far right into Spain's national government for the first time since the Franco dictatorship.",
-            "source": "ABC News, with Reuters",
-            "url": "https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054",
-            "published": "30 November, 12:50 pm AEDT update",
-            "tag": "Material update"
-          },
-          {
-            "id": "north-korea-kim-state-visit-china-20261130-pm",
-            "storyKey": "north-korea-kim-state-visit-china-announcement-20261130",
-            "category": "Australia & World",
-            "title": "China announces state visit by North Korean leader Kim Jong Un",
-            "summary": "China says Kim Jong Un will make a state visit at President Xi Jinping's invitation. Neither country's state media has announced a date, so the visit remains planned rather than completed.",
-            "detail": "The announcement comes as Pyongyang has been strengthening ties with both Beijing and Moscow. The Associated Press reports that this is the first time China has described a Kim visit as a state visit; what the leaders will discuss has not been officially disclosed.",
-            "source": "Associated Press, checked against Xinhua",
-            "url": "https://apnews.com/article/d9b01e30b718a21fc57fc0971faea288",
-            "published": "30 November, 12:23 pm AEDT (1:23 am UTC)",
-            "tag": "World"
-          }
-        ],
-        "morningChecked": "2026-11-30T08:24:44+11:00"
       }
     }
   ]
