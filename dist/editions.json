@@ -114,7 +114,26 @@
           "published": "7 December 2026, 7:13 am AEDT; updated 7:14 am",
           "tag": "Gaza"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-07T16:58:00+11:00",
+        "stories": [
+          {
+            "id": "woolworths-breach-dark-web-listing-20261207-pm",
+            "storyKey": "woolworths-customer-database-breach-20261204",
+            "category": "Technology",
+            "title": "Woolworths investigates sale listing for alleged customer data",
+            "summary": "The ABC reports that a cybercrime forum user is offering a dataset claimed to contain details of 10.3 million Woolworths customers. Woolworths says it is examining the listing and has not yet verified the data or confirmed how many records were stolen.",
+            "detail": "The listing was first reported by the ABC this morning and included a sample; a security specialist said its authenticity could not be established definitively without verification. It raises the risk of targeted scams: open the retailer's app or website directly rather than following an unsolicited account or compensation link.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+            "published": "7 December, 10:49 am AEDT; updated 3:17 pm",
+            "tag": "Breach update"
+          }
+        ],
+        "morningChecked": "2026-12-07T08:25:47+11:00"
+      }
     },
     {
       "date": "2026-12-06",
