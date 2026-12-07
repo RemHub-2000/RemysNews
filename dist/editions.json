@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2026-12-08",
+      "label": "Tuesday, 8 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-08T08:27:17+11:00",
+      "stories": [
+        {
+          "id": "nsw-health-led-mental-health-crisis-pilots-20261208",
+          "storyKey": "nsw-health-led-mental-health-crisis-pilots-20261208",
+          "category": "Sydney & NSW",
+          "title": "Northern Sydney included in health-led crisis response pilots",
+          "summary": "NSW has named eight pilot areas where specialist mental health workers can become the first responders to crisis calls, rather than police. Northern Sydney is included, making this a locally relevant change, although an Epping-specific start date is not confirmed.",
+          "detail": "The government has committed $270 million over ten years, with recruitment underway for more than 100 workers and a virtual triage team within NSW Ambulance. This is a staged rollout, not an already operational statewide replacement, and police will still attend when needed for safety.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-08/nsw-pilot-mental-health-workers-triple-zero-crisis-calls/107470682",
+          "published": "8 December 2026, 5:59 am AEDT",
+          "tag": "NSW services"
+        },
+        {
+          "id": "nsw-returned-traveller-ebola-negative-20261208",
+          "storyKey": "nsw-returned-traveller-ebola-testing-20261207",
+          "category": "Sydney & NSW",
+          "title": "Ebola ruled out in NSW traveller, malaria confirmed",
+          "summary": "A significant update to yesterday's health alert: NSW Health says the returned traveller being tested at Westmead has tested negative for Ebola and has malaria instead.",
+          "detail": "The man had recently worked in the Democratic Republic of the Congo and was transferred to Westmead's specialist biocontainment facility as a precaution. Today's confirmed test result resolves the uncertainty behind the earlier suspected-case reports; it was not a confirmed Australian Ebola infection.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-08/nsw-traveller-suspected-ebola-case-returns-negative-result-nsw/107470164",
+          "published": "8 December 2026, 6:16 am AEDT; updated 7:14 am",
+          "tag": "Confirmed follow-up"
+        },
+        {
+          "id": "apple-os-27-3-release-candidates-20261208",
+          "storyKey": "apple-os-27-3-release-candidates-20261207",
+          "category": "Apple",
+          "title": "iOS 27.3 reaches release candidate, not general release",
+          "summary": "Apple released the first iOS 27.3 release candidate overnight, alongside companion operating-system candidates including iPadOS and watchOS. Apple lists the builds in its developer releases, while 9to5Mac reports the iPhone update at 5:20 am Sydney time today.",
+          "detail": "The beta cycle includes the redesigned Health app, expanded Siri actions and easier-to-reach Calendar controls. This is a testing milestone, not a general-release update to install on every iPhone today, and individual AI and health features still depend on supported devices and availability.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/07/apple-releases-ios-27-3-rc-for-iphone/",
+          "published": "7 December 2026, 10:20 am PST, equivalent to 8 December, 5:20 am AEDT",
+          "tag": "Release candidate"
+        },
+        {
+          "id": "tesla-spacex-merger-talks-ended-20261208",
+          "storyKey": "tesla-spacex-merger-talks-ended-20261207",
+          "category": "Tesla",
+          "title": "Tesla and SpaceX abandon merger talks",
+          "summary": "Tesla's biggest overnight development is corporate: its SEC filing confirms that talks about a possible combination with SpaceX have ended. The independent committees could not agree on terms, including valuation, and Tesla has dissolved its committee and ended its advisers' engagements.",
+          "detail": "SpaceX separately confirmed the breakdown, so this is a formally disclosed outcome rather than another merger rumour. Neither announcement sets out an immediate change to Australian vehicles, charging or Model Y ownership; the material change is that the proposed combination is no longer being pursued.",
+          "source": "Tesla SEC filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+          "published": "7 December 2026, US filing date",
+          "tag": "Confirmed global news"
+        },
+        {
+          "id": "tesla-europe-fsd-14-3-13-rollout-20261208",
+          "storyKey": "tesla-europe-fsd-14-3-13-rollout-20261207",
+          "category": "Tesla",
+          "title": "European assisted-driving update starts reaching customers",
+          "summary": "Not a Tesla App reports customer rollout of FSD v14.3.13, branded Tesla Assisted Driving in Europe, through software 2026.45.3.1. The regional build adds intervention-reason reporting and distance-without-intervention statistics, alongside driving changes described in Tesla's release notes.",
+          "detail": "This is a staged European release, not EU-wide approval or confirmation of an Australian update. Some North American features remain absent, including certain parking options; there is no verified basis to say this particular build is available to your Model Y, regardless of its hardware or subscription.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5147/tesla-starts-rolling-out-fsd-v14313-in-europe",
+          "published": "7 December 2026, source publication date",
+          "tag": "Overseas staged rollout"
+        },
+        {
+          "id": "meta-muse-eu-launch-20261208",
+          "storyKey": "meta-muse-eu-launch-20261207",
+          "category": "AI",
+          "title": "Meta's Muse agent launches in the EU",
+          "summary": "Meta has expanded Muse to EU adults on iOS, Android and the web, with free use and optional subscriptions. Its announcement describes an agent that connects to email and calendars, works through browser tasks and can build personalised planners or dashboards.",
+          "detail": "Meta says important actions such as sending email or making purchases require approval, and tasks can continue after the app closes. The customer-success angle is delegated coordination rather than just drafting text, but this announcement does not establish Australian availability or permission to connect confidential customer accounts.",
+          "source": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "published": "7 December 2026, EU launch announcement",
+          "tag": "Available in the EU"
+        },
+        {
+          "id": "anthropic-social-science-agent-trial-results-20261208",
+          "storyKey": "anthropic-social-science-agent-trial-results-20261207",
+          "category": "AI",
+          "title": "A useful reality check on agent productivity",
+          "summary": "Fresh Anthropic research reports that researchers randomly offered Claude Code started 14% more empirical projects, but had not submitted or posted significantly more papers after six months. Use increased for data cleaning and analysis without a clear improvement in the study's automated quality scores.",
+          "detail": "This is evidence from social-science research, not a new model release or proof of the same outcome in customer success. My suggested experiment: use an approved tool on a sanitised meeting transcript to extract commitments and draft a follow-up, then measure time saved and correction effort rather than counting generated documents.",
+          "source": "Anthropic Research",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "published": "7 December 2026, research publication date",
+          "tag": "Practical evidence"
+        },
+        {
+          "id": "roman-telescope-first-images-20261208",
+          "storyKey": "roman-telescope-first-images-20261207",
+          "category": "Technology",
+          "title": "Roman telescope unveils its first panoramic space images",
+          "summary": "NASA has released the Nancy Grace Roman Space Telescope's first images this morning in Sydney, showing its combination of wide coverage and sharp infrared detail. The collection includes the Carina Nebula, the Large Magellanic Cloud and a Milky Way mosaic containing roughly 300 million stars.",
+          "detail": "The advance is survey speed, not simply prettier pictures: Roman can image large regions rapidly enough to track changes and investigate planets, dark matter and dark energy. NASA's image gallery is worth opening at full resolution, with the early observations previewing the telescope's planned scientific surveys.",
+          "source": "NASA Science",
+          "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+          "published": "Images unveiled 7 December 2026, 3:30 pm EST, equivalent to 8 December, 7:30 am AEDT",
+          "tag": "First images released"
+        },
+        {
+          "id": "gencost-2026-27-draft-renewables-costs-20261208",
+          "storyKey": "gencost-2026-27-draft-renewables-costs-20261208",
+          "category": "Australia & World",
+          "title": "New GenCost draft finds renewables-led grid cheapest",
+          "summary": "CSIRO and AEMO's new consultation draft finds the lowest-cost electricity system in 2050 has about 70% large-scale renewable generation, or around 80% including rooftop solar. The modelling compares different generation mixes rather than assuming an emissions target automatically determines the answer.",
+          "detail": "It still includes supporting infrastructure and flexible generation, so this is not a claim that solar and wind work without storage or backup. It is also not a promise about your next electricity bill: generation costs are only one component of retail prices, and the report remains a consultation draft.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426",
+          "published": "8 December 2026, 5:39 am AEDT",
+          "tag": "New consultation draft"
+        },
+        {
+          "id": "uk-ukraine-storm-shadow-london-20261208",
+          "storyKey": "uk-ukraine-storm-shadow-london-20261207",
+          "category": "Australia & World",
+          "title": "Britain announces more missiles as Zelenskyy seeks air defences",
+          "summary": "Britain has announced another tranche of Storm Shadow missiles during Volodymyr Zelenskyy's London visit. Ukraine's president also appealed urgently for Patriot interceptors and stronger American pressure on Russia, while warning Britain about the threat of Russian hybrid attacks.",
+          "detail": "The distinction matters: long-range strike missiles are not the air-defence interceptors Kyiv says it needs against continuing attacks. The Netherlands separately announced support to buy US weapons through NATO's procurement initiative; the new pledges are commitments, not confirmation that all equipment has already reached Ukrainian forces.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-08/zelenskyy-warns-uk-russian-threat/107472668",
+          "published": "8 December 2026, 6:59 am AEDT",
+          "tag": "Ukraine support"
+        },
+        {
+          "id": "mh370-search-resumption-20261208",
+          "storyKey": "mh370-search-resumption-20261207",
+          "category": "Australia & World",
+          "title": "MH370 search resumes in the southern Indian Ocean",
+          "summary": "Malaysia's transport ministry has confirmed renewed searching for MH370, with Ocean Infinity operating intermittently over a cumulative 60 days. Families say the effort is underway, more than twelve years after the aircraft disappeared with 239 people aboard, including six Australians.",
+          "detail": "The agreement covers a 15,000-square-kilometre search area and pays the company only if it finds the wreckage. This is a resumed operation, not a discovery: the main wreckage has still not been located and the cause of the disappearance remains unresolved.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-07/search-for-missing-mh370-plane-resumes-families-say/107472304",
+          "published": "7 December 2026, 11:50 pm AEDT; updated 8 December, 12:21 am",
+          "tag": "Search restarted"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "label": "Monday, 7 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -976,178 +1116,6 @@
           }
         ],
         "morningChecked": "2026-12-02T08:28:14+11:00"
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "label": "Tuesday, 1 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-01T08:21:46+11:00",
-      "stories": [
-        {
-          "id": "kemps-creek-mamre-road-12gw-data-centre-community-objections-20261201-20261201",
-          "storyKey": "kemps-creek-mamre-road-12gw-data-centre-community-objections-20261201",
-          "category": "Sydney & NSW",
-          "title": "Western Sydney residents push back against a proposed mega data centre",
-          "summary": "Residents are opposing a proposed 1.2-gigawatt data centre on Mamre Road at Kemps Creek, with concerns about noise, pollution and its proximity to homes, schools and aged care. ABC's new reporting places the project within a wider expansion of data-centre proposals across Western Sydney.",
-          "detail": "This remains a proposal, not an operating facility or a confirmed impact on Epping's electricity supply. The local significance is where the infrastructure behind AI and cloud services gets built, and how planning decisions balance investment with nearby communities' needs.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-01/western-sydney-caught-up-in-data-centre-boom/107435452",
-          "published": "1 December 2026, 6:38 am AEDT; updated 7:27 am",
-          "tag": "Western Sydney"
-        },
-        {
-          "id": "riverwood-royal-national-park-three-deaths-investigation-20261130-20261201",
-          "storyKey": "riverwood-royal-national-park-three-deaths-investigation-20261130",
-          "category": "Sydney & NSW",
-          "title": "Police investigate the deaths of a woman and two children in Sydney",
-          "summary": "A woman was found in the water near Wedding Cake Rock on Monday, and subsequent police inquiries led officers to a Riverwood unit where a girl and boy were found dead. Police say detectives are not looking for anyone else in connection with the matter.",
-          "detail": "Formal identification and the circumstances of the deaths have not been established publicly in the report. A vehicle has been seized and a report will be prepared for the coroner, so speculation about causes or responsibility would be premature.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-01/nsw-police-investigate-women-children-deaths-in-sydney/107445188",
-          "published": "1 December 2026, 5:41 am AEDT; updated 6:29 am",
-          "tag": "Sydney"
-        },
-        {
-          "id": "apple-product-red-homepod-mini-airpods-max-december-2026-report-20261201",
-          "storyKey": "apple-product-red-homepod-mini-airpods-max-december-2026-report",
-          "category": "Apple",
-          "title": "Apple's new (RED) range is official, with Australian prices confirmed",
-          "summary": "The rumoured range has become a confirmed launch: Apple has announced (RED) versions and bundles across HomePod mini 2, Apple Watch Series 12, AirTag, AirPods Pro 3 and AirPods Max 2. Apple's Australian announcement lists the red HomePod mini 2 at A$229 and AirPods Max 2 at A$999, with retail availability from today.",
-          "detail": "These are new finishes and bundles, not a fresh generation of every product, and the Watch, AirTag and AirPods Pro packages include distinctive red accessories. Importantly, Apple still describes Siri AI on HomePod mini 2 as a future software update, including in Australia, so buying the new colour does not make that feature available now.",
-          "source": "9to5Mac; Apple Australia pricing checked",
-          "url": "https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more/",
-          "published": "30 November 2026, 5:19 am PST, equivalent to 1 December, 12:19 am AEDT; Australian announcement dated 1 December",
-          "tag": "Confirmed launch"
-        },
-        {
-          "id": "ultramob-mysupport-ios-app-store-spyware-disclosure-20261130-20261201",
-          "storyKey": "ultramob-mysupport-ios-app-store-spyware-disclosure-20261130",
-          "category": "Apple",
-          "title": "Apple removes a diagnostics app after researchers uncover spyware",
-          "summary": "Apple has removed MySupport from the App Store after researchers identified it as a surveillance app disguised as a phone-testing and support tool. Osservatorio Nessuno's research describes how an activation code and Shortcut armed its hidden capabilities, while apparently helpful features solicited access to sensitive data.",
-          "detail": "This is a specific app investigation, not evidence that all iPhones are compromised or that Australian users were targeted. If you have installed MySupport, review it and its permissions; more broadly, treat unexpected requests to install support apps, redeem activation codes or run supplied Shortcuts cautiously, even when an app came from the App Store.",
-          "source": "9to5Mac; Osservatorio Nessuno research checked",
-          "url": "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/",
-          "published": "30 November 2026, 12:45 pm PST, equivalent to 1 December, 7:45 am AEDT",
-          "tag": "Security"
-        },
-        {
-          "id": "tesla-spacex-merger-year-end-negotiating-committees-2026-20261201",
-          "storyKey": "tesla-spacex-merger-year-end-negotiating-committees-2026",
-          "category": "Tesla",
-          "title": "New merger reporting puts the Tesla-SpaceX share exchange in focus",
-          "summary": "A new Wall Street Journal report, corroborated in accessible Electrek coverage, describes negotiations for an all-stock Tesla-SpaceX merger, with the exchange ratio still unresolved. The material addition to last week's committee-and-deadline story is the proposed structure and bargaining over what Tesla shareholders would receive, not simply another year-end target.",
-          "detail": "No agreement has been signed or announced, and reported expectations of a shareholder premium are not agreed terms. There is no confirmed change to Australian vehicle servicing, Model Y features or warranties; any effect on future investment priorities remains a potential consequence, not an ownership benefit available today.",
-          "source": "Electrek, reporting on The Wall Street Journal",
-          "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/",
-          "published": "30 November 2026, 6:42 am PST, equivalent to 1 December, 1:42 am AEDT; original WSJ report published 29 November, 21:38 UTC",
-          "tag": "Material update, reported terms"
-        },
-        {
-          "id": "cursor-grok-build-rebrand-agents-window-open-beta-20261130-20261201",
-          "storyKey": "cursor-grok-build-rebrand-agents-window-open-beta-20261130",
-          "category": "AI",
-          "title": "Cursor becomes Grok Build, with a new agent interface in open beta",
-          "summary": "SpaceX has renamed Cursor to Grok Build and released a rewritten Agents Window in open beta, with wider rollout planned over the coming weeks. The official announcement says existing IDE features and sessions carry over, while the terminal product gains third-party models, persistent memory and the ability to resume other coding-agent sessions.",
-          "detail": "The claimed threefold responsiveness improvement is the company's figure, not an independent benchmark, and the announcement does not separately confirm Australian account-level beta access. My suggested work trial: use dummy meeting notes to build a reusable customer-follow-up formatter, keep sending disabled, and review the output and code before using real customer information.",
-          "source": "Grok official announcement",
-          "url": "https://grok.com/news/cursor-is-now-grok-build",
-          "published": "30 November 2026; official release announcement",
-          "tag": "Open beta"
-        },
-        {
-          "id": "queensland-western-downs-anthropic-data-centre-60-day-pause-20261201-20261201",
-          "storyKey": "queensland-western-downs-anthropic-data-centre-60-day-pause-20261201",
-          "category": "Technology",
-          "title": "Queensland pauses the Anthropic-backed Western Downs data-centre decision",
-          "summary": "Queensland's Deputy Premier has ordered a sixty-day delay to the council decision on a proposed A$32 billion data centre near Dalby. He cited the scale of the Western Downs Digital Park and its demand for power and water; developer Zerra DC and Anthropic say they support the pause.",
-          "detail": "This is a delay to consideration of a development application, not cancellation of an operating data centre or an announced interruption to Claude. It is a separate project from the Kemps Creek proposal and illustrates the practical constraints facing Australia's AI-infrastructure ambitions.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382",
-          "published": "1 December 2026, 7:28 am AEDT",
-          "tag": "Australian technology"
-        },
-        {
-          "id": "australia-cotality-november-2026-home-value-index-20261201",
-          "storyKey": "australia-cotality-november-2026-home-value-index",
-          "category": "Australia & World",
-          "title": "New November figures show a deeper national housing downturn",
-          "summary": "Cotality's newly reported November index shows national property values fell 1.7% during the month and 8.5% from April's peak, the largest downturn in its records since the mid-1980s. Sydney fell 2% in November and 5.2% over the quarter, making this a substantive new data release rather than a repeat of Sunday's regional NSW report.",
-          "detail": "The figures show falling transaction prices, not that housing has automatically become affordable: borrowing costs and household finances still matter. Cotality's expectation of another 5% to 9% decline is a forecast, not a settled outcome or a prediction for an individual property.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194",
-          "published": "1 December 2026, 12:01 am AEDT",
-          "tag": "New economic data"
-        },
-        {
-          "id": "gaza-international-stabilization-force-limited-deployment-20261130-20261201",
-          "storyKey": "gaza-international-stabilization-force-limited-deployment-20261130",
-          "category": "Australia & World",
-          "title": "Gaza peacekeepers could arrive in January, but deployment details remain open",
-          "summary": "Reuters reports that foreign peacekeepers could enter Gaza as soon as January after Israel approved a limited initial deployment. The proposed force would begin with security at designated locations and routes, according to an official involved in the plans.",
-          "detail": "The timing comes from sources, not a final deployment announcement, and discussions remain unfinished. Continued attacks and unresolved disarmament make this a tentative step in the ceasefire process, not confirmation that peacekeeping forces are already present or that the conflict has ended.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/",
-          "published": "30 November 2026, 11:42 am UTC, equivalent to 30 November, 10:42 pm AEDT",
-          "tag": "Developing"
-        },
-        {
-          "id": "estonia-russia-road-border-closure-sabotage-20261201-20261201",
-          "storyKey": "estonia-russia-road-border-closure-sabotage-20261201",
-          "category": "Australia & World",
-          "title": "Estonia closes its road border with Russia after alleged sabotage",
-          "summary": "Estonia has shut all five road crossings with Russia for at least six months after suspected sabotage against defence companies, including an attempted arson attack on a drone factory. Estonian authorities link the incidents to Russia, which denies involvement.",
-          "detail": "Freight rail remains open, so this is not a complete halt to every cross-border connection. The move is a significant escalation in a NATO member's response to alleged hybrid attacks, and another restriction on travel between Russia and the European Union.",
-          "source": "ABC News / AFP",
-          "url": "https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528",
-          "published": "1 December 2026, 5:06 am AEDT",
-          "tag": "World"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-01T16:58:07+11:00",
-        "stories": [
-          {
-            "id": "riverwood-police-update-father-drowning-20261201-pm",
-            "storyKey": "riverwood-royal-national-park-three-deaths-investigation-20261130",
-            "updatesStoryId": "riverwood-royal-national-park-three-deaths-investigation-20261130-20261201",
-            "category": "Sydney & NSW",
-            "title": "Police link Riverwood deaths to father's earlier drowning",
-            "summary": "Police say the children's father drowned while fishing on Sunday night, before the deaths of their mother and two children. Investigators are treating his death as a misadventure and are investigating the other deaths as a possible murder-suicide.",
-            "detail": "Police said the family had not been known to them and that the causes of the children's deaths remain unconfirmed. Post-mortem examinations and reports to the coroner will form part of the investigation.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-01/nsw-police-investigate-women-children-deaths-in-sydney/107445188",
-            "published": "1 December, police briefing at 11:26 am AEDT",
-            "tag": "Material update"
-          },
-          {
-            "id": "liverpool-sheriff-officer-stabbed-20261201-pm",
-            "storyKey": "liverpool-sheriff-officer-stabbed-eviction-20261201",
-            "category": "Sydney & NSW",
-            "title": "Sheriff’s officer stabbed while serving eviction warrant in Liverpool",
-            "summary": "A NSW sheriff's officer was stabbed while serving an eviction warrant at a Liverpool unit at about 9:30 am. Police say a 28-year-old man was arrested after negotiators and tactical officers attended the scene.",
-            "detail": "The officer was taken to hospital in a stable condition. Police said the man was expected to be charged later today, so the investigation is still developing.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-01/nsw-sheriff-officer-stabbed-during-eviction-in-liverpool/107446380",
-            "published": "1 December, 12:49 pm AEDT; updated 4:26 pm",
-            "tag": "Sydney"
-          },
-          {
-            "id": "victoria-greens-projected-opposition-williamstown-20261201-pm",
-            "storyKey": "victorian-state-election-polling-day-20261128",
-            "category": "Australia & World",
-            "title": "Greens projected to form Victoria’s opposition",
-            "summary": "The ABC now projects the Greens will form Victoria's next opposition after its count put them ahead of Labor in lower-house seats. Greens leader Ellen Sandell is expected to become opposition leader, an Australian first for the party if confirmed.",
-            "detail": "The ABC's projection follows its call that the Greens will gain Williamstown, taking their projected total to eight seats. Counting continues and the position is ultimately determined by the parliament, so this is a projection rather than a formal appointment.",
-            "source": "ABC News election live coverage",
-            "url": "https://www.abc.net.au/news/2026-12-01/victoria-election-results-greens-opposition-williamstown-victory/107445198",
-            "published": "1 December, 1:10 pm AEDT projection",
-            "tag": "Election update"
-          }
-        ],
-        "morningChecked": "2026-12-01T08:21:46+11:00"
       }
     }
   ]
