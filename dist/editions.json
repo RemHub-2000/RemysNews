@@ -138,7 +138,38 @@
           "published": "7 December 2026, 11:50 pm AEDT; updated 8 December, 12:21 am",
           "tag": "Search restarted"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-08T17:05:19+11:00",
+        "stories": [
+          {
+            "id": "sydney-alleged-china-foreign-interference-charges-20261208-pm",
+            "storyKey": "sydney-china-foreign-interference-arrest-20261208",
+            "category": "Sydney & NSW",
+            "title": "Sydney man charged over alleged foreign interference for China",
+            "summary": "Federal police say they have arrested and charged a 40-year-old Australian man in Sydney over alleged work for China's Ministry of State Security. They allege he compiled dossiers on public officials, religious leaders and pro-Hong Kong democracy activists, and hired a private investigator to gather information about an activist.",
+            "detail": "The AFP announced the investigation and allegations today. The man faces charges of intentional foreign interference and knowingly supporting a foreign intelligence agency; the claims are allegations, not court findings.",
+            "source": "ABC News, reporting the Australian Federal Police",
+            "url": "https://www.abc.net.au/news/2026-12-08/federal-politics-live-blog-andrew-charlton-cgt/107472796",
+            "published": "8 December, AFP briefing at 12:11 pm and 12:16 pm AEDT",
+            "tag": "Foreign interference"
+          },
+          {
+            "id": "rba-december-2026-cash-rate-hold-20261208-pm",
+            "storyKey": "rba-december-2026-cash-rate-decision",
+            "category": "Australia & World",
+            "title": "Reserve Bank holds cash rate at 4.85%",
+            "summary": "The Reserve Bank has unanimously kept the cash rate at 4.85% in its final decision of the year, following five increases in 2026. It said inflation remained elevated while the labour market had weakened further.",
+            "detail": "The pause leaves the cash rate at its highest level in 18 years, but does not guarantee that an individual lender will leave its mortgage rates unchanged. The RBA's next decision is due on 9 February 2027; any later rate cuts remain forecasts, not commitments.",
+            "source": "ABC News and Reserve Bank of Australia",
+            "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
+            "published": "8 December, 2:36 pm AEDT",
+            "tag": "Interest rates"
+          }
+        ],
+        "morningChecked": "2026-12-08T08:27:17+11:00"
+      }
     },
     {
       "date": "2026-12-07",
