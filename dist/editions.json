@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2026-12-09",
+      "label": "Wednesday, 9 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-09T08:27:40+11:00",
+      "stories": [
+        {
+          "id": "inner-west-fairer-future-stage2-revisions-20261209",
+          "storyKey": "inner-west-fairer-future-stage2-revisions-20261208",
+          "category": "Sydney & NSW",
+          "title": "Inner West housing plan scaled back before council vote",
+          "summary": "Mayor Darcy Byrne is proposing reduced up-zoning in low-rise neighbourhoods including Lilyfield, Leichhardt and Stanmore, with more development concentrated on main streets and around light rail. The revisions follow more than 4,000 submissions and a large residents' protest.",
+          "detail": "Councillors vote on the second stage on 15 December, so these are proposed changes, not final planning rules. The broader significance for Sydney is the tension between council-led alternatives and state housing targets; this is not a change to Epping's zoning.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-09/sydney-inner-west-mayor-scales-back-fairer-future-housing-plan/107474976",
+          "published": "9 December 2026, 7:25 am AEDT",
+          "tag": "Sydney housing"
+        },
+        {
+          "id": "nsw-icac-state-of-corruption-report-20261209",
+          "storyKey": "nsw-icac-state-of-corruption-report-20261209",
+          "category": "Sydney & NSW",
+          "title": "NSW corruption referrals reach an almost 30-year high",
+          "summary": "ICAC received 3,692 matters in 2025/26, its highest total since police left its jurisdiction 29 years ago. Its chief commissioner links the increase partly to public-sector growth and greater awareness of the obligation to report suspected wrongdoing.",
+          "detail": "More referrals do not establish that corruption itself has increased by the same amount, and allegations are not findings. The watchdog has also warned political parties against using confidential polling for election bets and publicising referrals to damage opponents ahead of polling day.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-09/nsw-corruption-reports-reach-30-year-high-icac-election-betting/107476318",
+          "published": "9 December 2026, 5:27 am AEDT; updated 7:10 am",
+          "tag": "NSW accountability"
+        },
+        {
+          "id": "apple-self-service-repair-accessories-expansion-20261209",
+          "storyKey": "apple-self-service-repair-accessories-expansion-20261208",
+          "category": "Apple",
+          "title": "Apple adds self-service battery parts for Mac accessories",
+          "summary": "Apple's repair store has added batteries and repair tools for several USB-C Magic Keyboard, Magic Mouse and Magic Trackpad models, according to fresh 9to5Mac reporting. Support also expands to the A20 Pro iPad mini and newer MacBook Pro models.",
+          "detail": "That could make a worn-out accessory battery a repair job rather than a replacement purchase, provided the exact model is supported. The reporting concerns the US store, and Australian ordering availability could not be confirmed; don't assume the quoted US parts or rental options are offered locally.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more/",
+          "published": "8 December 2026, 7:44 am PST, equivalent to 9 December, 2:44 am AEDT",
+          "tag": "Repair programme expansion"
+        },
+        {
+          "id": "tesla-2026-holiday-release-announced-20261209",
+          "storyKey": "tesla-2026-holiday-release-announced-20261208",
+          "category": "Tesla",
+          "title": "Tesla reveals its holiday update, beyond the earlier teasers",
+          "summary": "Tesla has now announced the holiday feature list: FSD v15, Grok text messaging and Grok for Intel-powered Model 3 and Model Y cars, plus interface and entertainment changes. Drive Tesla reports larger text, rear-view camera access and a rear-display off switch among the owner-facing additions.",
+          "detail": "Tesla says rollout will begin shortly, which is not confirmation that your car can download it now. FSD remains supervised, and Australian timing and feature-by-feature Model Y eligibility are not confirmed; Intel infotainment support should not be confused with eligibility for FSD v15.",
+          "source": "Drive Tesla",
+          "url": "https://driveteslacanada.ca/news/tesla-2026-holiday-update-grok-fsd-v15/",
+          "published": "8 December 2026, 4:02 pm EST, equivalent to 9 December, 8:02 am AEDT",
+          "tag": "Announced, rollout pending"
+        },
+        {
+          "id": "canva-cora-creative-agent-launch-20261209",
+          "storyKey": "canva-cora-creative-agent-launch-20261208",
+          "category": "AI",
+          "title": "Canva's Cora can build an editable presentation and campaign",
+          "summary": "Canva has launched Cora, a single creative agent that can work across presentations, documents, websites and other formats, keeping its output editable in Canva. The global rollout begins with free and paid access, including Australia, although individual accounts may receive it gradually.",
+          "detail": "It can use Brand Kit context and connected apps, with work continuing in the background. My suggested trial: give it a sanitised customer brief and ask for a five-slide business review plus a one-page follow-up, then check every claim and brand detail before sharing; workplace connections still need approval.",
+          "source": "Canva Newsroom",
+          "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+          "published": "8 December 2026 launch, reported at 10:00 am PST by 9to5Mac",
+          "tag": "Global staged rollout"
+        },
+        {
+          "id": "google-nano-banana3-image-editor-launch-20261209",
+          "storyKey": "google-nano-banana3-image-editor-launch-20261208",
+          "category": "AI",
+          "title": "Nano Banana 3 adds more precise image editing",
+          "summary": "Google's new image model and Gemini editor add object-level edits, transparent backgrounds and reusable styles built from reference images. Google says all adult Gemini users can access it as the rollout proceeds, with subscription-dependent limits and a global release rather than a US-only launch.",
+          "detail": "The practical promise is changing one element without rebuilding the whole image, useful for branded slides and localised marketing assets. My suggested test: change only the wording in a sample banner, then compare proportions, imagery and spelling against the original instead of trusting the model's preservation claims.",
+          "source": "Google",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+          "published": "8 December 2026, announcement date",
+          "tag": "New model and editor"
+        },
+        {
+          "id": "woolworths-second-cyberincident-orders-refunded-20261209",
+          "storyKey": "woolworths-second-cyberincident-outage-20261208",
+          "category": "Technology",
+          "title": "Woolworths cancels and refunds online orders after another incident",
+          "summary": "A material change from the earlier data-breach reports: a further cyber incident has taken Woolworths' online shopping and Everyday Rewards offline, with existing online orders being refunded. Related group services are also disrupted, and no restoration time has been announced.",
+          "detail": "Woolworths says stores remain open, so check any pending grocery order rather than assuming delivery will proceed. Systems were isolated after further potential unauthorised activity; that does not yet establish precisely what additional information, if any, was stolen in this second incident.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406",
+          "published": "9 December 2026, 4:11 am AEDT; updated 7:57 am",
+          "tag": "New operational disruption"
+        },
+        {
+          "id": "australia-post-data-breach-disclosed-20261209",
+          "storyKey": "australia-post-data-breach-disclosed-20261208",
+          "category": "Technology",
+          "title": "Australia Post discloses a separate breach affecting five million customers",
+          "summary": "Australia Post says attackers accessed sender and receiver information for about five million customers, alongside employment information for 335,000 current and former staff. It disclosed the incident last night and says the access occurred on 4 December.",
+          "detail": "Names, addresses and contact details may be exposed, with affected people being contacted. Unlike Woolworths' outage, Australia Post says its operations, products and services are unaffected; treat unexpected parcel messages cautiously and use the official app or website rather than links in unsolicited messages.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
+          "published": "8 December 2026, 7:34 pm AEDT; updated 9:29 pm",
+          "tag": "New breach disclosure"
+        },
+        {
+          "id": "us-megaspeed-shao-superseding-indictment-20261209",
+          "storyKey": "us-megaspeed-shao-superseding-indictment-20261208",
+          "category": "Technology",
+          "title": "US prosecutors add a defendant in alleged Nvidia-chip diversion scheme",
+          "summary": "A newly unsealed US indictment charges Shuwei 'Sam' Shao with helping divert servers containing Nvidia technology to China, allegedly working on behalf of Megaspeed and its customers. This is a new prosecution development, not simply a recap of last week's congressional scrutiny.",
+          "detail": "The Justice Department alleges companies were used to disguise the real buyers and destination of export-controlled hardware. These remain allegations, with defendants presumed innocent; the industry significance is tighter scrutiny of the intermediaries supplying AI computing capacity, not a newly announced consumer-product restriction.",
+          "source": "US Department of Justice",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "published": "8 December 2026, US announcement date",
+          "tag": "New indictment"
+        },
+        {
+          "id": "afd-saxony-anhalt-premier-elected-20261209",
+          "storyKey": "afd-saxony-anhalt-premier-elected-20261208",
+          "category": "Australia & World",
+          "title": "AfD takes power in a German state for the first time",
+          "summary": "Ulrich Siegmund has been elected premier of Saxony-Anhalt with 44 votes in its 83-seat assembly, giving the far-right AfD its first state government. The secret ballot means it is not clear which lawmakers outside the party supplied the extra support.",
+          "detail": "The breakthrough challenges Germany's longstanding refusal by mainstream parties to cooperate with the AfD and prompted large protests in Magdeburg. It is a state-level change, not a takeover of the federal government, but a significant test of Germany's political firewall ahead of future elections.",
+          "source": "ABC News / Reuters",
+          "url": "https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448",
+          "published": "9 December 2026, 12:26 am AEDT; updated 12:46 am",
+          "tag": "Major European development"
+        },
+        {
+          "id": "us-shutdown-ukraine-aid-europe-troop-threat-20261209",
+          "storyKey": "us-shutdown-ukraine-aid-europe-troop-threat-20261208",
+          "category": "Australia & World",
+          "title": "Trump links Ukraine aid and European troops to US budget dispute",
+          "summary": "Donald Trump has threatened to cut Ukraine aid and withdraw troops from Europe if Congress fails to avert a US government shutdown. Reuters reports that a draft Pentagon memo outlines such plans, while Zelenskyy has urged Europe and the US to remain united.",
+          "detail": "This is a conditional threat and draft planning, not confirmation that troops have left or all aid has stopped. It is a substantive new risk beyond yesterday's British weapons pledge, with current US government funding due to expire after midnight on Friday, US time.",
+          "source": "ABC News / Reuters",
+          "url": "https://www.abc.net.au/news/2026-12-09/us-threatens-to-withdraw-ukraine-aid-russia-government-shutdown/107477618",
+          "published": "9 December 2026, 2:25 am AEDT; updated 2:41 am",
+          "tag": "Conditional US threat"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "label": "Tuesday, 8 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -976,177 +1116,6 @@
           }
         ],
         "morningChecked": "2026-12-03T08:22:22+11:00"
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "label": "Wednesday, 2 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-02T08:28:14+11:00",
-      "stories": [
-        {
-          "id": "sydney-december-heatwave-20261202",
-          "storyKey": "sydney-early-december-2026-severe-heatwave",
-          "category": "Sydney & NSW",
-          "title": "Sydney's first summer heatwave builds towards Friday",
-          "summary": "A severe to extreme heatwave is forecast across Sydney from Wednesday into Sunday, with Friday looking particularly hot: about 37C in the CBD and 41C in Parramatta and Penrith.",
-          "detail": "Those are forecasts, not temperatures already recorded. ABC reports that a weak coastal change should bring some relief over the weekend, but western suburbs could remain in the mid-30s. For Epping, the useful takeaway is to plan around several hot days, rather than expecting a quick cool-down after Friday; check the local forecast again before outdoor plans.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-02/severe-summer-heatwave-hot-weather-hits-australia/107447628",
-          "published": "2 December 2026, 05:08 AEDT; updated 06:49",
-          "tag": "Local forecast"
-        },
-        {
-          "id": "riverside-theatres-approval-20261202",
-          "storyKey": "parramatta-riverside-theatres-redevelopment-final-design-approval-20261201",
-          "category": "Sydney & NSW",
-          "title": "Parramatta approves the new Riverside Theatres design",
-          "summary": "Final designs have been approved for a $288.9 million redevelopment, including a 1,466-seat lyric theatre and a 569-seat playhouse that can convert into a live-music venue.",
-          "detail": "Construction is expected to begin in February 2027. The price has risen by roughly $100 million since the 2024 estimate, with council underwriting the balance after the state's $40 million contribution while seeking philanthropy and other funding. This is a substantial expansion of western Sydney's performance spaces, but approval is a construction milestone, not a new venue opening.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-01/nsw-riverside-theatres-redevelopment-announced-parramatta/107448208",
-          "published": "1 December 2026, 18:28 AEDT",
-          "tag": "Western Sydney"
-        },
-        {
-          "id": "nsw-mental-health-line-staffing-20261202",
-          "storyKey": "nsw-mental-health-line-wait-times-staffing-20261202",
-          "category": "Sydney & NSW",
-          "title": "NSW promises more staff after Mental Health Line delays",
-          "summary": "Mental Health Minister Rose Jackson has called lengthy waits unacceptable after a caller reported spending about six hours across several days trying to secure support for a friend.",
-          "detail": "NSW Health has increased staffing and plans further increases over coming weeks. A separate Clinician Line has also been introduced for health professionals, intended to free capacity for the public service. The important distinction is that these measures are under way, but the minister acknowledges waits remain too long; the report does not establish that the access problem has been fixed.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-02/mental-health-line-concerns-wait-times/107434248",
-          "published": "2 December 2026, 07:32 AEDT",
-          "tag": "Public services"
-        },
-        {
-          "id": "apple-multiseat-documentation-20261202",
-          "storyKey": "apple-app-store-multiseat-subscription-developer-documentation-20261201",
-          "category": "Apple",
-          "title": "Apple sets out how group app subscriptions will work",
-          "summary": "New developer documentation explains subscriptions bought for groups of up to 100 people, alongside volume purchasing for businesses and schools. One buyer pays for the seats, with everyone renewing on the same billing date.",
-          "detail": "9to5Mac's new report concerns implementation details, not a universal launch across existing apps. Apple says much of the new interface requires iOS 27.3 or its platform equivalents, although some purchasing support reaches older systems. Potentially useful for shared productivity tools, but developers must adopt it and there is no confirmed Australian launch date for any particular app.",
-          "source": "9to5Mac; Apple developer documentation checked",
-          "url": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/",
-          "published": "1 December 2026, 12:39 PST; 2 December, 07:39 AEDT",
-          "tag": "Developer rollout"
-        },
-        {
-          "id": "tesla-semi-roadex-delivery-20261202",
-          "storyKey": "tesla-semi-roadex-first-four-delivery-20261130",
-          "category": "Tesla",
-          "title": "Four Tesla Semis reach a working Californian port fleet",
-          "summary": "RoadEx America has confirmed delivery of its first four Tesla Semis, adding electric trucks to an 80-truck container-haulage fleet. Electrek's new report follows the customer's Monday handover announcement.",
-          "detail": "The significance is real customer deployment rather than another production target: RoadEx works around major Californian ports, with Forum Mobility involved in the handover. Four trucks do not establish Tesla's wider manufacturing rate, and the customer has not specified a further order total. This is a US freight development, with no confirmed Australian Semi availability or direct Model Y feature change.",
-          "source": "Electrek; RoadEx America announcement checked",
-          "url": "https://electrek.co/2026/12/01/tesla-semi-delivery-roadex-america-port-drayage/",
-          "published": "1 December 2026, 06:26 PST; 2 December, 01:26 AEDT",
-          "tag": "Confirmed deliveries"
-        },
-        {
-          "id": "claude-apple-watch-launch-20261202",
-          "storyKey": "claude-apple-watch-app-launch-20261201",
-          "category": "AI",
-          "title": "Claude reaches Apple Watch, including the Australian App Store",
-          "summary": "Anthropic's new Watch app supports voice conversations and lets you resume earlier chats, with controls for the model and voice. The Australian App Store listing confirms Apple Watch support, requiring watchOS 26 or later and a compatible iPhone.",
-          "detail": "This is an available app update, not just a future announcement; account and plan limits still apply. One idea to try: talk through three questions for an upcoming customer meeting, then refine them on your phone. That's a suggested workflow, not a reported Braze integration, and confidential customer information should stay out of unapproved tools.",
-          "source": "9to5Mac; Australian App Store listing checked",
-          "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/",
-          "published": "1 December 2026, 11:22 PST; 2 December, 06:22 AEDT",
-          "tag": "Released"
-        },
-        {
-          "id": "amazon-ergo-ga-20261202",
-          "storyKey": "amazon-ergo-open-weight-bedrock-general-availability-20261201",
-          "category": "AI",
-          "title": "Amazon launches Ergo for coding and multistep agent work",
-          "summary": "Amazon Ergo is now generally available through Bedrock, with downloadable model weights and customisation through SageMaker. AWS is pitching it at software engineering and workflows that require agents to carry out several steps.",
-          "detail": "For an Australian trial, the regional detail matters: Sydney supports the Global cross-Region profile, not Sydney-only inference, so requests may leave Australia. This is a developer platform rather than a new consumer chat app. A practical experiment would be turning sanitised meeting notes into draft follow-ups, with human approval before sending; check your organisation's data and access policies first.",
-          "source": "AWS announcement and Bedrock documentation",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
-          "published": "1 December 2026; official announcement",
-          "tag": "Generally available"
-        },
-        {
-          "id": "nvidia-congress-hearing-20261202",
-          "storyKey": "nvidia-jensen-huang-congress-export-controls-hearing-20261201",
-          "category": "Technology",
-          "title": "Nvidia faces Congress over chip-export security concerns",
-          "summary": "Jensen Huang appeared at a closed-door US House hearing on Tuesday, denying that he shared sensitive information or knew of Nvidia chips being diverted to China through Megaspeed.",
-          "detail": "A public Senate appearance is scheduled for Thursday, US time. Nvidia has also pledged tougher national-security and export-control compliance. These are allegations and company responses, not findings that wrongdoing has been proved. The industry significance is scrutiny of access to advanced AI chips, rather than a newly announced change to Australian product availability.",
-          "source": "ABC News / AFP",
-          "url": "https://www.abc.net.au/news/2026-12-02/huang-appears-before-us-committee/107449668",
-          "published": "2 December 2026, 02:05 AEDT; updated 02:37",
-          "tag": "Regulatory scrutiny"
-        },
-        {
-          "id": "ukraine-missile-attack-20261202",
-          "storyKey": "ukraine-december1-missile-strikes-six-killed-2026",
-          "category": "Australia & World",
-          "title": "Russian missile attacks kill six across Ukraine",
-          "summary": "A fresh wave of strikes killed five people in Kyiv and one in Zaporizhzhia, with dozens injured and power disrupted across nine regions. Shrapnel also damaged the British ambassador's residence; staff were safe.",
-          "detail": "President Volodymyr Zelenskyy said the attack involved ballistic and cruise missiles and nearly 100 drones. Britain summoned Russia's envoy following the damage to its diplomatic residence. This is a new attack, separate from the late-November strikes covered previously; the six deaths reported here are across Ukraine, not all in Kyiv.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-01/russia-ukraine-hit-by-ballistic-missiles-zelenskyy/107449482",
-          "published": "1 December 2026, 23:19 AEDT; updated 2 December, 03:56",
-          "tag": "Ukraine"
-        },
-        {
-          "id": "trump-iran-agreement-20261202",
-          "storyKey": "trump-iran-not-seeking-agreement-statement-20261201",
-          "category": "Australia & World",
-          "title": "Trump says he is not seeking an agreement with Iran",
-          "summary": "Donald Trump told reporters on Tuesday that he was not looking for an agreement with Iran, saying he wanted a lasting end rather than a short-term outcome.",
-          "detail": "He also said regime change was not his objective, although he would accept it. The immediate development is a presidential statement about negotiating intent, not an announced settlement, ceasefire or new military operation. It signals continuing uncertainty around diplomacy rather than a resolved change on the ground.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/markets/commodities/trump-says-us-is-not-looking-an-agreement-with-iran-2026-12-01/",
-          "published": "1 December 2026, 18:13 UTC; 2 December, 05:13 AEDT",
-          "tag": "Middle East"
-        },
-        {
-          "id": "michael-caine-obituary-20261202",
-          "storyKey": "michael-caine-death-aged93-20261201",
-          "category": "Australia & World",
-          "title": "Michael Caine dies aged 93",
-          "summary": "The British actor's family announced his death on Tuesday in London. His career spanned more than 160 films, from The Italian Job and Get Carter to Alfred in Christopher Nolan's Batman trilogy.",
-          "detail": "Caine won supporting-actor Oscars for Hannah and Her Sisters and The Cider House Rules, and retired from acting in 2023. His family said he died at home surrounded by relatives.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-02/michael-caine-actor-of-italian-job-and-batman-fame-dies/106879550",
-          "published": "2 December 2026, 04:27 AEDT; updated 07:30",
-          "tag": "Culture"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-02T17:02:57+11:00",
-        "stories": [
-          {
-            "id": "zip-proposed-demerger-us-australia-20261202-pm",
-            "storyKey": "zip-proposed-us-australia-demerger-20261202",
-            "category": "Technology",
-            "title": "Zip proposes splitting its Australian and US businesses",
-            "summary": "Zip is considering a demerger that would create two separately listed companies: Zip Australia would remain on the ASX, while Zip US would list on Nasdaq with depositary interests also quoted on the ASX. The company says each would have its own board, management and funding arrangements.",
-            "detail": "For your Zip account, the proposed structure makes future ownership and contracting arrangements worth watching, although the announcement does not say how existing supplier contracts would be handled. The split still requires final board and other approvals; if it proceeds and conditions are met, Zip expects completion by the end of 2027, with an update at its 19 February 2027 results.",
-            "source": "Zip Co ASX announcement",
-            "url": "https://announcements.asx.com.au/asxpdf/20261202/pdf/077c98dg4l96dp.pdf",
-            "published": "2 December, 8:36 am AEDT",
-            "tag": "Proposed demerger"
-          },
-          {
-            "id": "australia-september-quarter-gdp-20261202-pm",
-            "storyKey": "australia-september-2026-quarter-gdp-release",
-            "category": "Australia & World",
-            "title": "Australian growth slows to 0.3% in September quarter",
-            "summary": "The economy grew 0.3% in the September quarter, down from 0.5% in the previous quarter, according to the ABS. Growth was 1.9% over the year, while household consumption remained subdued.",
-            "detail": "Business investment rose 6.6% in the quarter, supported by data centres and energy projects, but imported equipment offset some of that contribution to GDP. These figures describe activity up to September, so they are a snapshot of earlier conditions rather than a reading on the economy today.",
-            "source": "Australian Bureau of Statistics",
-            "url": "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter",
-            "published": "2 December, 11:30 am AEDT",
-            "tag": "New economic data"
-          }
-        ],
-        "morningChecked": "2026-12-02T08:28:14+11:00"
       }
     }
   ]
