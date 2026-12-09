@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2026-12-10",
+      "label": "Thursday, 10 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-10T08:23:02+11:00",
+      "stories": [
+        {
+          "id": "western-sydney-ed-quarterly-julsep2026-20261210",
+          "storyKey": "western-sydney-ed-quarterly-julsep2026-20261209",
+          "category": "Sydney & NSW",
+          "title": "New figures expose long emergency-department stays in Western Sydney",
+          "summary": "Fresh July-to-September hospital data shows some patients spending roughly 46 hours in Westmead's emergency department and more than 49 hours at Blacktown. Ambulance handovers are also under pressure, with more than half of Westmead's ambulance patients waiting beyond 30 minutes.",
+          "detail": "These long stays concern the bottleneck for patients needing admission or transfer, not a claim that everyone waits two days for initial treatment. Statewide treatment-on-time performance improved modestly, but the report highlights continuing bed-block problems close to home in Western Sydney.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-09/nsw-bureau-of-health-information-report-western-sydney-ed/107477766",
+          "published": "9 December 2026, 10:31 am AEDT; updated 11:23 am",
+          "tag": "New hospital data"
+        },
+        {
+          "id": "st-helens-park-fire-overnight-downgrade-20261210",
+          "storyKey": "st-helens-park-wedderburn-road-bushfire-20261209",
+          "category": "Sydney & NSW",
+          "title": "St Helens Park fire warning downgraded overnight",
+          "summary": "An important follow-up to yesterday afternoon's emergency alert: the St Helens Park bushfire was downgraded to Advice last night. RFS said after 8:45 pm that it was still not controlled, with crews establishing containment lines overnight.",
+          "detail": "ABC reported no homes lost or damaged and more than 360 hectares burned. This is the verified overnight change, not a live all-clear; anyone travelling through the affected south-west Sydney area should check current RFS or Hazards Near Me warnings rather than rely on yesterday's alert level.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-09/nsw-bushfire-threat-reduces-st-helens-park-sydney-cowra/107479620",
+          "published": "9 December 2026, 2:07 pm AEDT; materially updated 9:43 pm",
+          "tag": "Overnight safety update"
+        },
+        {
+          "id": "nsw-primary-school-upstander-expansion-20261210",
+          "storyKey": "nsw-primary-school-upstander-expansion-20261210",
+          "category": "Sydney & NSW",
+          "title": "Anti-prejudice programmes expand into NSW primary schools",
+          "summary": "Courage to Care is extending its school programmes to younger pupils, with age-appropriate lessons on inclusion, kindness and speaking up against prejudice. Its primary-school sessions do not include Holocaust content, while the longstanding high-school programme is being overhauled.",
+          "detail": "The fresh reporting comes ahead of the Bondi attack anniversary and next week's royal commission report. It is relevant for families with primary-school children, but this is not a new compulsory statewide curriculum or confirmation that any particular school, including Arden, is participating.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-10/nsw-social-cohesion-programs-in-schools-bondi-attack-anniversary/107476410",
+          "published": "10 December 2026, 6:30 am AEDT; updated 6:39 am",
+          "tag": "Schools and community"
+        },
+        {
+          "id": "apple-spotify-eu-fine-appeal-hearing-20261210",
+          "storyKey": "apple-spotify-eu-fine-appeal-hearing-20261209",
+          "category": "Apple",
+          "title": "Apple challenges its Spotify-related EU fine in court",
+          "summary": "Apple has presented its appeal against the European Commission's €1.84 billion music-streaming fine, arguing that regulators overextended antitrust law. The underlying dispute concerns restrictions on developers telling customers about subscription options outside the App Store.",
+          "detail": "The new development is the court hearing, not a fresh fine or a ruling overturning the old one. Apple disputes the evidence of harm, while the Commission defends its competition case; there is no immediate change to Australian subscriptions or App Store settings from these arguments.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/09/apple-says-eu-stretched-antitrust-law-beyond-breaking-point-in-2b-spotify-case/",
+          "published": "9 December 2026, 5:03 am PST, equivalent to 10 December, 12:03 am AEDT",
+          "tag": "New appeal hearing"
+        },
+        {
+          "id": "tesla-tidal-rewrite-holiday-details-20261210",
+          "storyKey": "tesla-tidal-rewrite-holiday-details-20261209",
+          "category": "Tesla",
+          "title": "Newly detailed TIDAL upgrade adds USB downloads and gapless playback",
+          "summary": "Not a Tesla App reports a rewritten TIDAL player that was absent from Tesla's initial holiday feature list. It moves lossless downloads to USB storage, removes the old first-100-tracks shuffle limitation and adds gapless playback and better handling of long playlists.",
+          "detail": "The report says Intel and AMD infotainment systems are supported, potentially including Model Y, but it does not confirm Australian rollout or eligibility for your particular car. This is additional software detail, not confirmation the holiday update has arrived; USB capacity is finite despite headlines describing downloads as unlimited.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more",
+          "published": "9 December 2026, source publication date",
+          "tag": "New feature details"
+        },
+        {
+          "id": "google-gemini-agent-workspace-minis-rollout-20261210",
+          "storyKey": "google-gemini-agent-workspace-minis-rollout-20261209",
+          "category": "AI",
+          "title": "Google expands workplace agents, reusable skills and 'minis'",
+          "summary": "Google has begun a phased global rollout of its Gemini agent across web, mobile and Workspace, with persistent tasks and reusable skills. Specialised 'minis' are entering preview, while existing eligible Business and Enterprise customers receive access in waves rather than all at once.",
+          "detail": "The announced workflows are highly relevant to customer success: assembling project context from Drive, preparing a reply and coordinating external meetings with approval before emails or invitations are sent. My suggested trial, once enabled by your organisation, is a meeting-preparation brief using approved account files; the global rollout is not confirmation that Braze's Australian workspace already has access.",
+          "source": "Google Cloud",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+          "published": "9 December 2026, announcement date; companion Workspace guidance dated 10 December",
+          "tag": "Phased rollout and preview"
+        },
+        {
+          "id": "claude-explore-artifact-sharing-beta-20261210",
+          "storyKey": "claude-explore-artifact-sharing-beta-20261209",
+          "category": "AI",
+          "title": "Claude Explore makes colleagues' tools easier to reuse",
+          "summary": "Anthropic has launched Explore in beta on web and desktop, giving Team and Enterprise organisations a place to discover shared dashboards, calculators and trackers. Users can make a private copy and ask Claude to adapt it, rather than rebuild a useful tool from scratch.",
+          "detail": "Team access is enabled by default, while Enterprise owners must opt in; the public gallery excludes the EU and UK, with no Australian-specific exclusion listed. A practical idea is a shared, sanitised customer-escalation tracker, but inspect saved files and data before copying or publishing because internal copies can carry accessible source material.",
+          "source": "Anthropic",
+          "url": "https://claude.com/resources/articles/explore-artifacts",
+          "published": "9 December 2026, product announcement date",
+          "tag": "Available in beta"
+        },
+        {
+          "id": "nab-ddos-online-banking-disruption-20261210",
+          "storyKey": "nab-ddos-online-banking-disruption-20261209",
+          "category": "Technology",
+          "title": "NAB attributes banking disruption to a traffic-flooding attack",
+          "summary": "NAB says a distributed denial-of-service attack disrupted internet and app banking on Wednesday, with services progressively restored that evening. ABC reports that two other major banks repelled similar attacks without apparent service disruption.",
+          "detail": "Crucially, NAB says there is no evidence that customer accounts or data were compromised in this incident. That distinguishes an availability attack, which overwhelms systems with traffic, from the recent customer-data thefts; whether the banking incidents are connected, and who was responsible, remains unconfirmed.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+          "published": "9 December 2026, 5:44 pm AEDT; updated 10:44 pm",
+          "tag": "Service disruption, not confirmed theft"
+        },
+        {
+          "id": "tiktok-esafety-document-notice-penalty-20261210",
+          "storyKey": "tiktok-esafety-document-notice-penalty-20261209",
+          "category": "Technology",
+          "title": "TikTok receives a $364,000 document-production infringement notice",
+          "summary": "eSafety has issued TikTok an infringement notice for allegedly failing to supply documents needed for its under-16s compliance investigation. It is the first such penalty under the strengthened evidence-gathering powers, and TikTok says it is working to meet the regulator's requirements.",
+          "detail": "This is not a finding that TikTok breached the age restriction itself. Separately, a Children's Online Privacy Code is due to take effect in twelve months, extending attention beyond social media to children's information in games, messaging and educational services, with implications for consent and targeted advertising.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-09/tiktok-fined-for-failing-to-comply-under-social-media-crackdown/107481112",
+          "published": "9 December 2026, 10:04 pm AEDT",
+          "tag": "Australian platform regulation"
+        },
+        {
+          "id": "us-federal-reserve-december2026-rate-hike-20261210",
+          "storyKey": "us-federal-reserve-december2026-rate-hike-20261209",
+          "category": "Australia & World",
+          "title": "US Federal Reserve raises rates, despite Trump's call for a cut",
+          "summary": "The Federal Reserve unanimously increased its policy-rate range by 0.25 percentage points to 4% to 4.25%, citing elevated inflation and strong economic activity. Its updated projections point to further increases next year, although projections are not binding decisions.",
+          "detail": "The move runs against Donald Trump's push for lower borrowing costs and keeps inflation pressure central to the global outlook. It is a US decision, not another RBA change: Australia's cash rate was held earlier this week, as covered in Tuesday's afternoon edition.",
+          "source": "ABC News / Reuters",
+          "url": "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066",
+          "published": "10 December 2026, 6:16 am AEDT; updated 7:04 am",
+          "tag": "Confirmed overnight decision"
+        },
+        {
+          "id": "iran-one-day-energy-conservation-shutdown-20261210",
+          "storyKey": "iran-one-day-energy-conservation-shutdown-20261209",
+          "category": "Australia & World",
+          "title": "Iran shuts offices for a day to conserve fuel",
+          "summary": "Iran imposed a one-day shutdown on Wednesday, local time, with government offices and public facilities closed and schools moving online as gas shortages deepen. The disruption comes amid war damage, sanctions and the continuing confrontation over the Strait of Hormuz.",
+          "detail": "US officials claim their economic-pressure campaign is responsible, while Iranian officials point to longstanding energy deficits worsened by attacks on infrastructure. This is an energy-conservation closure, not a collapse of Iran's government or evidence that a diplomatic settlement has been reached.",
+          "source": "ABC News / AFP",
+          "url": "https://www.abc.net.au/news/2026-12-10/iran-declares-government-shutdown-as-middle-east-war-rages-on/107481876",
+          "published": "10 December 2026, 12:47 am AEDT; updated 4:34 am",
+          "tag": "Middle East conflict"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "label": "Wednesday, 9 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -965,189 +1105,6 @@
           }
         ],
         "morningChecked": "2026-12-04T08:20:33+11:00"
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "label": "Thursday, 3 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-03T08:22:22+11:00",
-      "stories": [
-        {
-          "id": "australia-data-centre-electricity-price-oxford-modelling-20261203-20261203",
-          "storyKey": "australia-data-centre-electricity-price-oxford-modelling-20261203",
-          "category": "Sydney & NSW",
-          "title": "New modelling puts a NSW price tag on the data-centre power squeeze",
-          "summary": "NSW households could pay an extra $110 to $210 a year for electricity by 2030 if data-centre demand grows faster than new supply, according to new Oxford Economics Australia modelling.",
-          "detail": "These are conditional examples, not announced bill increases: the study assumes a higher-end demand scenario and was commissioned by clean-energy advocacy group Carbon Zero Initiative. Industry representatives contest that demand outlook and point to operators funding renewables. For Sydney, the new issue is the potential household cost of a supply gap, separate from the individual development disputes covered earlier.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680",
-          "published": "3 December 2026, 05:22 AEDT",
-          "tag": "Energy costs"
-        },
-        {
-          "id": "bluebottlewatch-three-day-beach-forecast-launch-20261203-20261203",
-          "storyKey": "bluebottlewatch-three-day-beach-forecast-launch-20261203",
-          "category": "Sydney & NSW",
-          "title": "A three-day bluebottle forecast arrives for NSW beaches",
-          "summary": "UNSW's BluebottleWatch has launched forecasts for NSW and Queensland, combining historic sting records, beach observations and weather predictions to estimate whether bluebottles are unlikely, possible or likely.",
-          "detail": "UNSW says forecasts can be accessed through Beachsafe's website, with integration into its app under way; ABC reports trials at more than 250 patrolled beaches. It's a useful extra check before a beach trip, not a guarantee of clear water. Follow current beach conditions and lifesavers' advice rather than treating an AI forecast as a safety clearance.",
-          "source": "ABC News; UNSW launch announcement checked",
-          "url": "https://www.abc.net.au/news/2026-12-03/ai-bluebottle-forecast-tool-predicts-beach-presence/107453914",
-          "published": "3 December 2026, 06:33 AEDT; updated 07:42",
-          "tag": "New local tool"
-        },
-        {
-          "id": "apple-fake-meta-ads-manager-apps-removal-20261202-20261203",
-          "storyKey": "apple-fake-meta-ads-manager-apps-removal-20261202",
-          "category": "Apple",
-          "title": "Apple removes 19 fake Meta advertising apps",
-          "summary": "Apple has removed 19 apps impersonating Meta Ads Manager after researcher Hussein Saleh documented how they could switch from harmless-looking business tools to fake Meta interfaces after approval; two had bought sponsored App Store positions.",
-          "detail": "Saleh's analysis found that an embedded Facebook login could expose session cookies, potentially bypassing the protection of a second authentication step. This is a separate investigation from the diagnostics spyware reported earlier this week. For anyone managing customer advertising accounts, the practical lesson is to verify the developer and use links from Meta's own channels, not assume a sponsored search result is official.",
-          "source": "9to5Mac; Hussein Saleh investigation checked",
-          "url": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation/",
-          "published": "2 December 2026, 12:46 PST; 3 December, 07:46 AEDT",
-          "tag": "Security"
-        },
-        {
-          "id": "tesla-spacex-terafab-equipment-delay-report-20261202-20261203",
-          "storyKey": "tesla-spacex-terafab-equipment-delay-report-20261202",
-          "category": "Tesla",
-          "title": "Tesla and SpaceX's chip-factory venture reportedly slips",
-          "summary": "New reporting says delivery of an ASML lithography machine for Terafab has moved from late 2026 into early 2027 because the test facility is not ready, while Tesla has discussed backup chip manufacturing with Intel.",
-          "detail": "Electrek's accessible report draws on The Information's paywalled reporting, so this remains reported project information, not a confirmed Tesla timetable revision. The significance is execution risk in a costly venture tied to future AI and robotics chips and the proposed Tesla-SpaceX combination. It does not establish any new Australian Model Y hardware requirement or change to software availability.",
-          "source": "Electrek, citing The Information (paywalled)",
-          "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
-          "published": "2 December 2026, 12:11 PST; 3 December, 07:11 AEDT",
-          "tag": "Reported development"
-        },
-        {
-          "id": "chatgpt-dots-plus-global-expansion-20261202-20261203",
-          "storyKey": "chatgpt-dots-plus-global-expansion-20261202",
-          "category": "AI",
-          "title": "ChatGPT's proactive Dots assistant expands to Plus worldwide",
-          "summary": "OpenAI is bringing Dots to Plus globally, including Australia, alongside wider business-plan availability and a refreshed mobile interface; the change lowers the subscription barrier to an assistant that can take on ongoing responsibilities.",
-          "detail": "A useful CSM experiment would be tracking promises in approved meeting notes and drafting overdue follow-ups, with you approving messages before sending. That's a suggested application, not a Braze integration. Some capabilities remain separate: Wallet purchases are US-only, live meeting assistance is still being developed, and work started in Codex or ChatGPT Work still uses the relevant plan allowance.",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-          "published": "2 December 2026; official announcement",
-          "tag": "Rolling out"
-        },
-        {
-          "id": "grok-bot-small-business-connectors-20261202-20261203",
-          "storyKey": "grok-bot-small-business-connectors-20261202",
-          "category": "AI",
-          "title": "Grok Bot adds connections for advertising and business workflows",
-          "summary": "Grok's new small-business announcement highlights recently added QuickBooks, Google Analytics, Search Console and Google Ads connectors, alongside existing tools for sales, messaging and online stores.",
-          "detail": "Its reported customer examples include lead qualification and passing Shopify orders through Slack before updating tracking, illustrating work across several systems rather than just answering questions. The company says to connect apps from the Bot interface and set approval boundaries. It does not specify Australian eligibility for every connector, so check availability and account permissions before planning a workflow around it.",
-          "source": "Grok",
-          "url": "https://grok.com/news/grok-bot-small-business-connectors",
-          "published": "2 December 2026; official announcement",
-          "tag": "Connector rollout"
-        },
-        {
-          "id": "spotify-wrapped-2026-launch-audio-twin-20261203",
-          "storyKey": "spotify-wrapped-2026-launch-audio-twin",
-          "category": "Technology",
-          "title": "Spotify Wrapped returns with an anonymous musical match",
-          "summary": "Wrapped 2026 is live for Free and Premium listeners in nearly all Spotify markets, adding Audio Twin, deeper listening receipts and a look back through previous years.",
-          "detail": "Audio Twin matches eligible adults with a listener in another country and recommends a song from their listening history without sharing identifying information. Update the mobile app and look for Wrapped on Home. From a customer-engagement perspective, it's another example of turning behavioural data into a shareable story, rather than presenting a dashboard of statistics.",
-          "source": "Spotify",
-          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
-          "published": "2 December 2026; official launch",
-          "tag": "Consumer technology"
-        },
-        {
-          "id": "us-cairns-airport-fuel-storage-market-research-20261203-20261203",
-          "storyKey": "us-cairns-airport-fuel-storage-market-research-20261203",
-          "category": "Australia & World",
-          "title": "US explores military fuel storage at civilian Cairns Airport",
-          "summary": "US tender documents seek interest in around 11 million litres of jet-fuel storage and refuelling infrastructure at Cairns Airport, extending attention beyond existing military bases in northern Australia.",
-          "detail": "ABC reports that the airport had not received formal correspondence on this proposal and the RAAF is not involved. Australian Defence characterises the activity as market research, so this is not approval for a completed depot or a new US base. The strategic significance is the possible use of civilian infrastructure to support a larger regional logistics presence.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-03/cairns-airport-earmarked-for-us-military/107453564",
-          "published": "3 December 2026, 06:30 AEDT",
-          "tag": "Australian defence"
-        },
-        {
-          "id": "ukraine-december2-strikes-kyiv-kharkiv-nineteen-killed-2026-20261203",
-          "storyKey": "ukraine-december2-strikes-kyiv-kharkiv-nineteen-killed-2026",
-          "category": "Australia & World",
-          "title": "New strikes kill at least 19 across Ukraine",
-          "summary": "Wednesday's attacks killed ten people in Kyiv, six at a Kharkiv bus station and three elsewhere, according to Ukrainian authorities, with damage reported at the National Opera House and German embassy in Kyiv.",
-          "detail": "This is a new day's assault, not an increased toll from the attack in yesterday's briefing. More than 50 people were injured in Kyiv, where drones struck during the afternoon rush. The damage to another diplomatic site adds to international concern as Russia continues attacking urban and energy infrastructure ahead of winter.",
-          "source": "ABC News / AP / Reuters",
-          "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308",
-          "published": "3 December 2026, 00:40 AEDT; updated 07:52",
-          "tag": "Ukraine"
-        },
-        {
-          "id": "gaza-december-2026-storm-tents-hospital-flooding-20261203",
-          "storyKey": "gaza-december-2026-storm-tents-hospital-flooding",
-          "category": "Australia & World",
-          "title": "Floods worsen conditions in Gaza's displacement camps",
-          "summary": "Heavy rain has flooded thousands of tents and hospital departments, with Gaza's government media office reporting more than 20,000 tents damaged or inundated.",
-          "detail": "The new report describes Tuesday night's storm and continuing shelter shortages, rather than a new ceasefire agreement. Israel says it has facilitated tents and winter supplies, while aid agencies are pressing for more weather-resistant shelters and equipment. Damage to drainage, buildings and infrastructure leaves displaced families particularly exposed even where major fighting has paused.",
-          "source": "ABC News / Reuters",
-          "url": "https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798",
-          "published": "3 December 2026, 07:54 AEDT",
-          "tag": "Humanitarian crisis"
-        },
-        {
-          "id": "warren-buffett-death-aged96-20261202-20261203",
-          "storyKey": "warren-buffett-death-aged96-20261202",
-          "category": "Australia & World",
-          "title": "Warren Buffett dies aged 96",
-          "summary": "Berkshire Hathaway has announced the death of its chairman emeritus, whose investment approach and shareholder letters influenced generations of business leaders.",
-          "detail": "Buffett transformed Berkshire from a struggling textile company into a vast conglomerate and donated tens of billions of dollars to charity. Greg Abel had already taken over as chief executive, so the death does not itself create a vacancy in that role.",
-          "source": "ABC News / Reuters / AP",
-          "url": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556",
-          "published": "2 December 2026, 10:20 AEDT; updated 12:00",
-          "tag": "Business"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-03T17:02:25+11:00",
-        "stories": [
-          {
-            "id": "sydney-heatwave-train-speed-restrictions-20261203-pm",
-            "storyKey": "sydney-early-december-2026-severe-heatwave",
-            "category": "Sydney & NSW",
-            "title": "Heat-related speed restrictions may delay Sydney trains",
-            "summary": "Transport for NSW has warned of possible train delays as speeds are adjusted for heat's effect on tracks. The restrictions add a practical travel impact as Sydney's heatwave continues.",
-            "detail": "Allow extra time and check your service before travelling, particularly during the afternoon. The Bureau also expects a hot night across Sydney, with minimum temperatures around 25C; actual conditions and service disruptions can change.",
-            "source": "The Guardian; Transport for NSW guidance",
-            "url": "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
-            "published": "3 December, 3:02 pm AEDT (4:02 am UTC)",
-            "tag": "Travel update"
-          },
-          {
-            "id": "tesla-ai45-cancellation-report-20261203-pm",
-            "storyKey": "tesla-ai45-memory-revision-mid-2027-production",
-            "category": "Tesla",
-            "title": "Tesla reportedly scraps planned AI4.5 vehicle computer",
-            "summary": "Tesla has abandoned its planned AI4.5 vehicle chip after memory-bandwidth problems, The Information reports, citing people familiar with the matter. This is a more significant reported change than last month's reduction in its planned memory.",
-            "detail": "Reuters says Tesla is considering adapting AI5 or AI6 for vehicles, but has not decided on a replacement; Tesla did not provide Reuters with an immediate comment. Neither the report nor Tesla confirms a change to your Model Y, an upgrade programme or Australian software availability.",
-            "source": "Reuters, citing The Information",
-            "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
-            "published": "3 December, 11:40 am AEDT (12:40 am UTC)",
-            "tag": "Reported development"
-          },
-          {
-            "id": "openai-grok-build-model-access-agreement-20261203-pm",
-            "storyKey": "cursor-grok-build-rebrand-agents-window-open-beta-20261130",
-            "category": "AI",
-            "title": "OpenAI agrees to keep its models available in Grok Build",
-            "summary": "OpenAI and SpaceX have reached a new agreement to keep OpenAI models available in Grok Build, the coding product formerly known as Cursor, Reuters reports. The deal reverses OpenAI's earlier plan to end access and expands availability of its Astra models.",
-            "detail": "Grok Build says the GPT-6 family, including Astra and Sol 6.2, will be available. That gives developers another model choice inside the coding tool, although the report does not establish when every Australian account will see the models or what plan limits apply.",
-            "source": "Reuters; Grok Build product page",
-            "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
-            "published": "3 December, 11:04 am AEDT (12:04 am UTC)",
-            "tag": "Model access"
-          }
-        ],
-        "morningChecked": "2026-12-03T08:22:22+11:00"
       }
     }
   ]
