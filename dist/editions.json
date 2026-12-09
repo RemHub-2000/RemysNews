@@ -138,7 +138,39 @@
           "published": "9 December 2026, 2:25 am AEDT; updated 2:41 am",
           "tag": "Conditional US threat"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-09T17:03:22+11:00",
+        "stories": [
+          {
+            "id": "st-helens-park-wedderburn-road-bushfire-warning-20261209-pm",
+            "storyKey": "st-helens-park-wedderburn-road-bushfire-20261209",
+            "category": "Sydney & NSW",
+            "title": "Emergency bushfire warning for St Helens Park",
+            "summary": "The NSW Rural Fire Service issued an emergency warning for a bushfire at St Helens Park, south of Campbelltown. In its 4:54 pm update, it said a wind change was pushing the fire towards Wedderburn Road, Meredith Crescent and Cameron Place.",
+            "detail": "The RFS says it is too late to leave for people in the specified affected area and advises them to seek shelter as the fire approaches. Conditions can change quickly, so check the linked RFS alert or Hazards Near Me for current directions.",
+            "source": "NSW Rural Fire Service",
+            "url": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates/mfu?id=20017",
+            "published": "9 December, 4:54 pm AEDT RFS update",
+            "tag": "Emergency warning"
+          },
+          {
+            "id": "woolworths-cyberattack-manual-warehouse-orders-20261209-pm",
+            "storyKey": "woolworths-second-cyberincident-outage-20261208",
+            "updatesStoryId": "woolworths-second-cyberincident-orders-refunded-20261209",
+            "category": "Technology",
+            "title": "Woolworths warehouses switch to manual processing",
+            "summary": "The Transport Workers' Union says major Woolworths distribution centres in NSW and Victoria are processing orders manually after automated systems were shut down. It warns the disruption could affect deliveries to supermarket shelves, extending the impact beyond online orders.",
+            "detail": "The union says it has asked Woolworths for information on the extent of the disruption and assurances for transport workers. Woolworths says its physical stores remain open and it is working to resolve the incident; the union's warning is not confirmation of widespread empty shelves.",
+            "source": "ABC News and Transport Workers' Union",
+            "url": "https://www.abc.net.au/news/2026-12-09/woolworths-hack-distribution-centres-manual-system-stock-shelves/107478474",
+            "published": "9 December, 11:27 am AEDT; updated 12:45 pm",
+            "tag": "Material update"
+          }
+        ],
+        "morningChecked": "2026-12-09T08:27:40+11:00"
+      }
     },
     {
       "date": "2026-12-08",
