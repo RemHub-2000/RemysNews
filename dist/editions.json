@@ -138,7 +138,26 @@
           "published": "10 December 2026, 12:47 am AEDT; updated 4:34 am",
           "tag": "Middle East conflict"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-10T17:06:11+11:00",
+        "stories": [
+          {
+            "id": "whyalla-m-resources-preferred-buyer-20261210-pm",
+            "storyKey": "whyalla-steelworks-preferred-buyer-announcement-20261210",
+            "category": "Australia & World",
+            "title": "M Resources named preferred buyer for Whyalla steelworks",
+            "summary": "The federal and South Australian governments have named Matt Latimore's M Resources as the preferred buyer of the Whyalla steelworks. The announcement is a significant step towards securing the future of the plant, which is Australia's only producer of rail steel and supports hundreds of local jobs.",
+            "detail": "A sale has not yet been finalised: BlueScope retains a right to match the final terms. If the deal proceeds, the governments' proposed support includes $1.9 billion in public funds for upgrades, according to The Guardian.",
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/business/2026/dec/10/whyalla-steelworks-south-australia-buyer-matt-latimore",
+            "published": "10 December, 12:43 pm AEDT; updated 1:43 pm",
+            "tag": "Preferred buyer"
+          }
+        ],
+        "morningChecked": "2026-12-10T08:23:02+11:00"
+      }
     },
     {
       "date": "2026-12-09",
