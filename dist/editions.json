@@ -126,7 +126,26 @@
           "published": "11 Dec, 6:25 am; updated 7:43 am AEDT",
           "tag": "Health ministers meet today"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-11T17:02:55+11:00",
+        "stories": [
+          {
+            "id": "australia-myefo-2026-27-update-20261211-pm",
+            "storyKey": "australia-myefo-2026-27-update-20261211",
+            "category": "Australia & World",
+            "title": "Midyear budget freezes NDIS plans and price caps",
+            "summary": "The federal government will pause increases to NDIS participant plans and most provider price caps for a year from July 2027, as part of its midyear budget update.",
+            "detail": "The government says the pause will save $3.5 billion over the forward estimates, with supported independent living services excluded from the price cap freeze. The update forecasts a $25.1 billion deficit for 2026-27, smaller than expected in May, while deficits across the following three years are projected to be larger.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-11/mid-year-budget-contains-spending-cuts-ahead-of-hard-times/107485244",
+            "published": "11 December 2026, 8:30 am",
+            "tag": "Federal budget"
+          }
+        ],
+        "morningChecked": "2026-12-11T08:27:02+11:00"
+      }
     },
     {
       "date": "2026-12-10",
