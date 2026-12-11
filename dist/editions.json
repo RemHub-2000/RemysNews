@@ -1,6 +1,122 @@
 {
   "editions": [
     {
+      "date": "2026-12-12",
+      "label": "Saturday, 12 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-12T08:25:07+11:00",
+      "stories": [
+        {
+          "id": "nsw-lake-heights-childcare-suspension-20261212",
+          "storyKey": "nsw-little-scholars-lake-heights-suspension-dec2026",
+          "category": "Sydney & NSW",
+          "title": "NSW regulator suspends childcare centre over safety concerns",
+          "summary": "ABC reports this morning that Little Scholars Academy Lake Heights, near Wollongong, has been suspended for three months by the NSW Early Learning Commission. The suspension took effect on Monday after parents and staff raised concerns, including failures to report incidents involving harm to children.",
+          "detail": "The regulator has received 13 complaints and says its investigation continues, so the allegations should not be treated as completed findings against individual educators. Families needing alternative care are being directed to the government's Starting Blocks service or the commission; this concerns the Lake Heights centre, not every service with a similar name.",
+          "source": "ABC Illawarra",
+          "url": "https://www.abc.net.au/news/2026-12-12/little-scholars-academy-child-safety-risk-suspension/107483838",
+          "published": "12 Dec, 6:29 am AEDT; suspension took effect 7 Dec",
+          "tag": "New reporting, investigation ongoing"
+        },
+        {
+          "id": "bondi-lifesaving-training-lessons-20261212",
+          "storyKey": "bondi-attack-lifesaving-training-wellbeing-changes-20261212",
+          "category": "Sydney & NSW",
+          "title": "Bondi rescue lessons reshape surf lifesaving support",
+          "summary": "New anniversary reporting details how the response to the Bondi attack is informing changes across surf lifesaving clubs, including wellbeing advocates for volunteers dealing with critical incidents. The national training manual is also being updated, according to a Bondi lifesaver interviewed by ABC.",
+          "detail": "More than 100 Bondi and North Bondi members responded to the December 2025 attack, using rescue boards as stretchers and existing first-aid equipment on land. The development here is the training and support response now being described, not a new attack or another commemoration announcement: it recognises that volunteers' responsibilities can extend well beyond the water.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-12/surf-lifesavers-who-helped-bondi-terror-attack-victims-reflect/107486582",
+          "published": "12 Dec, 6:06 am AEDT",
+          "tag": "Training and volunteer support"
+        },
+        {
+          "id": "tesla-intel-performance-measurements-20261212",
+          "storyKey": "tesla-2026-44-3-2-intel-performance-measurements-20261211",
+          "category": "Tesla",
+          "title": "New measurements show faster cameras on older Intel Teslas",
+          "summary": "Not a Tesla App reports owner measurements showing noticeably quicker camera launches with software 2026.44.3.2, particularly on Intel-based cars. In one frame-by-frame comparison, the indicator camera's opening time fell from about 300 milliseconds to about 100 milliseconds, with a smoother reversing-camera animation too.",
+          "detail": "These are owner observations reported on Friday, not Tesla's guaranteed performance figures or a newly released software version, and the proposed Linux-related explanation remains an interpretation. Model Y appears among the version's supported models, but Australian delivery to your particular car is unconfirmed: check its installed version and infotainment processor rather than assuming these Intel results apply.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5174/tesla-intel-cars-gain-drastically-improved-performance",
+          "published": "11 Dec 2026; new performance reporting on existing software",
+          "tag": "Owner measurements, rollout varies"
+        },
+        {
+          "id": "openai-gpt63-astra-launch-20261212",
+          "storyKey": "openai-gpt63-astra-launch-20261211",
+          "category": "AI",
+          "title": "GPT-6.3 Astra starts rolling out, with audio and video understanding",
+          "summary": "OpenAI has launched GPT-6.3 Astra across ChatGPT, Codex and the API, saying it improves professional work and can understand motion and sound directly rather than relying only on transcripts or still images. Rollout starts with Plus, Pro, Business, Edu and Enterprise users; Australia is a supported market, although rollout does not mean every account gets immediate access.",
+          "detail": "OpenAI says Plus, Pro and Business usage allowances are three times those for GPT-6.2 Astra, while a new persistent mode in Codex and the Responses API supports longer-running tasks. Suggested CSM experiment: use an approved, non-sensitive meeting recording to compare its action list with a transcript-only summary, asking it to distinguish explicit commitments from inferred follow-ups and reviewing the result before sharing with a customer.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "published": "Announced 11 Dec US time, overnight into 12 Dec AEDT",
+          "tag": "Released, staged rollout"
+        },
+        {
+          "id": "david-jones-loyalty-data-breach-20261212",
+          "storyKey": "david-jones-rewards-data-breach-dec2026",
+          "category": "Technology",
+          "title": "David Jones confirms a loyalty-data breach and voucher restrictions",
+          "summary": "David Jones confirmed on Friday evening that customer data, including names and email addresses, was accessed in an attack involving its loyalty programme. The retailer says financial data was not included, but investigations into the full extent of access are continuing and affected customers will be contacted directly.",
+          "detail": "As a precaution, in-store redemption of emailed David Jones Rewards vouchers is suspended; online and app redemptions remain available. This is a separate incident from yesterday's Bunnings report, even though ABC is covering both in the same live page, and the practical change for shoppers is to check how their voucher can be redeemed before visiting a store.",
+          "source": "ABC News live coverage",
+          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+          "published": "David Jones update: 11 Dec, 8:43 pm AEDT",
+          "tag": "New retailer incident"
+        },
+        {
+          "id": "immigration-systems-passport-exposure-20261212",
+          "storyKey": "six-country-immigration-systems-passport-exposure-20261211",
+          "category": "Technology",
+          "title": "Passport-data exposure prompts UK investigation",
+          "summary": "The UK is investigating potential exposure of travellers' passport, visa and other records after a researcher identified security flaws in immigration systems across six countries, including Fiji and Sri Lanka. The researcher says millions of people were potentially exposed, with high-profile passport examples illustrating the scale rather than defining who was affected.",
+          "detail": "The flaws have reportedly been fixed, and Nigeria says its underlying incident occurred in 2025, so this is a new disclosure and investigation, not proof of six fresh attacks overnight. Australian passport holders are not confirmed as a group to have been affected, and potential access should not be confused with verified misuse of everyone's records.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-12/passport-data-may-have-been-breached/107491686",
+          "published": "12 Dec, 12:25 am AEDT",
+          "tag": "Disclosure, scope still uncertain"
+        },
+        {
+          "id": "ukraine-january-ceasefire-announcement-20261212",
+          "storyKey": "ukraine-january2027-ceasefire-announcement-and-strikes-20261211",
+          "category": "Australia & World",
+          "title": "Moscow backs a January ceasefire announcement, Kyiv has not agreed",
+          "summary": "Donald Trump says Vladimir Putin has agreed to a ceasefire over New Year and Orthodox Christmas in early January, and Moscow has confirmed the announcement. Ukraine has not confirmed its agreement, so this is not yet a mutually accepted ceasefire or a pause already in force.",
+          "detail": "It follows Russian strikes that killed 25 people on buses in Zaporizhzhia and a separate Kyiv car bombing that killed four, including a senior Ukrainian commander. The reported 29 deaths cover those two separate incidents; Ukraine blames Russia for the car bomb, while Russian officials had not immediately commented on that allegation.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690",
+          "published": "12 Dec, 4:31 am; updated 6:54 am AEDT",
+          "tag": "Announcement, not an agreed peace deal"
+        },
+        {
+          "id": "home-battery-rebate-cuts-details-20261212",
+          "storyKey": "cheaper-home-batteries-rebate-changes-dec2026",
+          "category": "Australia & World",
+          "title": "Home battery rebates will taper faster from April",
+          "summary": "Details of Friday's budget changes show the home battery rebate will shrink more quickly from April 2027, with certificate rates stepping down quarterly rather than every six months. From then, the discount will cover only the first 25kWh of capacity, down from 50kWh, although systems up to 100kWh can remain eligible.",
+          "detail": "This is a distinct household-energy measure from the NDIS changes in yesterday's afternoon edition, not the end of all battery support. For anyone comparing a Powerwall or another home battery, the installation date and usable capacity matter: ask for an itemised quote using the applicable rebate rules rather than assuming today's advertised discount will still apply next year.",
+          "source": "ABC News; DCCEEW announcement checked",
+          "url": "https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366",
+          "published": "12 Dec, 6:11 am AEDT; policy announced 11 Dec",
+          "tag": "Future rebate changes"
+        },
+        {
+          "id": "racism-inquiry-action-demands-20261212",
+          "storyKey": "federal-first-nations-racism-inquiry-recommendations-dec2026",
+          "category": "Australia & World",
+          "title": "First Nations leaders call for action on racism inquiry",
+          "summary": "First Nations leaders are urging Canberra to implement the federal racism inquiry's 34 recommendations, including truth-telling, stronger protections against extremist violence and measures addressing workplace discrimination. The inquiry also calls for better recording of racist motives in violent offences and closer cooperation with communities on security.",
+          "detail": "These are recommendations and demands for action, not a package of measures already enacted. Organisers say next month's Boorloo/Perth Invasion Day rally will proceed following this year's alleged attempted bombing, making practical protection for public gatherings an immediate test alongside the longer-term reforms.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-12/indigenous-leaders-call-for-action-on-racism-inquiry-findings/107474430",
+          "published": "12 Dec, 5:53 am AEDT",
+          "tag": "Inquiry recommendations"
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "label": "Friday, 11 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -929,165 +1045,6 @@
           }
         ],
         "morningChecked": "2026-12-06T08:19:13+11:00"
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "label": "Saturday, 5 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-05T08:21:50+11:00",
-      "stories": [
-        {
-          "id": "nsw-social-housing-register-october-73121-record-20261205",
-          "storyKey": "nsw-social-housing-register-october-73121-record",
-          "category": "Sydney & NSW",
-          "title": "NSW social housing queue reaches a record 73,121 households",
-          "summary": "New ABC reporting this morning puts October's social housing waiting list at a record 73,121 households. More than 4,000 households joined the register over the last financial year, while 1,757 new social homes were built, illustrating how far demand is running ahead of supply.",
-          "detail": "Housing Minister Rose Jackson points to the existing $6.6 billion programme for 8,400 new public homes and repairs to about 33,500 more, not a new funding announcement today. The pressure extends beyond Sydney: community providers warn that regional areas are missing out on much of the new investment.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-05/social-housing-waiting-list-record-nsw/107443872",
-          "published": "5 December 2026, 7:32 am AEDT",
-          "tag": "Housing"
-        },
-        {
-          "id": "cadia-contamination-class-action-discovery-hearing-20261204-20261205",
-          "storyKey": "cadia-contamination-class-action-discovery-hearing-20261204",
-          "category": "Sydney & NSW",
-          "title": "Cadia contamination case progresses, with trial expected in 2028",
-          "summary": "A NSW Supreme Court directions hearing on Friday advanced the discovery process in the community class action against Newmont's Cadia goldmine near Orange. Neighbours allege arsenic, heavy metals and PFAS have reached more than 2,000 properties; Newmont denies contaminating surrounding land and water.",
-          "detail": "The company accepts that tailings dust became airborne in 2019 and acknowledges historical use of PFAS-containing firefighting foam, but disputes the alleged offsite contamination and harm. These remain contested allegations, not court findings: further directions are expected in April 2027, with trial in March 2028, and the defence itself was filed in May.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-04/goldmine-denies-class-action-pollution-allegations/107463148",
-          "published": "4 December 2026, 7:18 pm AEDT",
-          "tag": "Environment"
-        },
-        {
-          "id": "tesla-fsd-v14-china-rollout-partial-approval-20261204-20261205",
-          "storyKey": "tesla-fsd-v14-china-rollout-partial-approval-20261204",
-          "category": "Tesla",
-          "title": "FSD v14 starts reaching Chinese owners after a lengthy wait",
-          "summary": "Not a Tesla App reports that Chinese owners with Hardware 4 Model S, 3, X and Y vehicles are receiving FSD v14.3.8, following reported partial regulatory approval. This is an actual reported software rollout, rather than another forecast of approval, although its scale and the precise regulatory conditions remain unclear.",
-          "detail": "The system is marketed locally as Tesla Assisted Driving and still requires supervision; this is not permission for driverless operation. It is significant progress in a major Tesla market, but does not confirm a new Australian release or entitlement for your Model Y: Tesla's Australian guidance says eligibility and software delivery vary by vehicle.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5132/tesla-fsd-v14-finally-starts-rolling-out-in-china",
-          "published": "4 December 2026, source publication date",
-          "tag": "Staged overseas rollout"
-        },
-        {
-          "id": "gemini-4-neon-google-search-ai-mode-rollout-20261204-20261205",
-          "storyKey": "gemini-4-neon-google-search-ai-mode-rollout-20261204",
-          "category": "AI",
-          "title": "Gemini 4 Neon moves into Search for paying subscribers",
-          "summary": "Google is rolling Gemini 4 Neon into Search's AI Mode for Google AI Pro and Ultra subscribers worldwide, with selection through the model menu. The new development is Search access, not a new model launch: Neon itself arrived in November, while Hydrogen remains the default.",
-          "detail": "Australia has Google AI Pro, but a worldwide rollout does not guarantee the new menu is already visible on your particular account. Suggested work experiment: ask it to assemble a pre-meeting brief from a customer's latest public announcements, with a dated source for each claim and three questions to explore, then check the links before using it.",
-          "source": "9to5Google",
-          "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
-          "published": "4 December 2026, 3:00 am PST, equivalent to 10:00 pm AEDT",
-          "tag": "Rolling out"
-        },
-        {
-          "id": "grok-bot-apple-health-connector-20261204-20261205",
-          "storyKey": "grok-bot-apple-health-connector-20261204",
-          "category": "AI",
-          "title": "Grok Bot can now read selected Apple Health data",
-          "summary": "Grok Bot's latest iPhone update adds an Apple Health connector for questions about steps, sleep and workouts. The Australian App Store listing now advertises the integration, and 9to5Mac reports it appears under Connect apps, then iPhone, after updating.",
-          "detail": "Access is permission-based and read-only, but permitted health data is sent to Grok to answer your questions, so this is not on-device-only processing. Suggested personal experiment: request a simple comparison of this week's activity with last week's, sharing only the categories needed; treat the result as a convenience summary, not medical advice.",
-          "source": "9to5Mac and Australian App Store",
-          "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
-          "published": "4 December 2026, 12:47 pm PST, equivalent to 5 December, 7:47 am AEDT",
-          "tag": "Released"
-        },
-        {
-          "id": "qwen4-35b-a3b-open-weight-model-release-20261204-20261205",
-          "storyKey": "qwen4-35b-a3b-open-weight-model-release-20261204",
-          "category": "AI",
-          "title": "Qwen 4 gives self-hosted AI another practical option",
-          "summary": "Hugging Face's 4 December launch notes announce Alibaba's open-weight Qwen4-35B-A3B, supporting text, image and video input with a native one-million-token context window under Apache 2.0. Day-one support includes common deployment tools and Apple Silicon's MLX ecosystem.",
-          "detail": "The useful distinction is downloadable weights rather than access limited to a hosted chat service; that creates a route to self-hosted document and transcript workflows, including in Australia. Suggested experiment: compare action-item extraction on a synthetic meeting transcript, but check hardware requirements and the chosen hosting service's data handling before considering real customer material.",
-          "source": "Hugging Face",
-          "url": "https://huggingface.co/blog/qwen4",
-          "published": "4 December 2026, launch post date",
-          "tag": "Open-weight release"
-        },
-        {
-          "id": "woolworths-customer-database-breach-20261204-20261205",
-          "storyKey": "woolworths-customer-database-breach-20261204",
-          "category": "Technology",
-          "title": "Woolworths breach exposes customer details, with scale still being assessed",
-          "summary": "Woolworths says criminals accessed a database containing 14 million customers, although the actual number affected is still being established. Accessed information includes names, birth dates, addresses, email addresses, phone numbers and Everyday Rewards numbers; the company says passwords, bank details and credit card information were not affected.",
-          "detail": "The database has been contained and Everyday Rewards app and website access was restricted as a precaution, while shopping continued. Be particularly cautious about convincing rewards, delivery or account-verification messages: my practical suggestion is to open the retailer's app or website directly rather than following an unsolicited link.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
-          "published": "4 December 2026, 3:20 pm AEDT; updated 5:10 pm",
-          "tag": "Data breach"
-        },
-        {
-          "id": "papua-independence-anniversary-riots-death-toll-20261204-20261205",
-          "storyKey": "papua-independence-anniversary-riots-death-toll-20261204",
-          "category": "Australia & World",
-          "title": "At least 62 killed in unrest across Indonesia's Papua region",
-          "summary": "Indonesian authorities say at least 62 people have died in Papua following riots around the independence declaration's anniversary, with the largest reported toll in Wamena. Homes, businesses and public infrastructure were attacked, and residents have fled to police and military facilities.",
-          "detail": "Police say false claims that 18 Papuan students were killed on Sulawesi helped inflame the violence; that claim should not be repeated as an established casualty count. President Prabowo Subianto has ordered an investigation, while the national human rights commission has urged restraint and protection against further communal violence.",
-          "source": "ABC News and Reuters",
-          "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336",
-          "published": "4 December 2026, 5:45 pm AEDT",
-          "tag": "Regional crisis"
-        },
-        {
-          "id": "uk-france-russia-alleged-transcript-diplomatic-dispute-20261204-20261205",
-          "storyKey": "uk-france-russia-alleged-transcript-diplomatic-dispute-20261204",
-          "category": "Australia & World",
-          "title": "Britain and France reject alleged call transcript as Russia summons envoys",
-          "summary": "Britain and France accuse Moscow of using disinformation to obstruct Ukraine peace efforts after Russia summoned their ambassadors over an alleged leaders' phone transcript. London and Paris say the document is fabricated, while the Kremlin maintains it is authentic without providing evidence.",
-          "detail": "The immediate significance is diplomatic: Russia is invoking the alleged conversation to challenge Europe's participation in peace negotiations, which European officials insist cannot proceed without them. There is no verified recording establishing the purported conversation, so its claims should not be treated as evidence of European policy.",
-          "source": "ABC News and AFP",
-          "url": "https://www.abc.net.au/news/2026-12-05/uk-and-france-accuse-russia-over-fake-transcript/107465078",
-          "published": "5 December 2026, 5:54 am AEDT",
-          "tag": "Ukraine diplomacy"
-        },
-        {
-          "id": "woolworths-prices-dropped-federal-court-judgment-20261204-20261205",
-          "storyKey": "woolworths-prices-dropped-federal-court-judgment-20261204",
-          "category": "Australia & World",
-          "title": "Federal Court rules Woolworths' advertised discounts misled shoppers",
-          "summary": "In a separate development from the cyber incident, the Federal Court found the 12 sample Prices Dropped promotions tested at trial were misleading. The judge said the higher reference prices had not applied for a reasonable period, identifying 12 weeks as the benchmark in this case.",
-          "detail": "The ACCC will seek substantial penalties, but no fine has yet been set and further case management is due in February. For anyone working in customer engagement, the practical takeaway is that a discount claim must be supported by the price customers genuinely experienced, not merely an accurately printed previous price.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396",
-          "published": "4 December 2026, 10:38 am AEDT; updated 3:42 pm",
-          "tag": "Consumer protection"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-05T17:03:44+11:00",
-        "stories": [
-          {
-            "id": "pakistan-reko-diq-mine-australians-hostages-20261205-pm",
-            "storyKey": "pakistan-reko-diq-mine-hostages-20261205",
-            "category": "Australia & World",
-            "title": "Australians among hostages taken at Pakistan mine",
-            "summary": "At least two Australians are among 30 miners reportedly taken hostage after militants attacked the Reko Diq copper and gold project in Pakistan's Balochistan province, Australia's Department of Foreign Affairs and Trade says.",
-            "detail": "Pakistani authorities say security forces are working to secure the hostages' release. DFAT says it is urgently establishing the circumstances and is in contact with local authorities and mine operator Barrick Mining; the situation remains fluid.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-05/at-least-two-australians-among-hostages-taken-at-pakistan-mine/107465848",
-            "published": "5 December, 3:37 pm AEDT",
-            "tag": "Pakistan"
-          },
-          {
-            "id": "china-fujian-jikeng-tunnel-fire-26-deaths-20261205-pm",
-            "storyKey": "china-fujian-jikeng-tunnel-fire-december-2026",
-            "category": "Australia & World",
-            "title": "China tunnel fire leaves 26 dead",
-            "summary": "Chinese state media reports that 26 people died after a truck caught fire in the Jikeng road tunnel in Fujian province, trapping vehicles and people in heavy smoke. Four people were taken to hospital.",
-            "detail": "Authorities say the fire has been extinguished and an investigation is under way. The cause has not yet been established.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778",
-            "published": "5 December, 2:56 pm AEDT",
-            "tag": "China"
-          }
-        ],
-        "morningChecked": "2026-12-05T08:21:50+11:00"
       }
     }
   ]
