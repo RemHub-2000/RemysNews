@@ -114,7 +114,26 @@
           "published": "12 Dec, 5:53 am AEDT",
           "tag": "Inquiry recommendations"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-12T16:58:06+11:00",
+        "stories": [
+          {
+            "id": "victoria-eureka-one-nation-preference-result-20261212-pm",
+            "storyKey": "victoria-eureka-one-nation-preference-result-20261212",
+            "category": "Australia & World",
+            "title": "One Nation takes second Victorian lower house seat",
+            "summary": "The completed preference count in Eureka puts One Nation candidate Paul Ballinger ahead with 57.2 per cent, and ABC reports he has won the regional Victorian seat.",
+            "detail": "The Greens finished second after overtaking Labor in the preference distribution, unseating former Labor minister Michaela Settle. The result gives One Nation its second seat in the 88-member Legislative Assembly; electoral commission figures remain provisional pending formal declaration.",
+            "source": "ABC News; Victorian Electoral Commission results checked",
+            "url": "https://www.abc.net.au/news/2026-12-12/victorian-election-one-nation-wins-second-seat/107492744",
+            "published": "12 December 2026, 2:39 pm AEDT",
+            "tag": "Victorian election"
+          }
+        ],
+        "morningChecked": "2026-12-12T08:25:07+11:00"
+      }
     },
     {
       "date": "2026-12-11",
