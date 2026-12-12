@@ -1,6 +1,110 @@
 {
   "editions": [
     {
+      "date": "2026-12-13",
+      "label": "Sunday, 13 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-13T08:22:20+11:00",
+      "stories": [
+        {
+          "id": "western-sydney-airport-fire-staffing-probe-20261213",
+          "storyKey": "western-sydney-airport-dec4-fire-staffing-casa-probe",
+          "category": "Sydney & NSW",
+          "title": "CASA investigates airport fire staffing during passenger landing",
+          "summary": "CASA is investigating why Western Sydney Airport's fire service fell below its usual staffing category when a Singapore Airlines A350 landed on 4 December. ABC reports that an absent officer could not be replaced, leaving the station at category 6 rather than category 8 for almost five hours.",
+          "detail": "Airservices Australia says the higher service level was restored before the aircraft departed and believes the incident did not breach CASA rules; the regulator's review is still underway. This is a newly reported firefighting incident, separate from the digital control-tower faults covered earlier this week, and no accident involving the flight is reported.",
+          "source": "ABC Investigations",
+          "url": "https://www.abc.net.au/news/2026-12-13/casa-probes-western-sydney-airport-fire-station-understaffing/107491064",
+          "published": "13 Dec, 5:51 am AEDT; incident occurred 4 Dec",
+          "tag": "Safety investigation"
+        },
+        {
+          "id": "powerhouse-parramatta-2027-programme-20261213",
+          "storyKey": "powerhouse-parramatta-blak-powerhouse-2027-programme",
+          "category": "Sydney & NSW",
+          "title": "Parramatta Powerhouse reveals music, gaming and engineering events",
+          "summary": "Blak Powerhouse will move from Ultimo to Powerhouse Parramatta on 26 January 2027, with 3%, Yung Milla and SHANI among the First Nations performers. The new programme also includes ALT: GATHER in February, bringing board games and video games into the museum for players of different ages.",
+          "detail": "April will add the ALT: GAMES industry event and a new engineering festival celebrating women in the field. For an outing closer to Epping, the family-inclusive music event and intergenerational gaming sessions are worth keeping on the radar; these are future programme announcements, not events happening this weekend.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-12/blak-powerhouse-heads-powerhouse-parramatta-2027-line-up/107489916",
+          "published": "12 Dec, 1:55 pm AEDT",
+          "tag": "Western Sydney culture"
+        },
+        {
+          "id": "tesla-fsd-south-america-expansion-20261213",
+          "storyKey": "tesla-fsd-argentina-chile-colombia-uruguay-announcement-dec2026",
+          "category": "Tesla",
+          "title": "Tesla announces FSD expansion into four South American markets",
+          "summary": "Tesla has announced an expansion of FSD to Argentina, Chile, Colombia and Uruguay, and its official subscription support page now lists all four countries. Not a Tesla App reports that customer software rollout had not yet begun, following earlier access for employees in the region.",
+          "detail": "The expected FSD version and hardware restrictions in that report remain expectations, not confirmed delivery specifications. This is a meaningful expansion of Tesla's supervised-driving business, but it does not announce a new Australian version or change your Model Y's eligibility: Tesla says features depend on the vehicle's configuration, location and required software update, with active driver supervision still essential.",
+          "source": "Not a Tesla App; Tesla support verified",
+          "url": "https://www.notateslaapp.com/news/5179/tesla-announces-its-launching-fsd-in-four-south-american-countries",
+          "published": "12 Dec 2026",
+          "tag": "Announced, customer rollout pending"
+        },
+        {
+          "id": "tesla-holiday-update-first-owner-rollout-20261213",
+          "storyKey": "tesla-2026-holiday-release-announced-20261208",
+          "category": "Tesla",
+          "title": "Holiday software moves from announcement to early owner rollout",
+          "summary": "Tesla's holiday update has started reaching owners as version 2026.44.25, with a German owner sharing in-car release notes on Saturday. That is the material change since the feature announcement covered earlier this week, and Not a Tesla App's release-note tracker now dates the build to 12 December.",
+          "detail": "The notes list Model Y among supported cars, with additions including XL English text, while phone-as-game-controller support requires compatible AMD hardware and Tesla app 4.63.5 or later. Australian delivery to your particular car is not confirmed, and this build should not be taken as confirmation of FSD v15: check Controls > Software and the notes supplied to your own vehicle, since hardware and regional availability vary.",
+          "source": "Tesla release notes via Not a Tesla App; Tesla North rollout report",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25/release-notes",
+          "published": "Build dated 12 Dec 2026; first-owner rollout reported 12 Dec",
+          "tag": "Early staged release"
+        },
+        {
+          "id": "commbank-saturday-outage-resolved-20261213",
+          "storyKey": "commbank-app-netbank-technical-outage-20261212",
+          "category": "Technology",
+          "title": "CommBank restores app and NetBank after technical outage",
+          "summary": "Commonwealth Bank says Saturday evening's intermittent app and NetBank outage was resolved at 7:45 pm. The bank explicitly attributed it to a technical issue, not a cyber incident, an important distinction amid the separate breaches affecting other Australian organisations.",
+          "detail": "During the disruption, CBA said card payments, online payments and ATMs continued working, so this was not a shutdown of every banking channel. The report concerns yesterday's incident and its resolution, rather than evidence of stolen customer data or a new outage this morning.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094",
+          "published": "12 Dec, 6:52 pm; updated 8:18 pm AEDT",
+          "tag": "Resolved, not a cyberattack"
+        },
+        {
+          "id": "queensland-justice-phishing-scope-update-20261213",
+          "storyKey": "queensland-justice-teams-impersonation-breach-dec2026",
+          "category": "Technology",
+          "title": "Queensland confirms sensitive court material accessed in phishing attack",
+          "summary": "Queensland says 11,300 justice department documents were accessed after a caller impersonating IT support contacted staff through Microsoft Teams. Saturday's update confirms the material includes confidential information relating to victims and witnesses, with the review of the downloaded documents still incomplete.",
+          "detail": "The department describes this as a scam involving human error, not a broader system breach, after a staff member shared their screen and login details. The practical lesson for work is straightforward: a familiar collaboration app is not proof of identity, so independently verify unexpected IT requests through an established channel before sharing access or credentials.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+          "published": "12 Dec, 5:20 pm AEDT; new disclosure on scope of earlier attack",
+          "tag": "Investigation ongoing"
+        },
+        {
+          "id": "serbia-explosives-factory-blasts-20261213",
+          "storyKey": "serbia-baric-explosives-factory-blasts-20261212",
+          "category": "Australia & World",
+          "title": "Serbia declares mourning after devastating factory explosions",
+          "summary": "Eleven people have been killed and more than 1,700 have sought treatment after explosions at a state-owned explosives plant near Belgrade. The blasts damaged a surrounding residential neighbourhood, prompted evacuations and led Serbia to declare three days of national mourning from Sunday.",
+          "detail": "The first explosion occurred early on Saturday local time and triggered further blasts, with officials also concerned about possible effects on air, water and soil. The cause remains under investigation: suggestions of sabotage are possibilities raised by officials, not an established explanation.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680",
+          "published": "13 Dec, 7:26 am AEDT",
+          "tag": "Major disaster"
+        },
+        {
+          "id": "belgium-government-budget-resignation-20261213",
+          "storyKey": "belgium-de-wever-government-budget-resignation-20261212",
+          "category": "Australia & World",
+          "title": "Belgium's government resigns over budget deadlock",
+          "summary": "Belgian prime minister Bart De Wever has tendered his government's resignation after his five-party coalition failed to resolve budget negotiations. King Philippe accepted it and asked the government to continue in a caretaker capacity.",
+          "detail": "The dispute centres on how to cut the deficit by €10 billion by 2029, with next year's budget meant to begin that process. The immediate result is a caretaker administration and unresolved fiscal negotiations, not a confirmed replacement government or an announced election date.",
+          "source": "ABC News / AP",
+          "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428",
+          "published": "13 Dec, 1:32 am AEDT",
+          "tag": "Government resignation"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "label": "Saturday, 12 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -917,153 +1021,6 @@
           }
         ],
         "morningChecked": "2026-12-07T08:25:47+11:00"
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "label": "Sunday, 6 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-06T08:19:13+11:00",
-      "stories": [
-        {
-          "id": "great-koala-national-park-official-opening-20261205-20261206",
-          "storyKey": "great-koala-national-park-official-opening-20261205",
-          "category": "Sydney & NSW",
-          "title": "Great Koala National Park officially opens on the Mid North Coast",
-          "summary": "The 478,000-hectare Great Koala National Park officially opened on Saturday, becoming NSW's second-largest national park and protecting forests between Kempsey and Grafton. Environment Minister Penny Sharpe says the area supports more than 12,000 koalas and 36,000 gliders, with habitat protection extending to other threatened species.",
-          "detail": "The park combines existing reserves with more than 178,000 hectares of state forest and crown land; it was legislated in October, so yesterday's development is the official opening rather than a newly approved boundary. Ahead of summer, the government says it has assigned 50 firefighting-skilled staff, 14 small fire trucks, two water tankers and remote cameras.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-05/koala-park-officially-opens/107456868",
-          "published": "5 December 2026, 8:21 pm AEDT",
-          "tag": "Conservation"
-        },
-        {
-          "id": "nsw-adhd-gp-diagnosis-access-outcomes-20261206-20261206",
-          "storyKey": "nsw-adhd-gp-diagnosis-access-outcomes-20261206",
-          "category": "Sydney & NSW",
-          "title": "Trained NSW GPs are cutting some ADHD assessment waits",
-          "summary": "New ABC reporting examines the practical effect of NSW's GP-led ADHD pathway, with one regional patient receiving an assessment within three weeks instead of facing a possible 18-month specialist wait. The first cohort of 300 GPs has completed training, but that does not mean all of them can diagnose ADHD: prescribing and assessment authority depends on their qualifications.",
-          "detail": "Fifteen free assessment clinics for people experiencing financial hardship are planned for 2027, following funding announced in November, with access through a regular GP referral. The distinction matters: this is evidence of an existing reform reaching patients, not a new statewide entitlement to an immediate or free diagnosis, and specialist demand remains high.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-06/adhd-diagnosis-general-practitioners-reduce-waiting-times-cost/107428658",
-          "published": "6 December 2026, 6:02 am AEDT",
-          "tag": "Health access"
-        },
-        {
-          "id": "applecare-mac-us-pricing-adjustment-december2026-20261206",
-          "storyKey": "applecare-mac-us-pricing-adjustment-december2026",
-          "category": "Apple",
-          "title": "US Mac AppleCare+ subscriptions rise, while some fixed-term plans fall",
-          "summary": "9to5Mac reports revised US AppleCare+ prices for several Macs, with affected subscriptions generally increasing by US$0.50 a month or US$5 a year. Some fixed-term plans have become cheaper instead, so the direction depends on both the Mac and the payment arrangement.",
-          "detail": "The report was published within the past 24 hours, although its price table took effect on 3 December. These are US prices, not confirmed Australian increases, so they should not be treated as a change to your Australian cover.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
-          "published": "4 December 2026, 2:54 pm PST, equivalent to 5 December, 9:54 am AEDT",
-          "tag": "US pricing"
-        },
-        {
-          "id": "nhtsa-dp23002-tesla-acceleration-petition-denial-dec2026-20261206",
-          "storyKey": "nhtsa-dp23002-tesla-acceleration-petition-denial-dec2026",
-          "category": "Tesla",
-          "title": "US regulator rejects acceleration recall petition covering 2.2 million Teslas",
-          "summary": "US safety regulator NHTSA has closed a petition seeking a recall of about 2.2 million Model S, 3, X and Y vehicles built between 2013 and 2023. Reuters and Not a Tesla App report that the agency found no basis for the alleged electronics fault and considered driver error the likely explanation for the incidents reviewed.",
-          "detail": "The June 2023 petition's closure is a significant regulatory outcome, not a new recall or a software update requiring action. It applies to this particular US investigation, not every Tesla safety complaint, and does not establish whether your Australian Model Y is covered by any separate campaign or has particular hardware.",
-          "source": "Not a Tesla App and Reuters",
-          "url": "https://www.notateslaapp.com/news/5136/nhtsa-rejects-petition-to-recall-22-million-tesla-vehicles",
-          "published": "5 December 2026, source publication date",
-          "tag": "US safety decision"
-        },
-        {
-          "id": "china-humanoid-robot-controls-new-footage-report-20261206-20261206",
-          "storyKey": "china-humanoid-robot-controls-new-footage-report-20261206",
-          "category": "Technology",
-          "title": "Humanoid robots become another front in US-China technology tensions",
-          "summary": "Fresh ABC reporting examines Chinese state television footage of a Norinco humanoid robot crawling under wire and placing a mock charge, alongside new Chinese controls on heavy-duty robot technology. The report does not establish autonomous operation or production numbers, an important limitation behind the striking demonstration.",
-          "detail": "The export measures were announced days ago and take effect later this month, rather than being a new ban announced this morning. For the wider industry, the issue is the overlap between civilian and military robotics: experts caution that impressive controlled demonstrations are not proof robots can reliably handle unfamiliar real-world tasks.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
-          "published": "6 December 2026, 5:00 am AEDT",
-          "tag": "Robotics and trade"
-        },
-        {
-          "id": "pakistan-reko-diq-mine-hostages-20261205-20261206",
-          "storyKey": "pakistan-reko-diq-mine-hostages-20261205",
-          "category": "Australia & World",
-          "title": "Australian killed at Pakistan mine, second Australian's welfare unclear",
-          "summary": "In a major overnight development to yesterday's hostage crisis, Pakistani officials say one Australian is among eight employees or contractors killed at the Reko Diq mining camp. ABC reports the welfare of another Australian remains unknown, and the identity of the Australian who died has not been confirmed.",
-          "detail": "Pakistani authorities say security forces killed seven attackers and ended the operation, while Barrick says it is working with authorities to secure its remaining personnel. Earlier militant claims that the Australians were safe must not be treated as current confirmation, given the subsequent official report of an Australian death.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834",
-          "published": "6 December 2026, 6:16 am AEDT; updated 8:00 am",
-          "tag": "Major overnight update"
-        },
-        {
-          "id": "rba-private-credit-risk-foi-disclosure-20261206-20261206",
-          "storyKey": "rba-private-credit-risk-foi-disclosure-20261206",
-          "category": "Australia & World",
-          "title": "Newly disclosed RBA papers reveal concern about private-credit contagion",
-          "summary": "Documents obtained by the ABC show the RBA has been examining whether problems in non-bank lending could spread through banks, insurers and financial markets. The papers flag opaque exposures, withdrawal restrictions and growing links to the AI investment boom, while noting that Australian banks' connections appeared contained.",
-          "detail": "This is newly reported internal analysis prepared ahead of October's Financial Stability Review, not a new interest-rate decision or a declaration that a crisis is underway. The central concern is that hard-to-sell assets and investor withdrawals could amplify another downturn, with exposure and transparency more important than headline growth alone.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292",
-          "published": "6 December 2026, 5:00 am AEDT; updated 6:57 am",
-          "tag": "Financial stability"
-        },
-        {
-          "id": "iran-us-f16-friendly-fire-claim-gulf-attacks-20261205-20261206",
-          "storyKey": "iran-us-f16-friendly-fire-claim-gulf-attacks-20261205",
-          "category": "Australia & World",
-          "title": "Iran claims friendly fire downed US jet as Gulf incidents multiply",
-          "summary": "Iran says an American F-16 that crashed near the Strait of Hormuz on Friday was hit by another US aircraft, but the claim remains unconfirmed. The US says the pilot was rescued and is in good condition; Donald Trump said the cause was not yet known.",
-          "detail": "Separately, the Saudi-led coalition reports a Houthi missile strike at Farasan port and subsequent military action, while UK maritime authorities report tanker strikes off the UAE. These are distinct incidents with different levels of confirmation, not evidence establishing Iran's account of the aircraft loss, but together they underline continuing regional and shipping risks.",
-          "source": "ABC News and Reuters",
-          "url": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188",
-          "published": "6 December 2026, 2:02 am AEDT; updated 6:16 am",
-          "tag": "Gulf security"
-        },
-        {
-          "id": "fort-hood-nidal-hasan-execution-20261205-20261206",
-          "storyKey": "fort-hood-nidal-hasan-execution-20261205",
-          "category": "Australia & World",
-          "title": "US military carries out its first execution in 65 years",
-          "summary": "The US Army says Fort Hood gunman Nidal Hasan has been executed by firing squad at the Texas base where he killed 13 people in 2009. It is the military's first execution since 1961 and its first firing-squad execution since the Second World War.",
-          "detail": "Hasan was convicted and sentenced to death in 2013, and final legal appeals failed shortly before the execution. A previously proposed livestream was cancelled; survivors and victims' relatives attended alongside media witnesses.",
-          "source": "ABC News, Reuters and AP",
-          "url": "https://www.abc.net.au/news/2026-12-06/foot-hood-shooter-nidal-hasan-executed-by-army-firing-squad/107466866",
-          "published": "6 December 2026, 6:38 am AEDT; updated 7:37 am",
-          "tag": "United States"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-06T17:05:32+11:00",
-        "stories": [
-          {
-            "id": "narooma-shark-attack-search-discovery-20261206-pm",
-            "storyKey": "narooma-handkerchief-beach-shark-attack-20261206",
-            "category": "Sydney & NSW",
-            "title": "Human remains found after Narooma shark attack",
-            "summary": "Human remains and part of a surfboard were found during the search for a missing surfer at Handkerchief Beach on the NSW south coast. Police say the man was in his 20s and people who knew him witnessed the incident.",
-            "detail": "NSW shark scientists say an examination of the board indicates a white shark was responsible. Beaches between Dalmeny and Bermagui are closed, with Handkerchief Beach to remain closed for at least 24 hours; a report will be prepared for the coroner.",
-            "source": "ABC News and NSW Police",
-            "url": "https://www.abc.net.au/news/2026-12-06/surfer-missing-after-shark-sighting/107466990",
-            "published": "6 December, updated 1:53 pm AEDT",
-            "tag": "NSW coast"
-          },
-          {
-            "id": "barwon-heads-charter-boat-capsize-20261206-pm",
-            "storyKey": "barwon-heads-charter-boat-capsize-20261206",
-            "category": "Australia & World",
-            "title": "Two dead after charter boat capsizes in Victoria",
-            "summary": "Two people died after a charter boat carrying eight people capsized near Thirteenth Beach at Barwon Heads, on Victoria's Bellarine Peninsula, shortly after 9:30 am. Six others were rescued and taken to hospital in a stable condition.",
-            "detail": "Police say the circumstances are still being investigated and the two people who died have yet to be formally identified. A report will be prepared for the coroner.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-06/charter-boat-barwon-heads-deaths-victoria-police/107467296",
-            "published": "6 December, 1:00 pm AEDT; updated 1:28 pm",
-            "tag": "Victoria"
-          }
-        ],
-        "morningChecked": "2026-12-06T08:19:13+11:00"
       }
     }
   ]
