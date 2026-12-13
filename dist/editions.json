@@ -1,6 +1,110 @@
 {
   "editions": [
     {
+      "date": "2026-12-14",
+      "label": "Monday, 14 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-14T08:28:19+11:00",
+      "stories": [
+        {
+          "id": "sydney-heatwave-cool-change-20261214",
+          "storyKey": "sydney-second-december-heatwave-20261212",
+          "category": "Sydney & NSW",
+          "title": "Another 40C day in the west, with relief due tonight",
+          "summary": "This morning's updated forecast puts Penrith and Richmond at 40C, but Sydney city at 32C, with the cool change now expected to reach Sydney tonight rather than provide afternoon relief.",
+          "detail": "The Bureau of Meteorology says the change could bring severe thunderstorms between Wollongong and the Hunter, including Sydney, with damaging winds, hail and heavy rain possible. Those are regional risks, not a prediction that every suburb will be hit, and neither the city nor Penrith maximum should be treated as Epping's forecast. Further inland, western NSW is likely to remain in the high 30s to low 40s until a stronger change on Friday.",
+          "source": "ABC News, reporting Bureau of Meteorology forecasts",
+          "url": "https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238",
+          "published": "14 December 2026, 7:18 am AEDT; updated 7:41 am",
+          "tag": "Updated forecast"
+        },
+        {
+          "id": "bondi-anniversary-dawn-tribute-20261214",
+          "storyKey": "bondi-attack-gregorian-anniversary-tributes-20261214",
+          "category": "Sydney & NSW",
+          "title": "Bondi gathers at dawn, with a statewide silence tonight",
+          "summary": "Surf lifesavers stood together at the water's edge this morning for a minute's silence on the calendar anniversary of the Bondi terror attack, with survivors and Governor-General Sam Mostyn attending the dawn tribute.",
+          "detail": "NSW will observe a further minute's silence at 6:42 pm today, marking the time the attack began. These are today's commemorations, distinct from the Jewish-calendar anniversary gathering earlier this month and the training changes covered on Saturday. For anyone affected, ABC reports that the Bondi Pavilion community support hub is open until 8 pm today without an appointment, offering wellbeing support, practical advice and help finding appropriate services.",
+          "source": "ABC News live coverage",
+          "url": "https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084",
+          "published": "14 December 2026, 4:56 am AEDT; dawn tribute reported by 6:58 am",
+          "tag": "Today in Sydney"
+        },
+        {
+          "id": "tick-allergy-hotspots-study-20261214",
+          "storyKey": "csiro-national-alpha-gal-hotspot-study-dec2026",
+          "category": "Sydney & NSW",
+          "title": "Pittwater stands out in new tick-allergy mapping",
+          "summary": "New CSIRO-led research identifies Pittwater on Sydney's Northern Beaches as having the highest proportion of positive tests for antibodies associated with tick-induced mammalian meat allergy, followed by the Gold Coast and Sunshine Coast hinterlands.",
+          "detail": "The study examined laboratory records from 14,075 people tested between 2014 and 2024, so it is new mapping of historical results, not evidence of a sudden outbreak this morning. Importantly, the paper attributes most of the increase in detections to expanded testing. A positive antibody result indicates sensitisation, not automatically a clinical allergy, and the percentage among people tested is not the percentage of all residents affected.",
+          "source": "ABC News; Medical Journal of Australia study",
+          "url": "https://www.abc.net.au/news/2026-12-14/csiro-tick-induced-mammalian-meat-allergy-hotspots-qld-nsw/107487486",
+          "published": "14 December 2026, 6:55 am AEDT; study published 13 December",
+          "tag": "New research"
+        },
+        {
+          "id": "apple-watch-redesign-rumour-20261214",
+          "storyKey": "apple-watch-2027-redesign-watchos-gurman-dec2026",
+          "category": "Apple",
+          "title": "Rumour: a broader Apple Watch rethink for 2027",
+          "summary": "9to5Mac reports new claims from Bloomberg's Mark Gurman that Apple is considering redesigns across the standard Watch, Ultra and SE, alongside a substantial rethink of watchOS next year.",
+          "detail": "The reported direction puts health tracking and information at a glance ahead of the app-hopping experience Apple originally imagined, which could make the Watch feel more useful without constantly opening apps. However, all three hardware redesigns are described as possibilities, not confirmed launches. Apple has not announced these changes, and there is no verified Australian release timing or compatibility list for existing Watches, so this is a roadmap rumour rather than something available to install.",
+          "source": "9to5Mac, reporting Bloomberg's Mark Gurman",
+          "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+          "published": "13 December 2026, 7:24 am PST, equivalent to 14 December, 2:24 am AEDT",
+          "tag": "Rumour"
+        },
+        {
+          "id": "albanese-ai-cyber-talks-outcome-20261214",
+          "storyKey": "albanese-miami-ai-cyber-meetings-20261213",
+          "category": "Technology",
+          "title": "AI cyber talks take place, OpenAI responds on Australian attacks",
+          "summary": "The meetings flagged yesterday have now happened: Anthony Albanese has met Anthropic's Dario Amodei, Google's Sundar Pichai and OpenAI's Sam Altman in Miami as Australia seeks help responding to recent cyber attacks.",
+          "detail": "OpenAI says it has found no evidence linking its models to the Australian incidents it examined, a qualified company statement rather than an independent finding that AI played no role. Amodei expressed willingness to work on Australian regulation and cyber defences, while Albanese is seeking access to advanced defensive models; no completed access agreement is reported. For customer conversations at Braze, the useful distinction is between a vendor's investigation, a government request and a service actually available to use.",
+          "source": "ABC News live reporting from Miami",
+          "url": "https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226",
+          "published": "14 December 2026, 6:58 am AEDT; meeting outcome reported 7:02 am",
+          "tag": "Material update"
+        },
+        {
+          "id": "ev-holiday-charging-forecast-20261214",
+          "storyKey": "carloop-christmas2026-highway-charging-queue-forecast",
+          "category": "Technology",
+          "title": "Holiday charging queues forecast on key NSW routes",
+          "summary": "New analysis reported by ABC warns that Australia's fast-charging network is growing more slowly than the EV fleet: charging sites are up 26% over the year, compared with 59% more EVs, creating pressure on holiday travel days.",
+          "detail": "Carloop forecasts bottlenecks on the Hume Highway and potentially the Pacific Highway, particularly around midday on peak days such as 19 December and Boxing Day. This is a congestion forecast, not a current outage, a guaranteed wait at every charger or a Tesla-only problem. My practical suggestion for a Model Y road trip is to identify backup charging stops and leave extra time, rather than assume the usual off-peak journey time will hold over Christmas.",
+          "source": "ABC Science, reporting Carloop analysis",
+          "url": "https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600",
+          "published": "14 December 2026, 5:30 am AEDT",
+          "tag": "Useful for your Model Y"
+        },
+        {
+          "id": "israel-lapid-foreign-policy-speech-20261214",
+          "storyKey": "israel-lapid-first-foreign-policy-speech-20261213",
+          "category": "Australia & World",
+          "title": "Israel signals a diplomatic reset, but rejects Palestinian statehood",
+          "summary": "In his first major speech as Israel's new foreign minister, Yair Lapid criticised the previous government's conduct and said Palestinian suffering did not make Israelis safer, while pledging to rebuild relations with international partners.",
+          "detail": "The new policy detail goes beyond last week's change of prime minister: Lapid also announced restored diplomatic ties with Ireland and Spain and said he had spoken with Australia's Penny Wong on Sunday. However, he explicitly ruled out a Palestinian state under the new government, so a change in diplomatic tone should not be mistaken for agreement on a two-state settlement. Israeli strikes in Gaza have continued despite the incoming government's promises of a different approach.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-14/israel-foreign-minister-yair-lapid-speech-palestinian-suffering/107494684",
+          "published": "14 December 2026, 1:30 am AEDT; updated 7:40 am",
+          "tag": "New foreign-policy position"
+        },
+        {
+          "id": "us-liang-rallies-20261214",
+          "storyKey": "us-nationwide-jacky-liang-memorial-rallies-dec2026",
+          "category": "Australia & World",
+          "title": "Thousands join US rallies after Chinese chef's subway killing",
+          "summary": "Thousands have attended rallies, marches and vigils across the United States to honour Jacky Jie Cai Liang, a Chinese immigrant who died after an attack in New York's subway, with organisers demanding greater protection for immigrant communities.",
+          "detail": "The new development is the nationwide mobilisation and his family's arrival for the funeral, not a newly occurring attack: the assault happened before Thanksgiving and Liang died on 4 December. Three young suspects are in custody, with the oldest indicted on a murder charge and due in court on Monday US time. The motive remains under investigation, so the demonstrators' concern about anti-Asian hatred should not be presented as an established legal finding about motive.",
+          "source": "ABC News, AP and Reuters",
+          "url": "https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450",
+          "published": "13 December 2026, 8:26 pm AEDT",
+          "tag": "United States"
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "label": "Sunday, 13 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -917,141 +1021,6 @@
           }
         ],
         "morningChecked": "2026-12-08T08:27:17+11:00"
-      }
-    },
-    {
-      "date": "2026-12-07",
-      "label": "Monday, 7 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-07T08:25:47+11:00",
-      "stories": [
-        {
-          "id": "western-sydney-airport-digital-tower-faults-investigation-20261207-20261207",
-          "storyKey": "western-sydney-airport-digital-tower-faults-investigation-20261207",
-          "category": "Sydney & NSW",
-          "title": "Leaked reports expose faults in Western Sydney Airport's digital tower",
-          "summary": "ABC's 7.30 has obtained reports of at least 10 camera-related faults during October and November, including a camera becoming unusable for five minutes. Controllers also describe image-resolution problems, while the project's projected cost has risen from $27.1 million to more than $80 million.",
-          "detail": "The important qualification is that the controllers' union says the airport is safe under current operating restrictions, with CASA requiring wider aircraft spacing that limits arrivals to about 10 to 14 an hour. Airservices and contractor Frequentis say operational measures and tuning are in place; this is a fresh investigation into capacity and technology problems, not an announcement that passenger operations have stopped.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-07/western-sydney-airport-digital-tower-plagued-with-faults/107466208",
-          "published": "7 December 2026, 5:50 am AEDT; updated 6:55 am",
-          "tag": "Western Sydney"
-        },
-        {
-          "id": "bondi-we-are-one-hanukkah-return-20261206-20261207",
-          "storyKey": "bondi-we-are-one-hanukkah-return-20261206",
-          "category": "Sydney & NSW",
-          "title": "Thousands return to Bondi for remembrance and Hanukkah celebrations",
-          "summary": "Sunday night's We Are One gathering brought survivors, bereaved families and thousands of supporters back to Bondi Beach for the third night of Hanukkah. A minute's silence for the 16 victims of last year's attack was followed by candle lighting, music and dancing, with political and community leaders calling for unity against antisemitism.",
-          "detail": "The event marked the community's return to its Hanukkah gathering, not the exact anniversary of the attack, which falls on 14 December. That distinction matters as commemorations continue: last night's focus was both remembrance and the community's determination to celebrate publicly again.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-06/nsw-we-are-one-hanukkah-event-honour-bondi-terror-attack-victims/107467442",
-          "published": "6 December 2026, 9:35 pm AEDT; updated 10:19 pm",
-          "tag": "Community"
-        },
-        {
-          "id": "nsw-returned-traveller-ebola-testing-20261207-20261207",
-          "storyKey": "nsw-returned-traveller-ebola-testing-20261207",
-          "category": "Sydney & NSW",
-          "title": "NSW traveller being tested for Ebola, diagnosis not confirmed",
-          "summary": "A traveller returning from the Democratic Republic of Congo is being assessed for Ebola and other infections after developing non-specific symptoms. NSW Health says the person is stable, has been isolating at home on the Mid North Coast and is to be transferred to Westmead's specialised biocontainment facility.",
-          "detail": "Results are expected later today, so this is a suspected infection under investigation, not a confirmed Australian Ebola case. Chief Health Officer Kerry Chant says the traveller was not infectious on the flight home even if Ebola is subsequently diagnosed; household contacts are being monitored while testing also considers illnesses such as malaria and typhoid.",
-          "source": "ABC News, reporting NSW Health",
-          "url": "https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576",
-          "published": "7 December 2026, 6:48 am AEDT; source update 7:42 am",
-          "tag": "Testing underway"
-        },
-        {
-          "id": "apple-mycelium-case-material-development-rumour-20261206-20261207",
-          "storyKey": "apple-mycelium-case-material-development-rumour-20261206",
-          "category": "Apple",
-          "title": "Rumour: Apple explores a mushroom-based alternative to TechWoven",
-          "summary": "Bloomberg's Mark Gurman reports that Apple is developing a mycelium-based imitation leather, initially targeting iPhone cases. 9to5Mac says the material could more closely resemble leather than the current woven accessories.",
-          "detail": "This remains a development project reportedly far from mass production, not an announced product or Australian launch. There is no confirmed release date or reason to change a purchase plan around it yet.",
-          "source": "9to5Mac, citing Bloomberg",
-          "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
-          "published": "6 December 2026, 7:21 am PST, equivalent to 7 December, 2:21 am AEDT",
-          "tag": "Rumour"
-        },
-        {
-          "id": "datasette-agent-advent-chart-annotation-demo-20261205-20261207",
-          "storyKey": "datasette-agent-advent-chart-annotation-demo-20261205",
-          "category": "AI",
-          "title": "A new demo shows AI analysing data and explaining a chart",
-          "summary": "Simon Willison's weekend demonstration shows Datasette Agent querying a SQLite database and working with Datasette Charts, including adding annotations to explain a gap in the visualised data. This is a fresh practical walkthrough of an existing tool, not a new model or a newly launched agent.",
-          "detail": "The public preview offers GitHub sign-in, and the open-source plugin can also run in your own Datasette installation with a suitable model configured, rather than requiring an Australia-specific app launch. Suggested CSM experiment: use synthetic campaign results to ask where conversion dropped, generate an annotated chart and check the underlying SQL and totals before turning the result into a presentation.",
-          "source": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-          "published": "5 December 2026, 11:57 pm UTC, equivalent to 6 December, 10:57 am AEDT",
-          "tag": "Practical demo"
-        },
-        {
-          "id": "nsa-ai-cryptography-research-restrictions-report-20261206-20261207",
-          "storyKey": "nsa-ai-cryptography-research-restrictions-report-20261206",
-          "category": "Technology",
-          "title": "NSA reportedly weighs restrictions on AI cryptography research",
-          "summary": "Reuters reports that the US National Security Agency is considering security clearances for sensitive AI cryptography research and a requirement to review significant findings first. Its account relies on two unnamed sources; the scope, legal mechanism and enforceability remain unclear.",
-          "detail": "These are reported proposals, not confirmed new rules, and the NSA and companies did not immediately comment. Anthropic and OpenAI separately say their discoveries are not an immediate public threat and do not affect NIST's post-quantum standards, so this is not evidence that ordinary encrypted services have suddenly become unsafe.",
-          "source": "Reuters and Anthropic/OpenAI statement",
-          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-          "published": "6 December 2026, source publication date",
-          "tag": "Reported proposals"
-        },
-        {
-          "id": "meta-australia-additional-under16-account-removals-20261206-20261207",
-          "storyKey": "meta-australia-additional-under16-account-removals-20261206",
-          "category": "Technology",
-          "title": "Meta reports another 750,000 underage account removals in Australia",
-          "summary": "Meta says it has removed a further 750,000 accounts since July under Australia's under-16 social media rules, taking its reported total to 1.5 million across Instagram and Facebook. The government welcomes progress but says too many children can still access restricted platforms.",
-          "detail": "The eSafety Commissioner's investigation into Meta, Snapchat, TikTok and YouTube is ongoing, with no findings or penalties announced, so removals are not proof that compliance has been achieved. For customer engagement teams, the practical distinction is between a platform's account-cleanup figures and verified audience eligibility: the former cannot establish the age of every remaining user.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-06/meta-removes-750-000-more-under-16s-accounts/107467630",
-          "published": "6 December 2026, 6:50 pm AEDT",
-          "tag": "Australian platforms"
-        },
-        {
-          "id": "israel-eisenkot-coalition-formation-declaration-20261206-20261207",
-          "storyKey": "israel-eisenkot-coalition-formation-declaration-20261206",
-          "category": "Australia & World",
-          "title": "Eisenkot declares a coalition deal, but Israel's handover is not complete",
-          "summary": "Gadi Eisenkot has told Israel's president he is ready to present a new government, shortly before his initial negotiating mandate expired on Sunday. His proposed coalition still lacks an assured parliamentary majority, so Benjamin Netanyahu has not yet been replaced as prime minister.",
-          "detail": "The Knesset must approve the government, with Israeli media reporting Wednesday as the earliest likely opportunity for a vote. Outside support from Arab Israeli parties and objections within the prospective coalition remain central uncertainties, making this a major step towards a possible transfer of power rather than a completed transition.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730",
-          "published": "7 December 2026, 6:33 am AEDT; updated 7:22 am",
-          "tag": "Coalition negotiations"
-        },
-        {
-          "id": "gaza-nafez-sbeih-killed-airstrike-20261206-20261207",
-          "storyKey": "gaza-nafez-sbeih-killed-airstrike-20261206",
-          "category": "Australia & World",
-          "title": "Hamas confirms military chief killed in Gaza strike",
-          "summary": "Israel says it killed Hamas armed-wing leader Nafez Sbeih in an overnight strike on a Gaza City apartment building, and Hamas has confirmed his death. Palestinian health officials say six people were killed, including two children, with another 12 injured.",
-          "detail": "Netanyahu and his defence minister say they ordered the attack; Israel's military says it took measures to minimise civilian harm. The strike marks another major leadership loss for Hamas while underlining the continuing civilian toll and fragility of the ceasefire, rather than signalling that the conflict has ended.",
-          "source": "ABC News and Reuters",
-          "url": "https://www.abc.net.au/news/2026-12-07/israeli-military-kills-hamas-senior-leader-nafez-sbeih/107468408",
-          "published": "7 December 2026, 7:13 am AEDT; updated 7:14 am",
-          "tag": "Gaza"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-07T16:58:00+11:00",
-        "stories": [
-          {
-            "id": "woolworths-breach-dark-web-listing-20261207-pm",
-            "storyKey": "woolworths-customer-database-breach-20261204",
-            "category": "Technology",
-            "title": "Woolworths investigates sale listing for alleged customer data",
-            "summary": "The ABC reports that a cybercrime forum user is offering a dataset claimed to contain details of 10.3 million Woolworths customers. Woolworths says it is examining the listing and has not yet verified the data or confirmed how many records were stolen.",
-            "detail": "The listing was first reported by the ABC this morning and included a sample; a security specialist said its authenticity could not be established definitively without verification. It raises the risk of targeted scams: open the retailer's app or website directly rather than following an unsolicited account or compensation link.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
-            "published": "7 December, 10:49 am AEDT; updated 3:17 pm",
-            "tag": "Breach update"
-          }
-        ],
-        "morningChecked": "2026-12-07T08:25:47+11:00"
       }
     }
   ]
