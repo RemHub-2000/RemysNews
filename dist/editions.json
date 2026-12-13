@@ -102,7 +102,38 @@
           "published": "13 Dec, 1:32 am AEDT",
           "tag": "Government resignation"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-13T17:04:33+11:00",
+        "stories": [
+          {
+            "id": "epik-festival-deaths-critical-sydney-20261213-pm",
+            "storyKey": "epik-festival-deaths-critical-sydney-20261213",
+            "category": "Sydney & NSW",
+            "title": "Two die and three remain critical after Sydney festival",
+            "summary": "Police say two men have died and three other people are in critical condition after attending Saturday night’s Epik music festival at Sydney Olympic Park. The deaths followed medical episodes overnight and were reported this morning after the briefing was checked.",
+            "detail": "Police are investigating suspected drug overdoses, but say they do not yet know what substances were involved or whether the cases are linked. NSW Health says drug checking was available at the festival; it is not yet known whether those affected used it.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-13/nsw-two-die-three-critically-ill-epik-music-festival-/107493830",
+            "published": "13 December, 9:20 am; updated 1:19 pm AEDT",
+            "tag": "Investigation ongoing"
+          },
+          {
+            "id": "albanese-miami-ai-cyber-meetings-20261213-pm",
+            "storyKey": "albanese-miami-ai-cyber-meetings-20261213",
+            "category": "Technology",
+            "title": "Albanese to press AI leaders on cyber attacks",
+            "summary": "Arriving in Miami ahead of the G20, Anthony Albanese said he will urge major AI companies to help tackle cyber attacks rather than accelerate them. He plans talks with leaders from Anthropic, OpenAI and Google as Australia grapples with a series of breaches.",
+            "detail": "The Prime Minister says he will seek access to advanced AI tools that could help detect and prevent attacks. The meetings are still ahead, so no agreement or new protection has yet been announced.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938",
+            "published": "13 December, 12:20 pm AEDT",
+            "tag": "Cyber security"
+          }
+        ],
+        "morningChecked": "2026-12-13T08:22:20+11:00"
+      }
     },
     {
       "date": "2026-12-12",
