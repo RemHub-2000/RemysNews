@@ -102,7 +102,62 @@
           "published": "13 December 2026, 8:26 pm AEDT",
           "tag": "United States"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-14T17:04:05+11:00",
+        "stories": [
+          {
+            "id": "bunnings-further-ecommerce-access-20261214-pm",
+            "storyKey": "bunnings-third-party-records-cyber-incident-20261211",
+            "category": "Technology",
+            "title": "Bunnings finds further access to online order information",
+            "summary": "Bunnings has identified further unauthorised access involving its Australian and New Zealand online ordering platforms. It says names, contact details and order information were accessed, but not passwords, dates of birth or credit card details.",
+            "detail": "The retailer says the incidents involve different systems but appear linked, and it is still working to determine the full extent. It is contacting affected customers where identified; unexpected order or account messages should be checked through the Bunnings website or app directly.",
+            "source": "Bunnings",
+            "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident",
+            "published": "14 December, updated 1:14 pm AEDT",
+            "tag": "Further breach identified"
+          },
+          {
+            "id": "origin-1bill-cyber-incident-20261214-pm",
+            "storyKey": "origin-1bill-cyber-incident-20261214",
+            "category": "Technology",
+            "title": "Origin subsidiary 1Bill investigates customer-system breach",
+            "summary": "Origin says its bill-management subsidiary 1Bill is investigating unauthorised access to its customer systems and has taken them offline as a precaution. The company says 1Bill runs separate systems and there is currently no evidence of a specific threat to Origin systems.",
+            "detail": "The scope of affected data is still being investigated, so being an Origin Energy customer alone does not establish that your details were accessed. Origin advises people who have used 1Bill to watch for suspicious calls, emails and texts.",
+            "source": "Origin Energy ASX announcement",
+            "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077szg01ttlq1v.pdf",
+            "published": "14 December, 8:58 am AEDT",
+            "tag": "Scope under investigation"
+          },
+          {
+            "id": "woolworths-cyber-sales-loss-20261214-pm",
+            "storyKey": "woolworths-second-cyberincident-outage-20261208",
+            "category": "Technology",
+            "title": "Woolworths puts cyber disruption sales impact at $180 million",
+            "summary": "Woolworths estimates its cyber disruption reduced group sales by about $180 million between 8 and 13 December, including about $140 million in Australian food sales. Its online operations remain closed and it has not given a date for full restoration.",
+            "detail": "The company says stores in Australia and New Zealand and BIG W continue trading, although distribution disruption has affected stock availability. The figure is a sales impact, not an estimate of profit lost.",
+            "source": "Woolworths Group ASX announcement",
+            "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf",
+            "published": "14 December, 9:17 am AEDT",
+            "tag": "Business impact"
+          },
+          {
+            "id": "china-gansu-quake-casualties-20261214-pm",
+            "storyKey": "china-gansu-huining-earthquake-20261214",
+            "category": "Australia & World",
+            "title": "At least 61 dead after earthquake in north-west China",
+            "summary": "Chinese authorities report at least 61 people have died after an earthquake struck rural Gansu province this morning, with more than 80 injured and people still trapped under collapsed buildings.",
+            "detail": "More than 900 rescuers are responding as snow, freezing temperatures and damaged roads complicate the operation. China reported a magnitude of 5.8 while the US Geological Survey measured it at 5.4; casualty figures may change.",
+            "source": "ABC News, AP and Reuters",
+            "url": "https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062",
+            "published": "14 December, 2:05 pm; updated 4:39 pm AEDT",
+            "tag": "Rescue underway"
+          }
+        ],
+        "morningChecked": "2026-12-14T08:28:19+11:00"
+      }
     },
     {
       "date": "2026-12-13",
