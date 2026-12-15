@@ -1,6 +1,134 @@
 {
   "editions": [
     {
+      "date": "2026-12-16",
+      "label": "Wednesday, 16 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "checked": "2026-12-16T08:22:41+11:00",
+      "stories": [
+        {
+          "id": "legal-aid-nsw-police-cyber-disclosures-20261216",
+          "storyKey": "legal-aid-nsw-police-insurance-data-breaches-20261215",
+          "category": "Sydney & NSW",
+          "title": "Legal Aid and a police service disclose further NSW cyber incidents",
+          "summary": "Late disclosures go beyond yesterday afternoon's TAFE report: Legal Aid NSW has suffered a breach declared a major incident, while data accessible through a third-party service on the NSW Police website was also accessed. Investigators are still establishing what was taken from Legal Aid.",
+          "detail": "Police say the third-party information initially appears to concern insurance matters, not a confirmed compromise of all police systems. The new disclosures were added to ABC's coverage on Tuesday evening; there is no established evidence here that these incidents share an attacker or were AI-assisted.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
+          "published": "15 Dec, updated 8:01 pm with further disclosures",
+          "tag": "New disclosures"
+        },
+        {
+          "id": "nsw-hsc-results-release-20261216",
+          "storyKey": "nsw-hsc2026-results-first-in-course-20261216",
+          "category": "Sydney & NSW",
+          "title": "HSC results arrive today, with ATARs due at 9 am",
+          "summary": "NSW's HSC cohort can access results from 6 am today, with ATARs released from 9 am. Yesterday's first-in-course ceremony recognised students across city and regional schools, including 59 students from 42 public schools.",
+          "detail": "One standout is Mount Carmel Catholic College's Adarsha Timilsina, who topped English Standard after failing English in year 10. It is a timely reminder that an earlier school result need not define a student's eventual outcome.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-16/first-in-course-student-recipients-honoured-in-nsw-hsc-2026/107501824",
+          "published": "16 Dec, 6:31 am",
+          "tag": "NSW education"
+        },
+        {
+          "id": "apple-ios274-first-developer-beta-20261216",
+          "storyKey": "apple-ios274-first-developer-beta-20261215",
+          "category": "Apple",
+          "title": "iOS 27.4 testing starts, including Australian Siri voice changes",
+          "summary": "Apple has released the first iOS 27.4 developer beta, build 24D5036h, rather than a new public stable update. Early changes include image search from Safari's address bar and expressive Siri AI voices for Australian, Irish and South African English.",
+          "detail": "The voice controls have stricter hardware requirements than basic Apple Intelligence, so they are not promised for every supported iPhone. This is developer testing, not confirmed public-beta or general availability; there is no need to move a working everyday phone onto it simply because 27.3 has shipped.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/",
+          "published": "16 Dec, 7:16 am (15 Dec, 12:16 pm PST)",
+          "tag": "Developer beta"
+        },
+        {
+          "id": "tesla-eu-assisted-driving-vote-20261216",
+          "storyKey": "tesla-eu-wide-assisted-driving-vote-20261215",
+          "category": "Tesla",
+          "title": "Tesla clears a major EU assisted-driving hurdle, rollout still pending",
+          "summary": "EU member states have backed Tesla Assisted Driving across the bloc, a significant regulatory advance beyond the individual national approvals. However, the European Commission must still formally adopt its decision, expected in January, before the wider rollout can start.",
+          "detail": "Tesla says its software is ready, but approval is not the same as delivery to owners today. The European system remains supervised and has region-specific restrictions; this vote neither confirms Australian availability of a newer FSD version nor changes eligibility for your particular Model Y.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january",
+          "published": "15 Dec, European vote and announcement",
+          "tag": "Regulatory approval step"
+        },
+        {
+          "id": "gemini-agent-australia-rollout-20261216",
+          "storyKey": "google-gemini-agent-australia-personal-accounts-20261215",
+          "category": "AI",
+          "title": "Google's new Gemini agent starts rolling out free in Australia",
+          "summary": "Google has begun an Australian rollout of a continuous Agent conversation that can prepare daily rundowns, spot schedule clashes and work across connected Google apps. Gemini Live also gains tasks that continue after a call ends, including preparing documents, spreadsheets and draft emails.",
+          "detail": "This is a staged release over coming days for adults using personal accounts across mobile, web and desktop, not confirmed access for employer-managed Workspace accounts. Suggested first test: use a dummy meeting email to prepare a calendar plan and follow-up draft, keeping real customer information out until workplace permissions and data rules are clear.",
+          "source": "Google Australia",
+          "url": "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/",
+          "published": "15 Dec, Australian launch announcement",
+          "tag": "Australian rollout"
+        },
+        {
+          "id": "salesforce-in-claude-general-availability-20261216",
+          "storyKey": "salesforce-in-claude-team-enterprise-ga-20261215",
+          "category": "AI",
+          "title": "Salesforce in Claude becomes generally available",
+          "summary": "Anthropic's Salesforce plugin is now generally available on Team and Enterprise, with 37 skills covering account research, meeting preparation, pipeline reviews and CRM updates. Salesforce permissions still govern access, and proposed record changes require approval by default.",
+          "detail": "For customer success, the useful reported workflow is turning notes or a transcript into a follow-up email, Slack summary and proposed CRM next steps. Australia is a supported Claude region and no specific Australian exclusion is stated, but an administrator must enable the integration; do not assume it is already approved or available in your organisation.",
+          "source": "Anthropic",
+          "url": "https://claude.com/resources/articles/salesforce-in-claude",
+          "published": "15 Dec, general availability update",
+          "tag": "Generally available"
+        },
+        {
+          "id": "esafety-final-transparency-report-20261216",
+          "storyKey": "esafety-final-bose-child-safety-report4-dec2026",
+          "category": "Technology",
+          "title": "eSafety finds persistent gaps in platforms' child-safety detection",
+          "summary": "The regulator's final report in a two-year transparency series finds limited progress in detecting newly created abuse material and live online abuse. The findings concern major messaging, video and social services, not just public social-media feeds.",
+          "detail": "There has been progress, including faster responses and new reporting or blocking tools, but eSafety says protection remains uneven as AI-generated material expands. Its latest assessment will inform Australia's transition towards stronger transparency and Digital Duty of Care obligations, rather than representing a new fine or a blanket finding that every service has identical failings.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282",
+          "published": "15 Dec, 10:49 pm",
+          "tag": "Online safety"
+        },
+        {
+          "id": "australian-housing-wealth-november-data-20261216",
+          "storyKey": "cotality-national-housing-wealth-nov2026-release",
+          "category": "Australia & World",
+          "title": "Housing values lose $500 billion, with Sydney leading price falls",
+          "summary": "New Cotality figures put Australia's residential property value at $11.7 trillion in November, down from $12.2 trillion a year earlier. National dwelling values fell 5.8 per cent, with Sydney recording the largest annual decline at 11.7 per cent.",
+          "detail": "The aggregate wealth figure and the dwelling-price index are different measures, so the $500 billion should not be read as a cash loss realised by every owner. Economists warn falling housing wealth can weaken spending; forecasts of further declines remain forecasts, not a measured outcome for an individual suburb or property.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826",
+          "published": "16 Dec, midnight",
+          "tag": "New housing data"
+        },
+        {
+          "id": "russia-ukraine-prisoner-exchange-starts-20261216",
+          "storyKey": "russia-ukraine-multiday-prisoner-exchange-20261215",
+          "category": "Australia & World",
+          "title": "Russia and Ukraine begin a major prisoner exchange",
+          "summary": "Ukraine says 500 of its troops have returned in the first stage of a multi-day exchange, while Russia also says it received 500 personnel. Some Ukrainians had been held since 2022, and the arrangement followed US-mediated negotiations.",
+          "detail": "Further stages are expected, with the overall swap described as potentially the largest of the war when completed, not already finished. This is a concrete humanitarian development beyond yesterday's G20 speeches, but it is not evidence that a permanent ceasefire or broader peace agreement is now in force.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
+          "published": "16 Dec, 2:40 am",
+          "tag": "Prisoner exchange"
+        },
+        {
+          "id": "iv-wellness-infusion-safety-alert-20261216",
+          "storyKey": "tga-ahpra-iv-wellness-infusion-hospitalisations-20261215",
+          "category": "Australia & World",
+          "title": "Six hospitalisations prompt warning over IV 'wellness' infusions",
+          "summary": "Health authorities are investigating at least six hospitalisations in NSW and Victoria after compounded IV infusions marketed for wellness. The TGA and Ahpra warn these unapproved products have not been assessed for safety, quality or effectiveness, with little evidence for many advertised benefits.",
+          "detail": "The investigation is ongoing, so a specific cause has not been established for every Australian case. Regulators advise discussing the risks with a healthcare practitioner before considering an infusion, and seeking urgent medical care if unwell afterwards; ordinary medically indicated IV treatment is not what this warning targets.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-15/australians-in-hospital-after-iv-wellness-infusions/107504118",
+          "published": "15 Dec, 10:22 pm",
+          "tag": "Health alert"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "label": "Tuesday, 15 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -904,178 +1032,6 @@
           }
         ],
         "morningChecked": "2026-12-10T08:23:02+11:00"
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "label": "Wednesday, 9 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-09T08:27:40+11:00",
-      "stories": [
-        {
-          "id": "inner-west-fairer-future-stage2-revisions-20261209",
-          "storyKey": "inner-west-fairer-future-stage2-revisions-20261208",
-          "category": "Sydney & NSW",
-          "title": "Inner West housing plan scaled back before council vote",
-          "summary": "Mayor Darcy Byrne is proposing reduced up-zoning in low-rise neighbourhoods including Lilyfield, Leichhardt and Stanmore, with more development concentrated on main streets and around light rail. The revisions follow more than 4,000 submissions and a large residents' protest.",
-          "detail": "Councillors vote on the second stage on 15 December, so these are proposed changes, not final planning rules. The broader significance for Sydney is the tension between council-led alternatives and state housing targets; this is not a change to Epping's zoning.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-09/sydney-inner-west-mayor-scales-back-fairer-future-housing-plan/107474976",
-          "published": "9 December 2026, 7:25 am AEDT",
-          "tag": "Sydney housing"
-        },
-        {
-          "id": "nsw-icac-state-of-corruption-report-20261209",
-          "storyKey": "nsw-icac-state-of-corruption-report-20261209",
-          "category": "Sydney & NSW",
-          "title": "NSW corruption referrals reach an almost 30-year high",
-          "summary": "ICAC received 3,692 matters in 2025/26, its highest total since police left its jurisdiction 29 years ago. Its chief commissioner links the increase partly to public-sector growth and greater awareness of the obligation to report suspected wrongdoing.",
-          "detail": "More referrals do not establish that corruption itself has increased by the same amount, and allegations are not findings. The watchdog has also warned political parties against using confidential polling for election bets and publicising referrals to damage opponents ahead of polling day.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-09/nsw-corruption-reports-reach-30-year-high-icac-election-betting/107476318",
-          "published": "9 December 2026, 5:27 am AEDT; updated 7:10 am",
-          "tag": "NSW accountability"
-        },
-        {
-          "id": "apple-self-service-repair-accessories-expansion-20261209",
-          "storyKey": "apple-self-service-repair-accessories-expansion-20261208",
-          "category": "Apple",
-          "title": "Apple adds self-service battery parts for Mac accessories",
-          "summary": "Apple's repair store has added batteries and repair tools for several USB-C Magic Keyboard, Magic Mouse and Magic Trackpad models, according to fresh 9to5Mac reporting. Support also expands to the A20 Pro iPad mini and newer MacBook Pro models.",
-          "detail": "That could make a worn-out accessory battery a repair job rather than a replacement purchase, provided the exact model is supported. The reporting concerns the US store, and Australian ordering availability could not be confirmed; don't assume the quoted US parts or rental options are offered locally.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more/",
-          "published": "8 December 2026, 7:44 am PST, equivalent to 9 December, 2:44 am AEDT",
-          "tag": "Repair programme expansion"
-        },
-        {
-          "id": "tesla-2026-holiday-release-announced-20261209",
-          "storyKey": "tesla-2026-holiday-release-announced-20261208",
-          "category": "Tesla",
-          "title": "Tesla reveals its holiday update, beyond the earlier teasers",
-          "summary": "Tesla has now announced the holiday feature list: FSD v15, Grok text messaging and Grok for Intel-powered Model 3 and Model Y cars, plus interface and entertainment changes. Drive Tesla reports larger text, rear-view camera access and a rear-display off switch among the owner-facing additions.",
-          "detail": "Tesla says rollout will begin shortly, which is not confirmation that your car can download it now. FSD remains supervised, and Australian timing and feature-by-feature Model Y eligibility are not confirmed; Intel infotainment support should not be confused with eligibility for FSD v15.",
-          "source": "Drive Tesla",
-          "url": "https://driveteslacanada.ca/news/tesla-2026-holiday-update-grok-fsd-v15/",
-          "published": "8 December 2026, 4:02 pm EST, equivalent to 9 December, 8:02 am AEDT",
-          "tag": "Announced, rollout pending"
-        },
-        {
-          "id": "canva-cora-creative-agent-launch-20261209",
-          "storyKey": "canva-cora-creative-agent-launch-20261208",
-          "category": "AI",
-          "title": "Canva's Cora can build an editable presentation and campaign",
-          "summary": "Canva has launched Cora, a single creative agent that can work across presentations, documents, websites and other formats, keeping its output editable in Canva. The global rollout begins with free and paid access, including Australia, although individual accounts may receive it gradually.",
-          "detail": "It can use Brand Kit context and connected apps, with work continuing in the background. My suggested trial: give it a sanitised customer brief and ask for a five-slide business review plus a one-page follow-up, then check every claim and brand detail before sharing; workplace connections still need approval.",
-          "source": "Canva Newsroom",
-          "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
-          "published": "8 December 2026 launch, reported at 10:00 am PST by 9to5Mac",
-          "tag": "Global staged rollout"
-        },
-        {
-          "id": "google-nano-banana3-image-editor-launch-20261209",
-          "storyKey": "google-nano-banana3-image-editor-launch-20261208",
-          "category": "AI",
-          "title": "Nano Banana 3 adds more precise image editing",
-          "summary": "Google's new image model and Gemini editor add object-level edits, transparent backgrounds and reusable styles built from reference images. Google says all adult Gemini users can access it as the rollout proceeds, with subscription-dependent limits and a global release rather than a US-only launch.",
-          "detail": "The practical promise is changing one element without rebuilding the whole image, useful for branded slides and localised marketing assets. My suggested test: change only the wording in a sample banner, then compare proportions, imagery and spelling against the original instead of trusting the model's preservation claims.",
-          "source": "Google",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-          "published": "8 December 2026, announcement date",
-          "tag": "New model and editor"
-        },
-        {
-          "id": "woolworths-second-cyberincident-orders-refunded-20261209",
-          "storyKey": "woolworths-second-cyberincident-outage-20261208",
-          "category": "Technology",
-          "title": "Woolworths cancels and refunds online orders after another incident",
-          "summary": "A material change from the earlier data-breach reports: a further cyber incident has taken Woolworths' online shopping and Everyday Rewards offline, with existing online orders being refunded. Related group services are also disrupted, and no restoration time has been announced.",
-          "detail": "Woolworths says stores remain open, so check any pending grocery order rather than assuming delivery will proceed. Systems were isolated after further potential unauthorised activity; that does not yet establish precisely what additional information, if any, was stolen in this second incident.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406",
-          "published": "9 December 2026, 4:11 am AEDT; updated 7:57 am",
-          "tag": "New operational disruption"
-        },
-        {
-          "id": "australia-post-data-breach-disclosed-20261209",
-          "storyKey": "australia-post-data-breach-disclosed-20261208",
-          "category": "Technology",
-          "title": "Australia Post discloses a separate breach affecting five million customers",
-          "summary": "Australia Post says attackers accessed sender and receiver information for about five million customers, alongside employment information for 335,000 current and former staff. It disclosed the incident last night and says the access occurred on 4 December.",
-          "detail": "Names, addresses and contact details may be exposed, with affected people being contacted. Unlike Woolworths' outage, Australia Post says its operations, products and services are unaffected; treat unexpected parcel messages cautiously and use the official app or website rather than links in unsolicited messages.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
-          "published": "8 December 2026, 7:34 pm AEDT; updated 9:29 pm",
-          "tag": "New breach disclosure"
-        },
-        {
-          "id": "us-megaspeed-shao-superseding-indictment-20261209",
-          "storyKey": "us-megaspeed-shao-superseding-indictment-20261208",
-          "category": "Technology",
-          "title": "US prosecutors add a defendant in alleged Nvidia-chip diversion scheme",
-          "summary": "A newly unsealed US indictment charges Shuwei 'Sam' Shao with helping divert servers containing Nvidia technology to China, allegedly working on behalf of Megaspeed and its customers. This is a new prosecution development, not simply a recap of last week's congressional scrutiny.",
-          "detail": "The Justice Department alleges companies were used to disguise the real buyers and destination of export-controlled hardware. These remain allegations, with defendants presumed innocent; the industry significance is tighter scrutiny of the intermediaries supplying AI computing capacity, not a newly announced consumer-product restriction.",
-          "source": "US Department of Justice",
-          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-          "published": "8 December 2026, US announcement date",
-          "tag": "New indictment"
-        },
-        {
-          "id": "afd-saxony-anhalt-premier-elected-20261209",
-          "storyKey": "afd-saxony-anhalt-premier-elected-20261208",
-          "category": "Australia & World",
-          "title": "AfD takes power in a German state for the first time",
-          "summary": "Ulrich Siegmund has been elected premier of Saxony-Anhalt with 44 votes in its 83-seat assembly, giving the far-right AfD its first state government. The secret ballot means it is not clear which lawmakers outside the party supplied the extra support.",
-          "detail": "The breakthrough challenges Germany's longstanding refusal by mainstream parties to cooperate with the AfD and prompted large protests in Magdeburg. It is a state-level change, not a takeover of the federal government, but a significant test of Germany's political firewall ahead of future elections.",
-          "source": "ABC News / Reuters",
-          "url": "https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448",
-          "published": "9 December 2026, 12:26 am AEDT; updated 12:46 am",
-          "tag": "Major European development"
-        },
-        {
-          "id": "us-shutdown-ukraine-aid-europe-troop-threat-20261209",
-          "storyKey": "us-shutdown-ukraine-aid-europe-troop-threat-20261208",
-          "category": "Australia & World",
-          "title": "Trump links Ukraine aid and European troops to US budget dispute",
-          "summary": "Donald Trump has threatened to cut Ukraine aid and withdraw troops from Europe if Congress fails to avert a US government shutdown. Reuters reports that a draft Pentagon memo outlines such plans, while Zelenskyy has urged Europe and the US to remain united.",
-          "detail": "This is a conditional threat and draft planning, not confirmation that troops have left or all aid has stopped. It is a substantive new risk beyond yesterday's British weapons pledge, with current US government funding due to expire after midnight on Friday, US time.",
-          "source": "ABC News / Reuters",
-          "url": "https://www.abc.net.au/news/2026-12-09/us-threatens-to-withdraw-ukraine-aid-russia-government-shutdown/107477618",
-          "published": "9 December 2026, 2:25 am AEDT; updated 2:41 am",
-          "tag": "Conditional US threat"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-09T17:03:22+11:00",
-        "stories": [
-          {
-            "id": "st-helens-park-wedderburn-road-bushfire-warning-20261209-pm",
-            "storyKey": "st-helens-park-wedderburn-road-bushfire-20261209",
-            "category": "Sydney & NSW",
-            "title": "Emergency bushfire warning for St Helens Park",
-            "summary": "The NSW Rural Fire Service issued an emergency warning for a bushfire at St Helens Park, south of Campbelltown. In its 4:54 pm update, it said a wind change was pushing the fire towards Wedderburn Road, Meredith Crescent and Cameron Place.",
-            "detail": "The RFS says it is too late to leave for people in the specified affected area and advises them to seek shelter as the fire approaches. Conditions can change quickly, so check the linked RFS alert or Hazards Near Me for current directions.",
-            "source": "NSW Rural Fire Service",
-            "url": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates/mfu?id=20017",
-            "published": "9 December, 4:54 pm AEDT RFS update",
-            "tag": "Emergency warning"
-          },
-          {
-            "id": "woolworths-cyberattack-manual-warehouse-orders-20261209-pm",
-            "storyKey": "woolworths-second-cyberincident-outage-20261208",
-            "updatesStoryId": "woolworths-second-cyberincident-orders-refunded-20261209",
-            "category": "Technology",
-            "title": "Woolworths warehouses switch to manual processing",
-            "summary": "The Transport Workers' Union says major Woolworths distribution centres in NSW and Victoria are processing orders manually after automated systems were shut down. It warns the disruption could affect deliveries to supermarket shelves, extending the impact beyond online orders.",
-            "detail": "The union says it has asked Woolworths for information on the extent of the disruption and assurances for transport workers. Woolworths says its physical stores remain open and it is working to resolve the incident; the union's warning is not confirmation of widespread empty shelves.",
-            "source": "ABC News and Transport Workers' Union",
-            "url": "https://www.abc.net.au/news/2026-12-09/woolworths-hack-distribution-centres-manual-system-stock-shelves/107478474",
-            "published": "9 December, 11:27 am AEDT; updated 12:45 pm",
-            "tag": "Material update"
-          }
-        ],
-        "morningChecked": "2026-12-09T08:27:40+11:00"
       }
     }
   ]
