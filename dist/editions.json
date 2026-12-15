@@ -150,7 +150,26 @@
           "published": "15 Dec, 6:05 am",
           "tag": "New report"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-15T17:04:52+11:00",
+        "stories": [
+          {
+            "id": "tafe-nsw-staff-student-data-access-20261215-pm",
+            "storyKey": "tafe-nsw-staff-student-data-access-20261215",
+            "category": "Sydney & NSW",
+            "title": "TAFE NSW investigates unauthorised access to student and staff details",
+            "summary": "TAFE NSW says the email addresses and TAFE user IDs of about 1,600 staff and students were accessed in a cyber security incident. The education minister says there is currently no evidence the data was taken from its systems.",
+            "detail": "The source of the intrusion is still being investigated with Cyber Security NSW. The minister says affected individuals and the NSW privacy commissioner have been notified, and TAFE has taken steps to contain the incident.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
+            "published": "15 December, 4:01 pm; updated 4:27 pm AEDT",
+            "tag": "Investigation ongoing"
+          }
+        ],
+        "morningChecked": "2026-12-15T08:23:20+11:00"
+      }
     },
     {
       "date": "2026-12-14",
