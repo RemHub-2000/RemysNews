@@ -1,6 +1,134 @@
 {
   "editions": [
     {
+      "date": "2026-12-17",
+      "label": "Thursday, 17 December 2026",
+      "note": "Morning edition. Times are Sydney local unless stated.",
+      "stories": [
+        {
+          "id": "woolworths-online-2027-20261217-am",
+          "storyKey": "woolworths-second-cyberincident-outage-20261208",
+          "category": "Sydney & NSW",
+          "title": "Woolworths online ordering will not return until the new year",
+          "summary": "The material change this morning is the recovery timetable: Woolworths says online ordering will not resume until 2027 after its cyber attack. A staged return will happen only when systems are safe, while full operational recovery could take months.",
+          "detail": "That does not mean physical supermarkets will close for months, but Sydney shoppers still face stock gaps and manual workarounds. For Christmas groceries, do not rely on a normal Woolworths delivery slot returning next week; the company has also briefed staff about possible effects on casual hours.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074",
+          "published": "17 December 2026, 7:50 am AEDT",
+          "tag": "Material update"
+        },
+        {
+          "id": "coffs-bypass-opening-20261217-am",
+          "storyKey": "coffs-harbour-bypass-opening-20261217",
+          "category": "Sydney & NSW",
+          "title": "Coffs Harbour bypass reaches its opening date",
+          "summary": "The government scheduled the Coffs Harbour bypass to open to traffic in the early hours of today, following yesterday's ribbon-cutting. The 14-kilometre project completes the final Pacific Highway bypass between Sydney and Brisbane, a useful change ahead of the Christmas driving peak.",
+          "detail": "The new route is designed to avoid up to 12 sets of traffic lights and save up to 12 minutes, rather than guaranteeing those savings in holiday congestion. If you are heading north, check current traffic advice and navigation before travelling; the opening announcement does not establish new charging access for your Model Y.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-16/last-pacific-highway-bypass-opens-coffs-harbour/107498588",
+          "published": "16 December 2026, 8:54 am AEDT; opening scheduled for 17 December",
+          "tag": "NSW transport"
+        },
+        {
+          "id": "bronte-christmas-warning-20261217-am",
+          "storyKey": "bronte-christmas-day-gathering-warnings-20261216",
+          "category": "Sydney & NSW",
+          "title": "Bronte warns against another mass Christmas party",
+          "summary": "Waverley Council has put up warnings discouraging an unauthorised Christmas Day gathering at Bronte Beach after previous celebrations brought large crowds, rubbish and complaints. The new signs have prompted criticism from civil liberties advocates over their tone and implications.",
+          "detail": "The practical point for 25 December is to expect closer scrutiny of large, alcohol-fuelled gatherings, not to assume the beach itself has been announced closed. This is a dispute about managing crowds and public space, not evidence that all backpackers have been legally barred from visiting.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-16/waverley-council-no-backpacker-christmas-day-party-bronte-beach/107506426",
+          "published": "16 December 2026, 2:06 pm AEDT",
+          "tag": "Christmas planning"
+        },
+        {
+          "id": "apple-epic-documents-20261217-am",
+          "storyKey": "epic-apple-financial-document-sampling-filing-20261216",
+          "category": "Apple",
+          "title": "Epic challenges Apple's handling of court-ordered documents",
+          "summary": "Epic Games says a court-ordered sample revealed that Apple withheld financial documents relevant to the US dispute over external App Store payment commissions. In a new filing reported overnight, Epic is seeking broader access without Apple's existing pre-review process.",
+          "detail": "These are Epic's allegations and requests, not a fresh judicial finding that Apple broke the rules; Apple's response is due on 22 December. The commercial significance is the evidence underpinning payment fees and developer access, but this filing does not itself change App Store charges or payment options in Australia.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
+          "published": "16 December 2026, 12:41 pm PST, equivalent to 17 December, 7:41 am AEDT",
+          "tag": "Court filing"
+        },
+        {
+          "id": "tesla-california-driverless-application-20261217-am",
+          "storyKey": "tesla-california-driverless-testing-permit-application-20261216",
+          "category": "Tesla",
+          "title": "Tesla seeks California permission to test without a safety driver",
+          "summary": "California's DMV confirmed it is reviewing Tesla's application for driverless vehicle testing, Reuters reports. This is an application, not an approval: Tesla's existing testing permission requires a safety driver, and commercial driverless passenger services would also need separate regulatory clearance.",
+          "detail": "The distinction matters because testing permission would be a step towards wider autonomy operations, not a general right to sell unsupervised driving to owners. There is no confirmed change here to Australian availability or your Model Y's capabilities, hardware eligibility or subscription requirements.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/tesla-seeks-driverless-vehicle-testing-permit-california-bloomberg-news-reports-2026-12-16/",
+          "published": "16 December 2026, 3:59 pm UTC, equivalent to 17 December, 2:59 am AEDT",
+          "tag": "Application, not approval"
+        },
+        {
+          "id": "gemini-live-duplex-models-20261217-am",
+          "storyKey": "google-gemini-live-1-duplex-1-release-20261216",
+          "category": "AI",
+          "title": "Google releases new real-time voice models",
+          "summary": "Google has introduced Gemini Live 1 and Gemini Live Duplex 1 through AI Studio and its Live Interactions API. Duplex is designed to listen, speak and watch simultaneously, while the standard Live 1 model also begins rolling out in the mobile Gemini app.",
+          "detail": "AI Studio supports Australia, but developer availability is not proof that Duplex is already in your consumer app or employer-managed account; account access and workplace controls still apply. One suggested experiment is a mock business review where an assistant watches your slides and challenges your argument in conversation, using non-sensitive material until your workplace approves the tool.",
+          "source": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "published": "16 December 2026",
+          "tag": "Released, with staged app rollout"
+        },
+        {
+          "id": "claude-plugin-signin-20261217-am",
+          "storyKey": "sign-in-with-claude-third-party-plugins-beta-20261216",
+          "category": "AI",
+          "title": "Claude account sign-in expands to third-party plugins",
+          "summary": "Anthropic has launched a beta allowing supported third-party plugins to offer sign-in with a Claude account. The announcement lists Free, Pro, Max, Ultra and Team accounts, with partners including workflow services such as Zapier; Enterprise is not among the listed eligible plans.",
+          "detail": "This is an authentication capability, not a promise that your Claude subscription pays for a partner's service or provides free model usage there. It could reduce setup friction for a future workflow, but check each plugin's permissions, billing and Australian eligibility before connecting work accounts; the announcement does not establish universal availability.",
+          "source": "Anthropic",
+          "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+          "published": "16 December 2026",
+          "tag": "Beta"
+        },
+        {
+          "id": "us-states-ai-oversight-suit-20261217-am",
+          "storyKey": "four-us-states-independent-ai-safety-oversight-lawsuit-20261216",
+          "category": "Technology",
+          "title": "Four US states seek independent oversight of high-risk AI",
+          "summary": "Rhode Island, Kentucky, New Hampshire and New Mexico have sued major American and Chinese AI companies, seeking restrictions on high-risk model development and release until independent safety oversight exists. The defendants include OpenAI, Anthropic, Google and Meta, alongside other developers.",
+          "detail": "This is a request to a federal court, not an order already stopping products, and the states' safety claims remain allegations. For people adopting AI at work, the potential significance is future release conditions and assurance requirements, not an immediate Australian ban or a reason to assume your existing tools have been switched off.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656",
+          "published": "17 December 2026, 4:48 am AEDT",
+          "tag": "Legal action"
+        },
+        {
+          "id": "un-peacekeepers-syria-strike-20261217-am",
+          "storyKey": "israeli-fire-un-peacekeepers-syria-20261216",
+          "category": "Australia & World",
+          "title": "UN peacekeepers killed after Israeli fire hits Syria outpost",
+          "summary": "Israeli fire has struck a UN position in Syria near the occupied Golan Heights, killing Nepalese peacekeepers. Israel says the hit was unintended, and Prime Minister Gadi Eisenkot has ordered an investigation.",
+          "detail": "The casualty figures are still developing: the UN's initial briefing confirmed two deaths and 12 wounded, while subsequent ABC reporting cited four deaths. Those figures have not been reconciled in the material checked for this edition, so treat the exact toll as provisional rather than a settled count.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646",
+          "published": "17 December 2026",
+          "tag": "Developing"
+        },
+        {
+          "id": "india-mine-rescue-australian-expert-20261217-am",
+          "storyKey": "arnold-dix-india-chinakuri-mine-rescue-20261216",
+          "category": "Australia & World",
+          "title": "Australian expert heads to India's mine rescue",
+          "summary": "Australian engineer Arnold Dix is heading to assist the rescue operation at West Bengal's Chinakuri No. 3 mine after Sunday's explosion killed at least 18 people and left others trapped. The new development is his involvement in the rescue, rather than a new explosion.",
+          "detail": "Toxic gases, poor ventilation and unstable debris are complicating access, with further explosions a concern. Dix says survivors may still be possible, but that is an assessment of rescue prospects, not confirmation that trapped miners have been found alive or brought out.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-16/australian-helps-indian-mine-rescue-operatio/107508716",
+          "published": "16 December 2026, 8:46 pm AEDT",
+          "tag": "Rescue operation"
+        }
+      ],
+      "checked": "2026-12-17T08:26:31+11:00"
+    },
+    {
       "date": "2026-12-16",
       "label": "Wednesday, 16 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -905,165 +1033,6 @@
           }
         ],
         "morningChecked": "2026-12-11T08:27:02+11:00"
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "label": "Thursday, 10 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-10T08:23:02+11:00",
-      "stories": [
-        {
-          "id": "western-sydney-ed-quarterly-julsep2026-20261210",
-          "storyKey": "western-sydney-ed-quarterly-julsep2026-20261209",
-          "category": "Sydney & NSW",
-          "title": "New figures expose long emergency-department stays in Western Sydney",
-          "summary": "Fresh July-to-September hospital data shows some patients spending roughly 46 hours in Westmead's emergency department and more than 49 hours at Blacktown. Ambulance handovers are also under pressure, with more than half of Westmead's ambulance patients waiting beyond 30 minutes.",
-          "detail": "These long stays concern the bottleneck for patients needing admission or transfer, not a claim that everyone waits two days for initial treatment. Statewide treatment-on-time performance improved modestly, but the report highlights continuing bed-block problems close to home in Western Sydney.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-09/nsw-bureau-of-health-information-report-western-sydney-ed/107477766",
-          "published": "9 December 2026, 10:31 am AEDT; updated 11:23 am",
-          "tag": "New hospital data"
-        },
-        {
-          "id": "st-helens-park-fire-overnight-downgrade-20261210",
-          "storyKey": "st-helens-park-wedderburn-road-bushfire-20261209",
-          "category": "Sydney & NSW",
-          "title": "St Helens Park fire warning downgraded overnight",
-          "summary": "An important follow-up to yesterday afternoon's emergency alert: the St Helens Park bushfire was downgraded to Advice last night. RFS said after 8:45 pm that it was still not controlled, with crews establishing containment lines overnight.",
-          "detail": "ABC reported no homes lost or damaged and more than 360 hectares burned. This is the verified overnight change, not a live all-clear; anyone travelling through the affected south-west Sydney area should check current RFS or Hazards Near Me warnings rather than rely on yesterday's alert level.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-09/nsw-bushfire-threat-reduces-st-helens-park-sydney-cowra/107479620",
-          "published": "9 December 2026, 2:07 pm AEDT; materially updated 9:43 pm",
-          "tag": "Overnight safety update"
-        },
-        {
-          "id": "nsw-primary-school-upstander-expansion-20261210",
-          "storyKey": "nsw-primary-school-upstander-expansion-20261210",
-          "category": "Sydney & NSW",
-          "title": "Anti-prejudice programmes expand into NSW primary schools",
-          "summary": "Courage to Care is extending its school programmes to younger pupils, with age-appropriate lessons on inclusion, kindness and speaking up against prejudice. Its primary-school sessions do not include Holocaust content, while the longstanding high-school programme is being overhauled.",
-          "detail": "The fresh reporting comes ahead of the Bondi attack anniversary and next week's royal commission report. It is relevant for families with primary-school children, but this is not a new compulsory statewide curriculum or confirmation that any particular school, including Arden, is participating.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-10/nsw-social-cohesion-programs-in-schools-bondi-attack-anniversary/107476410",
-          "published": "10 December 2026, 6:30 am AEDT; updated 6:39 am",
-          "tag": "Schools and community"
-        },
-        {
-          "id": "apple-spotify-eu-fine-appeal-hearing-20261210",
-          "storyKey": "apple-spotify-eu-fine-appeal-hearing-20261209",
-          "category": "Apple",
-          "title": "Apple challenges its Spotify-related EU fine in court",
-          "summary": "Apple has presented its appeal against the European Commission's €1.84 billion music-streaming fine, arguing that regulators overextended antitrust law. The underlying dispute concerns restrictions on developers telling customers about subscription options outside the App Store.",
-          "detail": "The new development is the court hearing, not a fresh fine or a ruling overturning the old one. Apple disputes the evidence of harm, while the Commission defends its competition case; there is no immediate change to Australian subscriptions or App Store settings from these arguments.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/09/apple-says-eu-stretched-antitrust-law-beyond-breaking-point-in-2b-spotify-case/",
-          "published": "9 December 2026, 5:03 am PST, equivalent to 10 December, 12:03 am AEDT",
-          "tag": "New appeal hearing"
-        },
-        {
-          "id": "tesla-tidal-rewrite-holiday-details-20261210",
-          "storyKey": "tesla-tidal-rewrite-holiday-details-20261209",
-          "category": "Tesla",
-          "title": "Newly detailed TIDAL upgrade adds USB downloads and gapless playback",
-          "summary": "Not a Tesla App reports a rewritten TIDAL player that was absent from Tesla's initial holiday feature list. It moves lossless downloads to USB storage, removes the old first-100-tracks shuffle limitation and adds gapless playback and better handling of long playlists.",
-          "detail": "The report says Intel and AMD infotainment systems are supported, potentially including Model Y, but it does not confirm Australian rollout or eligibility for your particular car. This is additional software detail, not confirmation the holiday update has arrived; USB capacity is finite despite headlines describing downloads as unlimited.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more",
-          "published": "9 December 2026, source publication date",
-          "tag": "New feature details"
-        },
-        {
-          "id": "google-gemini-agent-workspace-minis-rollout-20261210",
-          "storyKey": "google-gemini-agent-workspace-minis-rollout-20261209",
-          "category": "AI",
-          "title": "Google expands workplace agents, reusable skills and 'minis'",
-          "summary": "Google has begun a phased global rollout of its Gemini agent across web, mobile and Workspace, with persistent tasks and reusable skills. Specialised 'minis' are entering preview, while existing eligible Business and Enterprise customers receive access in waves rather than all at once.",
-          "detail": "The announced workflows are highly relevant to customer success: assembling project context from Drive, preparing a reply and coordinating external meetings with approval before emails or invitations are sent. My suggested trial, once enabled by your organisation, is a meeting-preparation brief using approved account files; the global rollout is not confirmation that Braze's Australian workspace already has access.",
-          "source": "Google Cloud",
-          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
-          "published": "9 December 2026, announcement date; companion Workspace guidance dated 10 December",
-          "tag": "Phased rollout and preview"
-        },
-        {
-          "id": "claude-explore-artifact-sharing-beta-20261210",
-          "storyKey": "claude-explore-artifact-sharing-beta-20261209",
-          "category": "AI",
-          "title": "Claude Explore makes colleagues' tools easier to reuse",
-          "summary": "Anthropic has launched Explore in beta on web and desktop, giving Team and Enterprise organisations a place to discover shared dashboards, calculators and trackers. Users can make a private copy and ask Claude to adapt it, rather than rebuild a useful tool from scratch.",
-          "detail": "Team access is enabled by default, while Enterprise owners must opt in; the public gallery excludes the EU and UK, with no Australian-specific exclusion listed. A practical idea is a shared, sanitised customer-escalation tracker, but inspect saved files and data before copying or publishing because internal copies can carry accessible source material.",
-          "source": "Anthropic",
-          "url": "https://claude.com/resources/articles/explore-artifacts",
-          "published": "9 December 2026, product announcement date",
-          "tag": "Available in beta"
-        },
-        {
-          "id": "nab-ddos-online-banking-disruption-20261210",
-          "storyKey": "nab-ddos-online-banking-disruption-20261209",
-          "category": "Technology",
-          "title": "NAB attributes banking disruption to a traffic-flooding attack",
-          "summary": "NAB says a distributed denial-of-service attack disrupted internet and app banking on Wednesday, with services progressively restored that evening. ABC reports that two other major banks repelled similar attacks without apparent service disruption.",
-          "detail": "Crucially, NAB says there is no evidence that customer accounts or data were compromised in this incident. That distinguishes an availability attack, which overwhelms systems with traffic, from the recent customer-data thefts; whether the banking incidents are connected, and who was responsible, remains unconfirmed.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
-          "published": "9 December 2026, 5:44 pm AEDT; updated 10:44 pm",
-          "tag": "Service disruption, not confirmed theft"
-        },
-        {
-          "id": "tiktok-esafety-document-notice-penalty-20261210",
-          "storyKey": "tiktok-esafety-document-notice-penalty-20261209",
-          "category": "Technology",
-          "title": "TikTok receives a $364,000 document-production infringement notice",
-          "summary": "eSafety has issued TikTok an infringement notice for allegedly failing to supply documents needed for its under-16s compliance investigation. It is the first such penalty under the strengthened evidence-gathering powers, and TikTok says it is working to meet the regulator's requirements.",
-          "detail": "This is not a finding that TikTok breached the age restriction itself. Separately, a Children's Online Privacy Code is due to take effect in twelve months, extending attention beyond social media to children's information in games, messaging and educational services, with implications for consent and targeted advertising.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-09/tiktok-fined-for-failing-to-comply-under-social-media-crackdown/107481112",
-          "published": "9 December 2026, 10:04 pm AEDT",
-          "tag": "Australian platform regulation"
-        },
-        {
-          "id": "us-federal-reserve-december2026-rate-hike-20261210",
-          "storyKey": "us-federal-reserve-december2026-rate-hike-20261209",
-          "category": "Australia & World",
-          "title": "US Federal Reserve raises rates, despite Trump's call for a cut",
-          "summary": "The Federal Reserve unanimously increased its policy-rate range by 0.25 percentage points to 4% to 4.25%, citing elevated inflation and strong economic activity. Its updated projections point to further increases next year, although projections are not binding decisions.",
-          "detail": "The move runs against Donald Trump's push for lower borrowing costs and keeps inflation pressure central to the global outlook. It is a US decision, not another RBA change: Australia's cash rate was held earlier this week, as covered in Tuesday's afternoon edition.",
-          "source": "ABC News / Reuters",
-          "url": "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066",
-          "published": "10 December 2026, 6:16 am AEDT; updated 7:04 am",
-          "tag": "Confirmed overnight decision"
-        },
-        {
-          "id": "iran-one-day-energy-conservation-shutdown-20261210",
-          "storyKey": "iran-one-day-energy-conservation-shutdown-20261209",
-          "category": "Australia & World",
-          "title": "Iran shuts offices for a day to conserve fuel",
-          "summary": "Iran imposed a one-day shutdown on Wednesday, local time, with government offices and public facilities closed and schools moving online as gas shortages deepen. The disruption comes amid war damage, sanctions and the continuing confrontation over the Strait of Hormuz.",
-          "detail": "US officials claim their economic-pressure campaign is responsible, while Iranian officials point to longstanding energy deficits worsened by attacks on infrastructure. This is an energy-conservation closure, not a collapse of Iran's government or evidence that a diplomatic settlement has been reached.",
-          "source": "ABC News / AFP",
-          "url": "https://www.abc.net.au/news/2026-12-10/iran-declares-government-shutdown-as-middle-east-war-rages-on/107481876",
-          "published": "10 December 2026, 12:47 am AEDT; updated 4:34 am",
-          "tag": "Middle East conflict"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-10T17:06:11+11:00",
-        "stories": [
-          {
-            "id": "whyalla-m-resources-preferred-buyer-20261210-pm",
-            "storyKey": "whyalla-steelworks-preferred-buyer-announcement-20261210",
-            "category": "Australia & World",
-            "title": "M Resources named preferred buyer for Whyalla steelworks",
-            "summary": "The federal and South Australian governments have named Matt Latimore's M Resources as the preferred buyer of the Whyalla steelworks. The announcement is a significant step towards securing the future of the plant, which is Australia's only producer of rail steel and supports hundreds of local jobs.",
-            "detail": "A sale has not yet been finalised: BlueScope retains a right to match the final terms. If the deal proceeds, the governments' proposed support includes $1.9 billion in public funds for upgrades, according to The Guardian.",
-            "source": "The Guardian",
-            "url": "https://www.theguardian.com/business/2026/dec/10/whyalla-steelworks-south-australia-buyer-matt-latimore",
-            "published": "10 December, 12:43 pm AEDT; updated 1:43 pm",
-            "tag": "Preferred buyer"
-          }
-        ],
-        "morningChecked": "2026-12-10T08:23:02+11:00"
       }
     }
   ]
