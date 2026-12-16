@@ -126,7 +126,39 @@
           "published": "15 Dec, 10:22 pm",
           "tag": "Health alert"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-16T17:02:46+11:00",
+        "stories": [
+          {
+            "id": "nsw-police-portal-precautionary-shutdown-20261216-pm",
+            "storyKey": "legal-aid-nsw-police-insurance-data-breaches-20261215",
+            "updatesStoryId": "legal-aid-nsw-police-cyber-disclosures-20261216",
+            "category": "Sydney & NSW",
+            "title": "NSW Police takes online reporting portal offline",
+            "summary": "NSW Police has temporarily taken its Community Portal and GunSafe services offline as a precaution, affecting online crime reports, police checks and several licence applications and payments. The shutdown follows advice from the Australian Signals Directorate and Cyber Security NSW.",
+            "detail": "Police say there is no evidence that their COPS database was accessed or that further data was taken. For non-emergency assistance while online reporting is unavailable, police direct people to 131 444; call 000 for emergencies.",
+            "source": "NSW Police",
+            "url": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwMjcxLmh0bWwmYWxsPTE%3D",
+            "published": "16 December, 10:31 am AEDT",
+            "tag": "Service disruption"
+          },
+          {
+            "id": "newcastle-mp-terror-plea-20261216-pm",
+            "storyKey": "newcastle-mp-terror-plea-20261216",
+            "category": "Sydney & NSW",
+            "title": "Man pleads guilty over attempted terror attack on NSW MP",
+            "summary": "Jordan Patten has pleaded guilty to attempting a terrorist act targeting Newcastle MP Tim Crakanthorp, changing his earlier not-guilty plea. A judge formally convicted him, with sentencing due in April.",
+            "detail": "Court facts say Patten entered the MP’s office in June 2024 intending to kill him; Crakanthorp was not there at the time. The case concerns that earlier incident, not a new attack today.",
+            "source": "ABC Newcastle",
+            "url": "https://www.abc.net.au/news/2026-12-16/man-pleads-guilty-to-mp-terror-charge/107351248",
+            "published": "16 December, 2:41 pm AEDT",
+            "tag": "NSW courts"
+          }
+        ],
+        "morningChecked": "2026-12-16T08:22:41+11:00"
+      }
     },
     {
       "date": "2026-12-15",
