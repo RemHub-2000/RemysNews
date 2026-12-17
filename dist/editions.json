@@ -1,6 +1,170 @@
 {
   "editions": [
     {
+      "date": "2026-12-18",
+      "label": "Friday, 18 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-18T08:22:53+11:00",
+      "stories": [
+        {
+          "id": "bondi-royal-commission-final-report-20261218-20261218-am",
+          "storyKey": "bondi-royal-commission-final-report-20261218",
+          "category": "Sydney & NSW",
+          "title": "Bondi royal commission’s final report is due today",
+          "summary": "Virginia Bell is due to deliver the final report of the Royal Commission on Antisemitism and Social Cohesion today. It follows 62 hearing days and will address issues including antisemitism in institutions, how authorities respond and how to strengthen social cohesion.",
+          "detail": "The findings are not yet public. Material about the attack itself will be withheld to protect criminal proceedings, so the public report will not provide a full account of what happened at Bondi.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-final-report-/107455064",
+          "published": "18 December 2026, 5:17 am AEDT",
+          "tag": "Report due"
+        },
+        {
+          "id": "garfield-road-east-construction-start-20261217-20261218-am",
+          "storyKey": "garfield-road-east-construction-start-20261217",
+          "category": "Sydney & NSW",
+          "title": "Construction starts on a $440 million north-west Sydney road upgrade",
+          "summary": "Work has begun on the 3.1 km Garfield Road East upgrade between Riverstone and Box Hill. The project will replace two lanes with a four-lane divided road and improve facilities for people walking, cycling or using public transport.",
+          "detail": "Vegetation clearing is underway and barriers are due in the coming weeks; the new road capacity is not expected until late 2029. A separate $360 million NSW commitment advances the Garfield Road West upgrade.",
+          "source": "NSW Government",
+          "url": "https://www.nsw.gov.au/ministerial-releases/garfield-road-east-upgrade-moving-ahead",
+          "published": "17 December 2026",
+          "tag": "Construction underway"
+        },
+        {
+          "id": "apple-27-4-first-public-beta-20261217-20261218-am",
+          "storyKey": "apple-27-4-first-public-beta-20261217",
+          "category": "Apple",
+          "title": "iOS 27.4 moves from developer testing to public beta",
+          "summary": "Apple has opened 27.4 testing to people enrolled in its public beta programme, including on iPhone, iPad and Apple TV. The iPhone beta adds photo search in Safari and extends Siri pace and expressivity controls to Australian English on supported devices.",
+          "detail": "The change is wider access to testing, not a general update or a confirmed fix for existing issues. If you rely on your phone for work or travel, it is reasonable to wait for the stable release.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more/",
+          "published": "17 December 2026, 10:32 am PST; 18 December, 5:32 am AEDT",
+          "tag": "Public beta"
+        },
+        {
+          "id": "tesla-round-rock-cybercab-crash-routing-20261217-20261218-am",
+          "storyKey": "tesla-round-rock-cybercab-crash-routing-20261217",
+          "category": "Tesla",
+          "title": "Tesla robotaxis take slower routes after a Texas crash",
+          "summary": "A Cybercab hit a barrier in Round Rock on 15 December. The new development is a reported routing restriction: Not a Tesla App says some local rides have resumed, but robotaxis appear to be avoiding roads signed at 45 mph or above, making trips between Round Rock and Austin difficult to book.",
+          "detail": "Tesla has not publicly confirmed how long the change will last. This concerns the US robotaxi service, not a confirmed change to supervised driving or software eligibility for Australian Model Y owners.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
+          "published": "17 December 2026, US reporting",
+          "tag": "Reported service change"
+        },
+        {
+          "id": "meta-muse-realtime-voice-developer-api-20261217-20261218-am",
+          "storyKey": "meta-muse-realtime-voice-developer-api-20261217",
+          "category": "AI",
+          "title": "Meta opens its voice model to developers",
+          "summary": "Meta has made Muse Realtime Voice available through its Model API; the model already powers voice in Muse itself. The developer release enables an app to keep a conversation going while a separate agent handles a task like looking up an account in the background.",
+          "detail": "That could help with voice support where searches interrupt the conversation, but it is an integration rather than a ready-made contact centre feature. Meta ties API access to regional and billing support; Australian access for this model was not independently confirmed.",
+          "source": "Meta AI Research",
+          "url": "https://research.meta.ai/blog/muse-realtime-voice",
+          "published": "17 December 2026",
+          "tag": "Developer release"
+        },
+        {
+          "id": "elyx-1-0-free-agent-design-editor-20261217-20261218-am",
+          "storyKey": "elyx-1-0-free-agent-design-editor-20261217",
+          "category": "AI",
+          "title": "Elyx launches a free design editor that agents can edit",
+          "summary": "The Sketch co-founders have released Elyx 1.0, a downloadable visual editor that stores designs in readable text files. Codex or Claude Code can edit those files, while you can still move and adjust elements on the canvas yourself.",
+          "detail": "The free editor is offered for Mac, Windows and Linux; the Mac version needs Apple silicon and macOS Tahoe 26 or later, and AI usage limits still apply. One idea: use a fictional brand to mock up two onboarding screens, then compare them in a workshop without sharing customer data.",
+          "source": "Elyx",
+          "url": "https://elyx.design/updates/launch",
+          "published": "17 December 2026",
+          "tag": "Released"
+        },
+        {
+          "id": "eu-tiktok-addictive-design-dsa-fine-20261217-20261218-am",
+          "storyKey": "eu-tiktok-addictive-design-dsa-fine-20261217",
+          "category": "Technology",
+          "title": "EU fines TikTok €1.91 billion over addictive design",
+          "summary": "The European Commission says TikTok failed to adequately assess and reduce risks from features including infinite scroll and autoplay, particularly for minors and vulnerable adults. It has ordered design changes, such as meaningful screen-time breaks, and says TikTok must submit a plan by May.",
+          "detail": "TikTok disputes the decision and says it will challenge it in court. This is an EU enforcement action, so it does not mean the Australian app has already changed.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502",
+          "published": "17 December 2026, 11:15 pm AEDT",
+          "tag": "EU enforcement"
+        },
+        {
+          "id": "yotpo-retailer-data-breach-dec2026-20261218-am",
+          "storyKey": "yotpo-retailer-data-breach-dec2026",
+          "category": "Technology",
+          "title": "Yotpo brings forward mandatory multi-factor authentication",
+          "summary": "Yotpo has made multi-factor authentication mandatory for all organisations from 17 December, bringing the change forward from January. It follows a breach at the reviews and loyalty provider affecting customer or order details at multiple retailers, including Kathmandu and Rip Curl, according to ABC reporting.",
+          "detail": "Staff are prompted at their next sign-in. For retail teams, this is also a reminder to check which vendors hold order data and who owns breach communications; Yotpo says payment details and passwords were not stolen.",
+          "source": "Yotpo Status",
+          "url": "https://status.yotpo.com/incidents/qw1sg9n5hjby",
+          "published": "17 December 2026, 4 pm UTC; 18 December, 3 am AEDT",
+          "tag": "Security control"
+        },
+        {
+          "id": "coles-november-cyberattack-impact-report-20261218-20261218-am",
+          "storyKey": "coles-november-cyberattack-impact-report-20261218",
+          "category": "Technology",
+          "title": "Coles disruption was wider than disclosed, ABC reports",
+          "summary": "ABC reporting on the November incident says three stores went offline and grocery distribution and refunds were affected. Two sources told the ABC that AI appears to have helped the attacker, an assessment rather than a confirmed finding from Coles.",
+          "detail": "Coles says security experts consider the incident contained and did not comment on the specific claims. This is new reporting about the earlier breach, not news of another attack or a current Coles outage.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+          "published": "18 December 2026, 5 am AEDT",
+          "tag": "New reporting"
+        },
+        {
+          "id": "trump-epstein-records-bill-veto-20261217-20261218-am",
+          "storyKey": "trump-epstein-records-bill-veto-20261217",
+          "category": "Australia & World",
+          "title": "US Congress overrides Trump’s Epstein bill veto",
+          "summary": "Both chambers voted to override the veto, turning the bill into law without President Donald Trump’s signature. It gives Epstein’s victims, state attorneys-general and members of Congress standing to sue to enforce disclosure, and narrows grounds for withholding documents.",
+          "detail": "That gives those parties a way to challenge delays, but does not mean the remaining records have already been released. Trump says he will continue opposing the measure.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-18/epstein-vote-override-veto/107514596",
+          "published": "18 December 2026, updated 7:07 am AEDT",
+          "tag": "Material update"
+        },
+        {
+          "id": "uk-burnham-house-of-lords-replacement-plan-20261217-20261218-am",
+          "storyKey": "uk-burnham-house-of-lords-replacement-plan-20261217",
+          "category": "Australia & World",
+          "title": "Burnham proposes replacing the House of Lords",
+          "summary": "UK Prime Minister Andy Burnham has proposed an indirectly elected senate representing the nations and regions of the UK. The Commons would retain its lead role in making laws, while the new chamber would scrutinise legislation.",
+          "detail": "It is a proposal, not an abolition vote: the government plans to bring forward legislation in this parliament. Buckingham Palace says it is discussing how to preserve the upper chamber’s scrutiny role.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810",
+          "published": "18 December 2026, 4 am AEDT",
+          "tag": "Proposal"
+        },
+        {
+          "id": "russia-ukraine-zaporizhzhia-kharkiv-strikes-20261217-20261218-am",
+          "storyKey": "russia-ukraine-zaporizhzhia-kharkiv-strikes-20261217",
+          "category": "Australia & World",
+          "title": "Russian strikes kill at least eight in two Ukrainian regions",
+          "summary": "Officials in Ukraine say at least eight people were killed and more than 70 wounded in attacks on Zaporizhzhia and Kharkiv. In Zaporizhzhia city, emergency workers fought a fire at an apartment block and residents fled damaged homes.",
+          "detail": "The strikes are a separate development from this week’s prisoner exchange. They underline that progress on returning detainees has not produced a wider halt in fighting.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/europe/more-than-20-injured-russian-strikes-batter-southeastern-ukraine-2026-12-17/",
+          "published": "17 December 2026",
+          "tag": "Conflict update"
+        },
+        {
+          "id": "arnold-dix-india-chinakuri-mine-rescue-20261216-20261218-am",
+          "storyKey": "arnold-dix-india-chinakuri-mine-rescue-20261216",
+          "category": "Australia & World",
+          "title": "India mine disaster toll rises to at least 33",
+          "summary": "At least 33 bodies have been recovered from the Chinakuri No. 3 mine in West Bengal, with up to 30 more workers feared trapped. Australian engineer Arnold Dix is now at the site and says restoring ventilation after the blast carries a risk of further explosions.",
+          "detail": "The recovery effort continues, but the figures for people still underground remain provisional. The higher confirmed toll and the new assessment of rescue risks are the changes since yesterday’s briefing.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-18/australian-fears-pike-river-mining-disaster-repeat-in-india/107514758",
+          "published": "18 December 2026, 3:35 am AEDT",
+          "tag": "Material update"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "label": "Thursday, 17 December 2026",
       "note": "Morning edition. Times are Sydney local unless stated.",
@@ -929,153 +1093,6 @@
           }
         ],
         "morningChecked": "2026-12-12T08:25:07+11:00"
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "label": "Friday, 11 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-11T08:27:02+11:00",
-      "stories": [
-        {
-          "id": "sydney-second-heatwave-20261211",
-          "storyKey": "sydney-second-december-heatwave-20261212",
-          "category": "Sydney & NSW",
-          "title": "A hotter weekend is heading Sydney's way",
-          "summary": "Severe heatwave conditions are forecast for Sydney this weekend, with Penrith tipped to reach 43C on Sunday, 13 December. ABC's latest forecast puts Monday's highs across Sydney between 37C and 43C, so the heat is expected to build rather than finish on Sunday.",
-          "detail": "Those are regional forecasts, not a specific prediction for Epping, and some north-eastern NSW areas face the more serious extreme heatwave category. For weekend plans, favour cooler parts of the day and check updated forecasts before heading out, particularly if travelling west.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608",
-          "published": "11 Dec, 5:09 am; updated 6:30 am AEDT",
-          "tag": "Weekend outlook"
-        },
-        {
-          "id": "narrabri-gomeroi-appeal-dismissed-20261211",
-          "storyKey": "narrabri-gas-gomeroi-federal-court-appeal-20261210",
-          "category": "Sydney & NSW",
-          "title": "Narrabri gas project clears a court hurdle, not its final approvals",
-          "summary": "The Federal Court has dismissed the Gomeroi challenge to the Native Title Tribunal's conditional approval of Santos's $3.6 billion Narrabri gas project. The ruling is a significant step for the proposed northern NSW development, which remains opposed by Gomeroi traditional owners.",
-          "detail": "It does not mean construction is beginning: Santos says petroleum leases, pipeline licences, secondary approvals and corporate approvals still remain, alongside market conditions. The tribunal's conditions require the project's gas to go to the domestic market, making the next approval and investment decisions relevant to Australia's supply debate.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-10/federal-court-dimisses-gomeroi-appeal-santos-narrabri-gas/107485268",
-          "published": "10 Dec, 5:33 pm; updated 6:23 pm AEDT",
-          "tag": "Energy and native title"
-        },
-        {
-          "id": "grok-bot-apple-watch-release-20261211",
-          "storyKey": "grok-bot-watchos-app-launch-20261210",
-          "category": "Apple",
-          "title": "Grok Bot arrives on Apple Watch",
-          "summary": "Grok Bot now has an Apple Watch app, bringing voice conversations with a bot to your wrist rather than requiring the iPhone interface. 9to5Mac reports that it includes a call button, text responses and controls to mute or end the conversation.",
-          "detail": "This is a released app update, not a rumour, and the Australian App Store listing now includes Apple Watch support. Update the iPhone app and check the watch app's requirements before trying it; this is a separate development from the Apple Health connection covered earlier this week, not a new watchOS system release.",
-          "source": "9to5Mac; Australian App Store",
-          "url": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/",
-          "published": "10 Dec, 1:01 pm PST, equivalent to 11 Dec, 8:01 am AEDT",
-          "tag": "Available app update"
-        },
-        {
-          "id": "cybercab-miami-public-rides-20261211",
-          "storyKey": "tesla-cybercab-miami-public-launch-20261210",
-          "category": "Tesla",
-          "title": "Cybercab rides open to the public in Miami",
-          "summary": "Tesla opened public Cybercab rides in Miami on Thursday morning US time, extending its purpose-built, two-seat vehicle beyond Texas. Tesla's support page now confirms Cybercab availability in limited areas of Miami, Austin and Dallas, rather than merely announcing a future launch.",
-          "detail": "Miami already had Model Y Robotaxi rides, so the change is the arrival of Cybercab, not the city's first Tesla ride service, and Tesla says vehicle assignment depends on availability and group size. This remains a US service development: it does not confirm an Australian launch or add autonomous operation to your privately owned Model Y.",
-          "source": "Tesla support; EV launch reporting",
-          "url": "https://www.tesla.com/support/robotaxi/cybercab",
-          "published": "Miami launch: 10 Dec, about 11 am EST; availability checked 11 Dec AEDT",
-          "tag": "US service launch"
-        },
-        {
-          "id": "claude-duet-general-availability-20261211",
-          "storyKey": "claude-duet-waitlist-lifted-20261210",
-          "category": "AI",
-          "title": "Claude Duet drops its waitlist, including for Australia",
-          "summary": "Anthropic has taken Claude Duet out of research preview and removed its waitlist for Pro, Max, Ultra and Team subscribers in more than 150 countries, including Australia. Its standalone agent works across connected tools and a cloud browser, with apps for iOS, Android, Mac and the web; Enterprise access is still a private beta.",
-          "detail": "It can prepare meeting briefs and follow-up drafts proactively, reusing your Claude skills and connections, but shares your plan's usage limits rather than providing unlimited extra work. Suggested experiment for your CSM workflow: connect only approved material for one account, request a pre-meeting brief and action list, and require review before any customer message is sent.",
-          "source": "Anthropic",
-          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-          "published": "10 Dec 2026",
-          "tag": "Released, paid plans"
-        },
-        {
-          "id": "adobe-claude-interactive-images-20261211",
-          "storyKey": "adobe-ai-connectors-interactive-image-editing-20261210",
-          "category": "AI",
-          "title": "Adobe adds hands-on image adjustments inside Claude",
-          "summary": "Adobe's updated Claude connector now lets you adjust images in an interactive editor alongside the chat on web and desktop, including saturation, contrast, lighting and tone. Adobe says the connector supports free and paid Claude plans, with guest access or Adobe sign-in for additional capabilities.",
-          "detail": "No Australian exclusion is stated for this Claude update, but Adobe's separate new Muse integration is US-only initially, so don't confuse the two rollouts. Suggested use: refine a campaign mock-up for a client presentation with direct controls, rather than repeatedly asking the assistant to reinterpret the whole image.",
-          "source": "Adobe",
-          "url": "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors",
-          "published": "10 Dec 2026",
-          "tag": "Released connector update"
-        },
-        {
-          "id": "bunnings-third-party-database-access-20261211",
-          "storyKey": "bunnings-third-party-records-cyber-incident-20261211",
-          "category": "Technology",
-          "title": "Bunnings investigates access to about 70,000 records",
-          "summary": "Wesfarmers says it is investigating unauthorised access to a third-party Bunnings database containing roughly 70,000 customer and supplier records. Names, email addresses and some phone numbers were involved; its initial investigation found no access to credit card details, dates of birth, transaction histories or passwords.",
-          "detail": "The investigation is ongoing, and 70,000 records should not be read as a confirmed count of unique affected people. This is a new incident, separate from the Woolworths updates already covered; if an unexpected Bunnings message arrives, verify it through official channels rather than trusting a convincing name or email address.",
-          "source": "ABC News live coverage",
-          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-          "published": "11 Dec, live coverage from 7:32 am; Bunnings update 7:38 am AEDT",
-          "tag": "Investigation ongoing"
-        },
-        {
-          "id": "israel-eisenkot-sworn-in-20261211",
-          "storyKey": "israel-eisenkot-coalition-formation-declaration-20261206",
-          "category": "Australia & World",
-          "title": "Eisenkot is sworn in, ending Netanyahu's latest term",
-          "summary": "Gadi Eisenkot has been sworn in as Israeli prime minister after his five-party coalition won a parliamentary confidence vote by 58 to 50. This is the decisive change from the coalition-formation claim covered earlier this week: parliament has now approved the government and Benjamin Netanyahu has been replaced.",
-          "detail": "Some members of the 120-seat Knesset were absent or abstained, and Netanyahu has promised to bring the new coalition down. The transfer is a major political development, but it should not be mistaken for a peace agreement or an end to the region's conflicts.",
-          "source": "ABC News / AP",
-          "url": "https://www.abc.net.au/news/2026-12-11/israeli-parliament-vote-new-gadi-eisenkot-government/107487112",
-          "published": "11 Dec, 6:45 am; updated 7:37 am AEDT",
-          "tag": "Government change"
-        },
-        {
-          "id": "putin-kaliningrad-pledge-20261211",
-          "storyKey": "putin-kaliningrad-military-expansion-pledge-20261210",
-          "category": "Australia & World",
-          "title": "Putin pledges more military assets near NATO borders",
-          "summary": "Vladimir Putin used his annual press conference to promise additional military assets in Kaliningrad, Russia's enclave bordering Poland and Lithuania. The pledge adds another point of tension with NATO, separate from the earlier US debate over support for Ukraine.",
-          "detail": "The distinction is between an announced intention and a verified deployment: the report does not establish that the extra assets have arrived or provide a firm timetable. Claims used by Moscow to justify the move should likewise not be treated as independently established facts.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-11/vladimir-putin-holds-end-of-year-press-conference/107486996",
-          "published": "11 Dec, 1:04 am; updated 7:02 am AEDT",
-          "tag": "European security"
-        },
-        {
-          "id": "aged-care-hospital-patients-national-20261211",
-          "storyKey": "national-stranded-aged-care-patients-ministers-20261211",
-          "category": "Australia & World",
-          "title": "Almost 4,000 older Australians cannot leave hospital",
-          "summary": "New national figures put the number of medically cleared older people stuck in hospital without suitable care at approximately 3,894, up more than 60% from September 2025. State and territory health ministers meet in Adelaide today, pressing Canberra for action on aged care capacity.",
-          "detail": "This adds a national discharge bottleneck to yesterday's NSW emergency department figures, rather than repeating those waiting-time statistics. The Commonwealth says states must do more to run their hospitals, and no agreement from today's meeting had been reported at this check.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-11/aged-care-patients-stranded-in-australian-hospitals/107486706",
-          "published": "11 Dec, 6:25 am; updated 7:43 am AEDT",
-          "tag": "Health ministers meet today"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-11T17:02:55+11:00",
-        "stories": [
-          {
-            "id": "australia-myefo-2026-27-update-20261211-pm",
-            "storyKey": "australia-myefo-2026-27-update-20261211",
-            "category": "Australia & World",
-            "title": "Midyear budget freezes NDIS plans and price caps",
-            "summary": "The federal government will pause increases to NDIS participant plans and most provider price caps for a year from July 2027, as part of its midyear budget update.",
-            "detail": "The government says the pause will save $3.5 billion over the forward estimates, with supported independent living services excluded from the price cap freeze. The update forecasts a $25.1 billion deficit for 2026-27, smaller than expected in May, while deficits across the following three years are projected to be larger.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-11/mid-year-budget-contains-spending-cuts-ahead-of-hard-times/107485244",
-            "published": "11 December 2026, 8:30 am",
-            "tag": "Federal budget"
-          }
-        ],
-        "morningChecked": "2026-12-11T08:27:02+11:00"
       }
     }
   ]
