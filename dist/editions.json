@@ -126,7 +126,50 @@
           "tag": "Rescue operation"
         }
       ],
-      "checked": "2026-12-17T08:26:31+11:00"
+      "checked": "2026-12-17T08:26:31+11:00",
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-17T17:04:42+11:00",
+        "stories": [
+          {
+            "id": "david-jones-four-additional-closures-20261217-pm",
+            "storyKey": "david-jones-additional-store-closures-dec2026",
+            "category": "Australia & World",
+            "title": "David Jones to close four more stores",
+            "summary": "Receivers have decided to close four additional David Jones stores in Adelaide, Brisbane and Melbourne. The retail workers’ union says more than 500 further jobs are set to go.",
+            "detail": "The new sites are Adelaide Central Plaza, Indooroopilly, Carindale and Southland. Final trading dates have not been confirmed, and the administrators are still seeking a buyer for the business.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922",
+            "published": "17 December, 2:52 pm; updated 4:47 pm AEDT",
+            "tag": "Retail"
+          },
+          {
+            "id": "australia-november2026-unemployment-20261217-pm",
+            "storyKey": "australia-labour-force-november2026-release",
+            "category": "Australia & World",
+            "title": "Unemployment dips, but full-time jobs fall",
+            "summary": "Australia’s unemployment rate edged down from 4.9% to 4.8% in November, according to new seasonally adjusted figures. Employment rose by 17,900, but the increase was entirely in part-time work.",
+            "detail": "Full-time employment fell by 41,800 while part-time employment increased by 59,700. The mix points to a softer labour market despite the lower headline unemployment rate.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
+            "published": "17 December, 11:49 am; updated 2:42 pm AEDT",
+            "tag": "Jobs data"
+          },
+          {
+            "id": "trump-epstein-records-bill-veto-20261217-pm",
+            "storyKey": "trump-epstein-records-bill-veto-20261217",
+            "category": "Australia & World",
+            "title": "Trump vetoes bill seeking further Epstein file releases",
+            "summary": "US President Donald Trump has vetoed legislation intended to require the release of more records concerning Jeffrey Epstein. Trump called the bill unconstitutional, while congressional leaders are considering an attempt to override his veto.",
+            "detail": "An override would require the necessary votes in both chambers of Congress. That process has not yet happened, so the bill’s ultimate outcome remains uncertain.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-17/trump-vetoes-legislation-requiring-release-of-epstein-files/107513404",
+            "published": "17 December, 4:10 pm; updated 4:41 pm AEDT",
+            "tag": "United States"
+          }
+        ],
+        "morningChecked": "2026-12-17T08:26:31+11:00"
+      }
     },
     {
       "date": "2026-12-16",
