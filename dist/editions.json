@@ -162,7 +162,51 @@
           "published": "18 December 2026, 3:35 am AEDT",
           "tag": "Material update"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-18T17:02:40+11:00",
+        "stories": [
+          {
+            "id": "bondi-royal-commission-report-released-20261218-pm",
+            "storyKey": "bondi-royal-commission-final-report-20261218",
+            "updatesStoryId": "bondi-royal-commission-final-report-20261218-20261218-am",
+            "category": "Sydney & NSW",
+            "title": "Bondi royal commission releases 74 recommendations",
+            "summary": "The final report is now public, and the federal government says it supports all 74 recommendations in principle. They include armed rapid response capacity for police forces and Commonwealth funding for necessary security at Jewish community sites while the threat remains elevated.",
+            "detail": "Commissioner Virginia Bell found police resources at the Bondi event were inadequate and the firearms licensing process flawed. She found no reasonable basis to conclude that extra counterterrorism resources would have prevented the attack.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684",
+            "published": "18 December 2026, 11:09 am, updated 3:53 pm AEDT",
+            "tag": "Report released"
+          },
+          {
+            "id": "qld-justice-breach-199-victims-20261218-pm",
+            "storyKey": "queensland-justice-teams-impersonation-breach-dec2026",
+            "category": "Technology",
+            "title": "Queensland justice breach affected data on 199 victims",
+            "summary": "Queensland now says an initial review identified confidential information about 199 crime victims among more than 11,600 files accessed in its justice department phishing breach. Earlier reporting had identified at least 12 victims or witnesses whose information was accessed.",
+            "detail": "The attorney-general says there is no evidence at this stage that the information has been released. Authorities are contacting those affected and further reviews are underway, so the number could change.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980",
+            "published": "18 December 2026, 4:53 pm AEDT",
+            "tag": "Breach update"
+          },
+          {
+            "id": "victoria-labor-williams-leader-20261218-pm",
+            "storyKey": "victoria-labor-gabrielle-williams-leadership-20261218",
+            "category": "Australia & World",
+            "title": "Gabrielle Williams elected Victorian Labor leader",
+            "summary": "Former deputy premier Gabrielle Williams has been chosen to lead Victorian Labor, with Natalie Suleyman as deputy, following the party’s election defeat.",
+            "detail": "Labor has nine MPs across both houses and the Greens will form the official opposition. Williams says rebuilding trust with voters is the new leadership team’s central task.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-18/gabrielle-williams-named-new-victorian-labor-leader/107515548",
+            "published": "18 December 2026, 12:40 pm, updated 4:24 pm AEDT",
+            "tag": "State politics"
+          }
+        ],
+        "morningChecked": "2026-12-18T08:22:53+11:00"
+      }
     },
     {
       "date": "2026-12-17",
