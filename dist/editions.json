@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2026-12-19",
+      "label": "Saturday, 19 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-19T08:21:36+11:00",
+      "stories": [
+        {
+          "id": "nsw-pre-christmas-heatwave-forecast-20261219-20261219-am",
+          "storyKey": "nsw-pre-christmas-heatwave-forecast-20261219",
+          "category": "Sydney & NSW",
+          "title": "Another burst of heat is forecast before Christmas",
+          "summary": "The next hot spell is expected to reach NSW on Tuesday or Wednesday. ABC meteorologist Tom Saunders puts Wednesday’s forecast at 34°C in Sydney and around 40°C in Western Sydney, with parts of south-east NSW rated for severe heatwave conditions.",
+          "detail": "The Bureau of Meteorology’s Epping forecast is for 35°C on Tuesday and 38°C on Wednesday, with a chance of a storm on Wednesday. If you’re planning a long ride or outdoor jobs, the earlier part of the day is likely to be more comfortable; check the forecast again before heading out.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
+          "published": "19 December 2026, 5 am AEDT",
+          "tag": "Forecast"
+        },
+        {
+          "id": "bondi-royal-commission-final-report-20261218-20261219-am",
+          "storyKey": "bondi-royal-commission-final-report-20261218",
+          "category": "Sydney & NSW",
+          "title": "Gun buyback still faces resistance after Bondi findings",
+          "summary": "The first responses to the final report show that the commission’s backing for a national gun buyback has not broken the deadlock. The federal Coalition has ruled out support, while Victoria and South Australia say they will consider the findings.",
+          "detail": "NSW and the ACT remain the only jurisdictions with deals under the Commonwealth scheme, although WA has run its own buyback. The recommendation has not automatically extended the NSW arrangements to other states.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-19/royal-commission-vindicates-albanese-gun-buyback-push/107517144",
+          "published": "19 December 2026, 8:09 am AEDT",
+          "tag": "Policy response"
+        },
+        {
+          "id": "wests-tigers-arlc-board-intervention-20261218-20261219-am",
+          "storyKey": "wests-tigers-arlc-board-intervention-20261218",
+          "category": "Sydney & NSW",
+          "title": "NRL intervenes in Wests Tigers board dispute",
+          "summary": "The Australian Rugby League Commission will appoint two directors to a reshaped six-person Wests Tigers board after months of infighting. Holman Barnes Group keeps two seats but loses its previous board control; Balmain and Western Suburbs each get one.",
+          "detail": "Stadium decisions will require NRL approval. That gives the league a direct say over decisions affecting home games in places such as Campbelltown and Leichhardt, but does not itself change where matches are played.",
+          "source": "ABC News / AAP",
+          "url": "https://www.abc.net.au/news/2026-12-18/pvl-intervenes-to-end-wests-tigers-boardroom-dramas/107518068",
+          "published": "18 December 2026, 4:13 pm AEDT",
+          "tag": "Club governance"
+        },
+        {
+          "id": "iphone-18-air2-18e-dummy-design-rumour-20261218-20261219-am",
+          "storyKey": "iphone-18-air2-18e-dummy-design-rumour-20261218",
+          "category": "Apple",
+          "title": "Rumour: dummy units hint at three new iPhone designs",
+          "summary": "New dummy models reported by 9to5Mac suggest the base iPhone 18 may have separate camera lenses rather than a shared raised platform. The iPhone 18e mock-up points to a larger 6.3-inch display and Dynamic Island, while the Air 2 mock-up shows a second rear camera.",
+          "detail": "These are unverified physical mock-ups, not working phones or Apple specifications. They give a sense of possible design changes, but not enough to make a purchase decision or assume a release date.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/",
+          "published": "18 December 2026, 5:23 am PST; 19 December, 12:23 am AEDT",
+          "tag": "Rumour"
+        },
+        {
+          "id": "tesla-fsd-v14-lite-ai3-australia-new-zealand-20261218-20261219-am",
+          "storyKey": "tesla-fsd-v14-lite-ai3-australia-new-zealand-20261218",
+          "category": "Tesla",
+          "title": "Tesla starts Australian FSD v14 Lite rollout for older cars",
+          "summary": "Tesla says it has started rolling out Full Self-Driving (Supervised) v14 Lite to AI3, also known as Hardware 3, Model 3 and Model Y owners in Australia and New Zealand. It is the local rollout of the lighter build for older hardware, not simply an announcement that it is in development.",
+          "detail": "Delivery is staged and Tesla has not set out which full v14 features made it into the local Lite build. For a Model Y, check the fitted hardware, software and FSD entitlement in the car or app; the driver still needs to supervise and be ready to take over.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5216/tesla-releases-fsd-v14-lite-in-australia-new-zealand",
+          "published": "18 December 2026; Tesla AU/NZ announced the rollout at 7:30 am AEDT",
+          "tag": "Australian rollout"
+        },
+        {
+          "id": "tesla-australia-supercharger-waitlist-20261218-20261219-am",
+          "storyKey": "tesla-australia-supercharger-waitlist-20261218",
+          "category": "Tesla",
+          "title": "Virtual queues reach 27 Australian Supercharger sites",
+          "summary": "Tesla has introduced a Supercharger waitlist at selected Australian sites, including 11 in NSW, ahead of holiday travel. At a participating site, an eligible Tesla navigating to a busy charger can be added automatically; other EV drivers can use the Tesla app where the site is open to them.",
+          "detail": "A stall is allocated when it is your turn, with three minutes to reach it and plug in. For a Model Y road trip, check the site and your software in advance: this manages the queue, but does not create extra stalls or reserve a charger at every stop.",
+          "source": "The Driven",
+          "url": "https://thedriven.io/2026/12/18/tesla-introduces-waitlist-for-selected-australian-superchargers-ahead-of-holiday-rush/",
+          "published": "18 December 2026",
+          "tag": "Selected Australian sites"
+        },
+        {
+          "id": "openai-gpt-live-1-2-full-duplex-video-20261218-20261219-am",
+          "storyKey": "openai-gpt-live-1-2-full-duplex-video-20261218",
+          "category": "AI",
+          "title": "ChatGPT Voice can follow live video while it speaks",
+          "summary": "OpenAI has released GPT-Live-1.2, restoring camera and screen sharing to the newer Voice experience on iOS and Android. The model can keep processing a live feed as it listens and replies, so you can scroll or move the camera without pausing to describe every change.",
+          "detail": "Mobile video is available on Plus, Pro, Business and Enterprise; Free and Go get the Quip voice model instead. One idea for meeting prep: share a dummy product demo on your phone and ask it to flag where a first-time customer might get lost, without exposing live customer data.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "published": "18 December 2026, US release",
+          "tag": "Released"
+        },
+        {
+          "id": "openai-dots-watch-iphone-plugins-mac-menu-20261217-20261219-am",
+          "storyKey": "openai-dots-watch-iphone-plugins-mac-menu-20261217",
+          "category": "AI",
+          "title": "ChatGPT Dots arrive on Apple Watch and connect to iPhone apps",
+          "summary": "The new Watch app lets eligible users read Dot messages, dictate replies and start a voice call from their wrist. Dots can also connect to supported iPhone apps such as Reminders, Home and Contacts, and can be accessed from the Mac menu bar.",
+          "detail": "Watch access is rolling out globally for eligible adults on Plus, Pro or Business with an active Dot and watchOS 26 or later, but not on Enterprise or workspaces requiring single sign-on. The Watch app is for Dots, not ordinary ChatGPT conversations.",
+          "source": "OpenAI Help Centre",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "published": "17 December 2026, US release; reported 18 December at 1:58 pm AEDT",
+          "tag": "Rolling out"
+        },
+        {
+          "id": "bennell-pegg-esa-iss-funding-bid-rejected-20261218-20261219-am",
+          "storyKey": "bennell-pegg-esa-iss-funding-bid-rejected-20261218",
+          "category": "Technology",
+          "title": "Australia’s bid to send Katherine Bennell-Pegg to the ISS falls through",
+          "summary": "The European Space Agency rejected Australia’s final funding bid for astronaut Katherine Bennell-Pegg to join its 2028 EPIC mission to the International Space Station. The federal government also declined separate offers from private space company Vast.",
+          "detail": "A seat would have made Bennell-Pegg the first person to fly to space under the Australian flag. The decision closes these proposed routes to the station, not every possibility of a future flight.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318",
+          "published": "18 December 2026, 5:05 pm AEDT",
+          "tag": "Mission bid rejected"
+        },
+        {
+          "id": "ukraine-crimean-bridge-strike-december-ceasefires-20261218-20261219-am",
+          "storyKey": "ukraine-crimean-bridge-strike-december-ceasefires-20261218",
+          "category": "Australia & World",
+          "title": "Crimean Bridge traffic disrupted ahead of planned holiday truces",
+          "summary": "A strike on the bridge linking Russia to annexed Crimea temporarily stopped traffic, according to the Russia-installed regional leader. Rail services resumed on Friday, but the extent of the damage was unclear and Ukraine had not immediately commented, Reuters reports.",
+          "detail": "The first of three planned 48-hour holiday ceasefires is due to begin on 24 December. Neither side had said whether the strike would affect that plan; it is not a ceasefire already in effect.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/",
+          "published": "18 December 2026, European reporting",
+          "tag": "Developing"
+        },
+        {
+          "id": "berlin-eight-nations-commercial-shipping-20261218-20261219-am",
+          "storyKey": "berlin-eight-nations-commercial-shipping-20261218",
+          "category": "Australia & World",
+          "title": "Eight countries call for an end to attacks on commercial ships",
+          "summary": "Foreign ministers meeting in Berlin called for an end to attacks on commercial vessels after discussing threats to routes through the Strait of Hormuz, the Red Sea and the Black Sea. Germany hosted counterparts from Britain, France, Italy, Egypt, Pakistan, Saudi Arabia and Turkey.",
+          "detail": "The statement does not establish a truce or guarantee safe passage for vessels. Iran questioned the good faith of the talks, so the immediate outcome is a shared diplomatic position rather than a settlement.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
+          "published": "18 December 2026, European reporting",
+          "tag": "Diplomacy"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "label": "Friday, 18 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -1002,141 +1142,6 @@
           }
         ],
         "morningChecked": "2026-12-13T08:22:20+11:00"
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "label": "Saturday, 12 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-12T08:25:07+11:00",
-      "stories": [
-        {
-          "id": "nsw-lake-heights-childcare-suspension-20261212",
-          "storyKey": "nsw-little-scholars-lake-heights-suspension-dec2026",
-          "category": "Sydney & NSW",
-          "title": "NSW regulator suspends childcare centre over safety concerns",
-          "summary": "ABC reports this morning that Little Scholars Academy Lake Heights, near Wollongong, has been suspended for three months by the NSW Early Learning Commission. The suspension took effect on Monday after parents and staff raised concerns, including failures to report incidents involving harm to children.",
-          "detail": "The regulator has received 13 complaints and says its investigation continues, so the allegations should not be treated as completed findings against individual educators. Families needing alternative care are being directed to the government's Starting Blocks service or the commission; this concerns the Lake Heights centre, not every service with a similar name.",
-          "source": "ABC Illawarra",
-          "url": "https://www.abc.net.au/news/2026-12-12/little-scholars-academy-child-safety-risk-suspension/107483838",
-          "published": "12 Dec, 6:29 am AEDT; suspension took effect 7 Dec",
-          "tag": "New reporting, investigation ongoing"
-        },
-        {
-          "id": "bondi-lifesaving-training-lessons-20261212",
-          "storyKey": "bondi-attack-lifesaving-training-wellbeing-changes-20261212",
-          "category": "Sydney & NSW",
-          "title": "Bondi rescue lessons reshape surf lifesaving support",
-          "summary": "New anniversary reporting details how the response to the Bondi attack is informing changes across surf lifesaving clubs, including wellbeing advocates for volunteers dealing with critical incidents. The national training manual is also being updated, according to a Bondi lifesaver interviewed by ABC.",
-          "detail": "More than 100 Bondi and North Bondi members responded to the December 2025 attack, using rescue boards as stretchers and existing first-aid equipment on land. The development here is the training and support response now being described, not a new attack or another commemoration announcement: it recognises that volunteers' responsibilities can extend well beyond the water.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-12/surf-lifesavers-who-helped-bondi-terror-attack-victims-reflect/107486582",
-          "published": "12 Dec, 6:06 am AEDT",
-          "tag": "Training and volunteer support"
-        },
-        {
-          "id": "tesla-intel-performance-measurements-20261212",
-          "storyKey": "tesla-2026-44-3-2-intel-performance-measurements-20261211",
-          "category": "Tesla",
-          "title": "New measurements show faster cameras on older Intel Teslas",
-          "summary": "Not a Tesla App reports owner measurements showing noticeably quicker camera launches with software 2026.44.3.2, particularly on Intel-based cars. In one frame-by-frame comparison, the indicator camera's opening time fell from about 300 milliseconds to about 100 milliseconds, with a smoother reversing-camera animation too.",
-          "detail": "These are owner observations reported on Friday, not Tesla's guaranteed performance figures or a newly released software version, and the proposed Linux-related explanation remains an interpretation. Model Y appears among the version's supported models, but Australian delivery to your particular car is unconfirmed: check its installed version and infotainment processor rather than assuming these Intel results apply.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5174/tesla-intel-cars-gain-drastically-improved-performance",
-          "published": "11 Dec 2026; new performance reporting on existing software",
-          "tag": "Owner measurements, rollout varies"
-        },
-        {
-          "id": "openai-gpt63-astra-launch-20261212",
-          "storyKey": "openai-gpt63-astra-launch-20261211",
-          "category": "AI",
-          "title": "GPT-6.3 Astra starts rolling out, with audio and video understanding",
-          "summary": "OpenAI has launched GPT-6.3 Astra across ChatGPT, Codex and the API, saying it improves professional work and can understand motion and sound directly rather than relying only on transcripts or still images. Rollout starts with Plus, Pro, Business, Edu and Enterprise users; Australia is a supported market, although rollout does not mean every account gets immediate access.",
-          "detail": "OpenAI says Plus, Pro and Business usage allowances are three times those for GPT-6.2 Astra, while a new persistent mode in Codex and the Responses API supports longer-running tasks. Suggested CSM experiment: use an approved, non-sensitive meeting recording to compare its action list with a transcript-only summary, asking it to distinguish explicit commitments from inferred follow-ups and reviewing the result before sharing with a customer.",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-          "published": "Announced 11 Dec US time, overnight into 12 Dec AEDT",
-          "tag": "Released, staged rollout"
-        },
-        {
-          "id": "david-jones-loyalty-data-breach-20261212",
-          "storyKey": "david-jones-rewards-data-breach-dec2026",
-          "category": "Technology",
-          "title": "David Jones confirms a loyalty-data breach and voucher restrictions",
-          "summary": "David Jones confirmed on Friday evening that customer data, including names and email addresses, was accessed in an attack involving its loyalty programme. The retailer says financial data was not included, but investigations into the full extent of access are continuing and affected customers will be contacted directly.",
-          "detail": "As a precaution, in-store redemption of emailed David Jones Rewards vouchers is suspended; online and app redemptions remain available. This is a separate incident from yesterday's Bunnings report, even though ABC is covering both in the same live page, and the practical change for shoppers is to check how their voucher can be redeemed before visiting a store.",
-          "source": "ABC News live coverage",
-          "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-          "published": "David Jones update: 11 Dec, 8:43 pm AEDT",
-          "tag": "New retailer incident"
-        },
-        {
-          "id": "immigration-systems-passport-exposure-20261212",
-          "storyKey": "six-country-immigration-systems-passport-exposure-20261211",
-          "category": "Technology",
-          "title": "Passport-data exposure prompts UK investigation",
-          "summary": "The UK is investigating potential exposure of travellers' passport, visa and other records after a researcher identified security flaws in immigration systems across six countries, including Fiji and Sri Lanka. The researcher says millions of people were potentially exposed, with high-profile passport examples illustrating the scale rather than defining who was affected.",
-          "detail": "The flaws have reportedly been fixed, and Nigeria says its underlying incident occurred in 2025, so this is a new disclosure and investigation, not proof of six fresh attacks overnight. Australian passport holders are not confirmed as a group to have been affected, and potential access should not be confused with verified misuse of everyone's records.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-12/passport-data-may-have-been-breached/107491686",
-          "published": "12 Dec, 12:25 am AEDT",
-          "tag": "Disclosure, scope still uncertain"
-        },
-        {
-          "id": "ukraine-january-ceasefire-announcement-20261212",
-          "storyKey": "ukraine-january2027-ceasefire-announcement-and-strikes-20261211",
-          "category": "Australia & World",
-          "title": "Moscow backs a January ceasefire announcement, Kyiv has not agreed",
-          "summary": "Donald Trump says Vladimir Putin has agreed to a ceasefire over New Year and Orthodox Christmas in early January, and Moscow has confirmed the announcement. Ukraine has not confirmed its agreement, so this is not yet a mutually accepted ceasefire or a pause already in force.",
-          "detail": "It follows Russian strikes that killed 25 people on buses in Zaporizhzhia and a separate Kyiv car bombing that killed four, including a senior Ukrainian commander. The reported 29 deaths cover those two separate incidents; Ukraine blames Russia for the car bomb, while Russian officials had not immediately commented on that allegation.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690",
-          "published": "12 Dec, 4:31 am; updated 6:54 am AEDT",
-          "tag": "Announcement, not an agreed peace deal"
-        },
-        {
-          "id": "home-battery-rebate-cuts-details-20261212",
-          "storyKey": "cheaper-home-batteries-rebate-changes-dec2026",
-          "category": "Australia & World",
-          "title": "Home battery rebates will taper faster from April",
-          "summary": "Details of Friday's budget changes show the home battery rebate will shrink more quickly from April 2027, with certificate rates stepping down quarterly rather than every six months. From then, the discount will cover only the first 25kWh of capacity, down from 50kWh, although systems up to 100kWh can remain eligible.",
-          "detail": "This is a distinct household-energy measure from the NDIS changes in yesterday's afternoon edition, not the end of all battery support. For anyone comparing a Powerwall or another home battery, the installation date and usable capacity matter: ask for an itemised quote using the applicable rebate rules rather than assuming today's advertised discount will still apply next year.",
-          "source": "ABC News; DCCEEW announcement checked",
-          "url": "https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366",
-          "published": "12 Dec, 6:11 am AEDT; policy announced 11 Dec",
-          "tag": "Future rebate changes"
-        },
-        {
-          "id": "racism-inquiry-action-demands-20261212",
-          "storyKey": "federal-first-nations-racism-inquiry-recommendations-dec2026",
-          "category": "Australia & World",
-          "title": "First Nations leaders call for action on racism inquiry",
-          "summary": "First Nations leaders are urging Canberra to implement the federal racism inquiry's 34 recommendations, including truth-telling, stronger protections against extremist violence and measures addressing workplace discrimination. The inquiry also calls for better recording of racist motives in violent offences and closer cooperation with communities on security.",
-          "detail": "These are recommendations and demands for action, not a package of measures already enacted. Organisers say next month's Boorloo/Perth Invasion Day rally will proceed following this year's alleged attempted bombing, making practical protection for public gatherings an immediate test alongside the longer-term reforms.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-12/indigenous-leaders-call-for-action-on-racism-inquiry-findings/107474430",
-          "published": "12 Dec, 5:53 am AEDT",
-          "tag": "Inquiry recommendations"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-12T16:58:06+11:00",
-        "stories": [
-          {
-            "id": "victoria-eureka-one-nation-preference-result-20261212-pm",
-            "storyKey": "victoria-eureka-one-nation-preference-result-20261212",
-            "category": "Australia & World",
-            "title": "One Nation takes second Victorian lower house seat",
-            "summary": "The completed preference count in Eureka puts One Nation candidate Paul Ballinger ahead with 57.2 per cent, and ABC reports he has won the regional Victorian seat.",
-            "detail": "The Greens finished second after overtaking Labor in the preference distribution, unseating former Labor minister Michaela Settle. The result gives One Nation its second seat in the 88-member Legislative Assembly; electoral commission figures remain provisional pending formal declaration.",
-            "source": "ABC News; Victorian Electoral Commission results checked",
-            "url": "https://www.abc.net.au/news/2026-12-12/victorian-election-one-nation-wins-second-seat/107492744",
-            "published": "12 December 2026, 2:39 pm AEDT",
-            "tag": "Victorian election"
-          }
-        ],
-        "morningChecked": "2026-12-12T08:25:07+11:00"
       }
     }
   ]
