@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2026-12-20",
+      "label": "Sunday, 20 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-20T08:22:35+11:00",
+      "stories": [
+        {
+          "id": "sydney-earthshot-prize-host-2027-announcement-20261219-20261220-am",
+          "storyKey": "sydney-earthshot-prize-host-2027-announcement-20261219",
+          "category": "Sydney & NSW",
+          "title": "Sydney will host the 2027 Earthshot Prize",
+          "summary": "Sydney has been named host of next year’s Earthshot Prize, the first time the environmental awards will be held in Australia. Organisers say the event will showcase work from Australia, New Zealand and Pacific Island nations, with five winners each receiving £1 million to expand their projects.",
+          "detail": "The host city is confirmed. Prince William is expected to attend, but that is not the same as a confirmed royal itinerary.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576",
+          "published": "20 December 2026, 12:01 am AEDT",
+          "tag": "Host city confirmed"
+        },
+        {
+          "id": "william-tyrrell-inquest-findings-due-20261221-20261220-am",
+          "storyKey": "william-tyrrell-inquest-findings-due-20261221",
+          "category": "Sydney & NSW",
+          "title": "William Tyrrell inquest findings are due on Monday",
+          "summary": "Deputy State Coroner Harriet Grahame is expected to deliver her findings on 21 December, more than 12 years after three-year-old William disappeared in Kendall on the NSW Mid North Coast. The hearings ran from 2019 to 2024.",
+          "detail": "The coroner is expected to address whether the evidence shows William has died. The findings have not yet been released, and no outcome should be assumed ahead of Monday.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968",
+          "published": "20 December 2026, 6:21 am AEDT",
+          "tag": "Findings pending"
+        },
+        {
+          "id": "nsw-holiday-road-safety-two-fatal-crashes-20261219-20261220-am",
+          "storyKey": "nsw-holiday-road-safety-two-fatal-crashes-20261219",
+          "category": "Sydney & NSW",
+          "title": "NSW police urge patience on holiday roads after three deaths",
+          "summary": "Three people died in two separate crashes on Friday evening: two drivers on the Barton Highway near Jeir and a passenger in a rollover at Rutherford in the Hunter. Police are investigating both crashes and have not established their causes.",
+          "detail": "Highway Patrol is asking holiday travellers to be patient and courteous. If you’re leaving Sydney for Christmas, allow time for delays and breaks instead of relying on the original arrival estimate.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-19/three-people-dead-nsw-roads-holiday-warning/107519746",
+          "published": "19 December 2026, 1:48 pm AEDT",
+          "tag": "Holiday travel"
+        },
+        {
+          "id": "apple-motion-dismiss-openai-counterclaims-20261218-20261220-am",
+          "storyKey": "apple-motion-dismiss-openai-counterclaims-20261218",
+          "category": "Apple",
+          "title": "Apple asks court to dismiss OpenAI’s counterclaims",
+          "summary": "Apple has moved to dismiss all 12 counterclaims in its dispute with OpenAI, including allegations about trade secrets and supplier relationships. Its filing cites arguments OpenAI made when it defended itself against earlier claims from xAI.",
+          "detail": "This is a request, not a ruling, and Apple’s original lawsuit is separate from the motion. A hearing on the dismissal bid is scheduled for 25 February 2027; the filing does not announce any change to Apple products or OpenAI integration.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/",
+          "published": "18 December 2026, 5:54 pm PST; 19 December, 12:54 pm AEDT",
+          "tag": "Court filing"
+        },
+        {
+          "id": "tesla-fsd-v14-lite-ai3-australia-new-zealand-20261218-20261220-am",
+          "storyKey": "tesla-fsd-v14-lite-ai3-australia-new-zealand-20261218",
+          "category": "Tesla",
+          "title": "Tesla’s local FSD Lite build is now identifiable",
+          "summary": "The new detail for Australian owners is the build number: release notes for vehicle software 2026.44.26 list FSD (Supervised) 14.3 Lite for Hardware 3 Model 3 and Model Y vehicles in Australia and New Zealand. Australian owner reports also show the build reaching cars, rather than just being announced.",
+          "detail": "It is still a staged release. A Model Y needs the eligible hardware and FSD entitlement, and seeing that build on another car does not establish when it will reach yours. The driver remains responsible for supervising and taking over when needed.",
+          "source": "Not a Tesla App release notes",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes",
+          "published": "19 December 2026",
+          "tag": "Build confirmed"
+        },
+        {
+          "id": "google-gemini-helium-workspace-release-20261218-20261220-am",
+          "storyKey": "google-gemini-helium-workspace-release-20261218",
+          "category": "AI",
+          "title": "Gemini Helium starts rolling out across Google Workspace",
+          "summary": "Google’s new Helium model is designed for repeatable, high-volume tasks at lower latency and cost than its predecessor. It is available in the Gemini app and developer tools, while Google is gradually bringing it to eligible features in Docs, Sheets, Slides and Apps Script.",
+          "detail": "The rollout is global, but seeing Helium in a personal account does not mean it has reached a managed work account. One idea: compare how quickly it turns a fictional meeting transcript into actions, owners and unanswered questions, then check the output against the original before using it for follow-ups.",
+          "source": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+          "published": "18 December 2026, US announcement",
+          "tag": "Rolling out"
+        },
+        {
+          "id": "anthropic-claude-new-pretraining-safeguards-20261218-20261220-am",
+          "storyKey": "anthropic-claude-new-pretraining-safeguards-20261218",
+          "category": "AI",
+          "title": "Anthropic plans new limits on Claude’s AI research assistance",
+          "summary": "Anthropic says its next Opus model will block assistance with pretraining research for large language models. It also intends to slow improvements in that specific area across public Claude models because it is concerned about uncontrolled acceleration in AI development.",
+          "detail": "This is a policy for future releases, not a new Claude model or a blanket restriction on coding and machine learning. Anthropic says work on applications such as recommendation or fraud models is not the target.",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "published": "18 December 2026, US announcement; reported 19 December AEDT",
+          "tag": "Policy announcement"
+        },
+        {
+          "id": "meta-muse-interests-connector-announcement-20261218-20261220-am",
+          "storyKey": "meta-muse-interests-connector-announcement-20261218",
+          "category": "Technology",
+          "title": "Meta plans to use Muse interest summaries for ad personalisation",
+          "summary": "Meta has announced a connector that will let Muse share a summary of interests and shopping preferences with linked Facebook and Instagram profiles. Meta says it will share the summary rather than the full conversation, and that the connector will be on by default for new Muse users with other profiles in their Meta account.",
+          "detail": "Users can review, edit or disconnect it. Meta says ad personalisation will begin no earlier than 31 March 2027 and the feature will reach most regions; a specific Australian start date was not confirmed.",
+          "source": "Meta Muse",
+          "url": "https://muse.ai/blog/muse-interests-connector",
+          "published": "18 December 2026, US announcement",
+          "tag": "Announced"
+        },
+        {
+          "id": "naoero-offshore-processing-foi-spending-20261220-20261220-am",
+          "storyKey": "naoero-offshore-processing-foi-spending-20261220",
+          "category": "Australia & World",
+          "title": "FOI documents reveal more of Australia’s offshore detention spending",
+          "summary": "Documents released under freedom of information show Australia spent about $4.5 billion on regional processing arrangements in Naoero, formerly Nauru, over nearly a decade. The ABC reports that the first nine months of 2025-26 included $278.6 million in regional processing costs, of which $175 million was a hosting fee.",
+          "detail": "Those figures are distinct from the newer agreement to resettle former Australian detainees. The documents give a clearer view of historical costs, but the Greens say there is still too little public oversight.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892",
+          "published": "20 December 2026, 5 am AEDT",
+          "tag": "FOI disclosure"
+        },
+        {
+          "id": "romania-black-sea-shipping-drone-attacks-attribution-20261219-20261220-am",
+          "storyKey": "romania-black-sea-shipping-drone-attacks-attribution-20261219",
+          "category": "Australia & World",
+          "title": "Romania accuses Russia of attacks on Black Sea shipping",
+          "summary": "Romania’s president says drones launched from Russian-occupied Crimea hit three commercial vessels on Friday evening. Moscow denies involvement; separately, Romania’s defence ministry says its pilots shot down a drone that entered Romanian airspace on Saturday.",
+          "detail": "The new development is the attribution and the airspace incident, following Friday’s international call to protect commercial shipping. Crew on two vessels were reported safe; the status of people on the third was not immediately clear.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
+          "published": "20 December 2026, 5:51 am AEDT",
+          "tag": "Developing"
+        },
+        {
+          "id": "france-cost-of-living-protests-december-2026-20261219-20261220-am",
+          "storyKey": "france-cost-of-living-protests-december-2026-20261219",
+          "category": "Australia & World",
+          "title": "French police make hundreds of arrests during cost-of-living protests",
+          "summary": "About 73,000 people joined Saturday’s demonstrations across France, according to the interior ministry, disrupting a busy Christmas shopping weekend. Interior Minister Laurent Nunez said police had arrested 662 people by his evening briefing.",
+          "detail": "Reuters reported no serious violence or looting at that stage and described marches in several cities as mainly peaceful. The rallies followed earlier student protests that broadened into demonstrations over living costs.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/",
+          "published": "19 December 2026, French local reporting",
+          "tag": "Protests"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "label": "Saturday, 19 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -1026,141 +1166,6 @@
           }
         ],
         "morningChecked": "2026-12-14T08:28:19+11:00"
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "label": "Sunday, 13 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-13T08:22:20+11:00",
-      "stories": [
-        {
-          "id": "western-sydney-airport-fire-staffing-probe-20261213",
-          "storyKey": "western-sydney-airport-dec4-fire-staffing-casa-probe",
-          "category": "Sydney & NSW",
-          "title": "CASA investigates airport fire staffing during passenger landing",
-          "summary": "CASA is investigating why Western Sydney Airport's fire service fell below its usual staffing category when a Singapore Airlines A350 landed on 4 December. ABC reports that an absent officer could not be replaced, leaving the station at category 6 rather than category 8 for almost five hours.",
-          "detail": "Airservices Australia says the higher service level was restored before the aircraft departed and believes the incident did not breach CASA rules; the regulator's review is still underway. This is a newly reported firefighting incident, separate from the digital control-tower faults covered earlier this week, and no accident involving the flight is reported.",
-          "source": "ABC Investigations",
-          "url": "https://www.abc.net.au/news/2026-12-13/casa-probes-western-sydney-airport-fire-station-understaffing/107491064",
-          "published": "13 Dec, 5:51 am AEDT; incident occurred 4 Dec",
-          "tag": "Safety investigation"
-        },
-        {
-          "id": "powerhouse-parramatta-2027-programme-20261213",
-          "storyKey": "powerhouse-parramatta-blak-powerhouse-2027-programme",
-          "category": "Sydney & NSW",
-          "title": "Parramatta Powerhouse reveals music, gaming and engineering events",
-          "summary": "Blak Powerhouse will move from Ultimo to Powerhouse Parramatta on 26 January 2027, with 3%, Yung Milla and SHANI among the First Nations performers. The new programme also includes ALT: GATHER in February, bringing board games and video games into the museum for players of different ages.",
-          "detail": "April will add the ALT: GAMES industry event and a new engineering festival celebrating women in the field. For an outing closer to Epping, the family-inclusive music event and intergenerational gaming sessions are worth keeping on the radar; these are future programme announcements, not events happening this weekend.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-12/blak-powerhouse-heads-powerhouse-parramatta-2027-line-up/107489916",
-          "published": "12 Dec, 1:55 pm AEDT",
-          "tag": "Western Sydney culture"
-        },
-        {
-          "id": "tesla-fsd-south-america-expansion-20261213",
-          "storyKey": "tesla-fsd-argentina-chile-colombia-uruguay-announcement-dec2026",
-          "category": "Tesla",
-          "title": "Tesla announces FSD expansion into four South American markets",
-          "summary": "Tesla has announced an expansion of FSD to Argentina, Chile, Colombia and Uruguay, and its official subscription support page now lists all four countries. Not a Tesla App reports that customer software rollout had not yet begun, following earlier access for employees in the region.",
-          "detail": "The expected FSD version and hardware restrictions in that report remain expectations, not confirmed delivery specifications. This is a meaningful expansion of Tesla's supervised-driving business, but it does not announce a new Australian version or change your Model Y's eligibility: Tesla says features depend on the vehicle's configuration, location and required software update, with active driver supervision still essential.",
-          "source": "Not a Tesla App; Tesla support verified",
-          "url": "https://www.notateslaapp.com/news/5179/tesla-announces-its-launching-fsd-in-four-south-american-countries",
-          "published": "12 Dec 2026",
-          "tag": "Announced, customer rollout pending"
-        },
-        {
-          "id": "tesla-holiday-update-first-owner-rollout-20261213",
-          "storyKey": "tesla-2026-holiday-release-announced-20261208",
-          "category": "Tesla",
-          "title": "Holiday software moves from announcement to early owner rollout",
-          "summary": "Tesla's holiday update has started reaching owners as version 2026.44.25, with a German owner sharing in-car release notes on Saturday. That is the material change since the feature announcement covered earlier this week, and Not a Tesla App's release-note tracker now dates the build to 12 December.",
-          "detail": "The notes list Model Y among supported cars, with additions including XL English text, while phone-as-game-controller support requires compatible AMD hardware and Tesla app 4.63.5 or later. Australian delivery to your particular car is not confirmed, and this build should not be taken as confirmation of FSD v15: check Controls > Software and the notes supplied to your own vehicle, since hardware and regional availability vary.",
-          "source": "Tesla release notes via Not a Tesla App; Tesla North rollout report",
-          "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25/release-notes",
-          "published": "Build dated 12 Dec 2026; first-owner rollout reported 12 Dec",
-          "tag": "Early staged release"
-        },
-        {
-          "id": "commbank-saturday-outage-resolved-20261213",
-          "storyKey": "commbank-app-netbank-technical-outage-20261212",
-          "category": "Technology",
-          "title": "CommBank restores app and NetBank after technical outage",
-          "summary": "Commonwealth Bank says Saturday evening's intermittent app and NetBank outage was resolved at 7:45 pm. The bank explicitly attributed it to a technical issue, not a cyber incident, an important distinction amid the separate breaches affecting other Australian organisations.",
-          "detail": "During the disruption, CBA said card payments, online payments and ATMs continued working, so this was not a shutdown of every banking channel. The report concerns yesterday's incident and its resolution, rather than evidence of stolen customer data or a new outage this morning.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094",
-          "published": "12 Dec, 6:52 pm; updated 8:18 pm AEDT",
-          "tag": "Resolved, not a cyberattack"
-        },
-        {
-          "id": "queensland-justice-phishing-scope-update-20261213",
-          "storyKey": "queensland-justice-teams-impersonation-breach-dec2026",
-          "category": "Technology",
-          "title": "Queensland confirms sensitive court material accessed in phishing attack",
-          "summary": "Queensland says 11,300 justice department documents were accessed after a caller impersonating IT support contacted staff through Microsoft Teams. Saturday's update confirms the material includes confidential information relating to victims and witnesses, with the review of the downloaded documents still incomplete.",
-          "detail": "The department describes this as a scam involving human error, not a broader system breach, after a staff member shared their screen and login details. The practical lesson for work is straightforward: a familiar collaboration app is not proof of identity, so independently verify unexpected IT requests through an established channel before sharing access or credentials.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
-          "published": "12 Dec, 5:20 pm AEDT; new disclosure on scope of earlier attack",
-          "tag": "Investigation ongoing"
-        },
-        {
-          "id": "serbia-explosives-factory-blasts-20261213",
-          "storyKey": "serbia-baric-explosives-factory-blasts-20261212",
-          "category": "Australia & World",
-          "title": "Serbia declares mourning after devastating factory explosions",
-          "summary": "Eleven people have been killed and more than 1,700 have sought treatment after explosions at a state-owned explosives plant near Belgrade. The blasts damaged a surrounding residential neighbourhood, prompted evacuations and led Serbia to declare three days of national mourning from Sunday.",
-          "detail": "The first explosion occurred early on Saturday local time and triggered further blasts, with officials also concerned about possible effects on air, water and soil. The cause remains under investigation: suggestions of sabotage are possibilities raised by officials, not an established explanation.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680",
-          "published": "13 Dec, 7:26 am AEDT",
-          "tag": "Major disaster"
-        },
-        {
-          "id": "belgium-government-budget-resignation-20261213",
-          "storyKey": "belgium-de-wever-government-budget-resignation-20261212",
-          "category": "Australia & World",
-          "title": "Belgium's government resigns over budget deadlock",
-          "summary": "Belgian prime minister Bart De Wever has tendered his government's resignation after his five-party coalition failed to resolve budget negotiations. King Philippe accepted it and asked the government to continue in a caretaker capacity.",
-          "detail": "The dispute centres on how to cut the deficit by €10 billion by 2029, with next year's budget meant to begin that process. The immediate result is a caretaker administration and unresolved fiscal negotiations, not a confirmed replacement government or an announced election date.",
-          "source": "ABC News / AP",
-          "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428",
-          "published": "13 Dec, 1:32 am AEDT",
-          "tag": "Government resignation"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-13T17:04:33+11:00",
-        "stories": [
-          {
-            "id": "epik-festival-deaths-critical-sydney-20261213-pm",
-            "storyKey": "epik-festival-deaths-critical-sydney-20261213",
-            "category": "Sydney & NSW",
-            "title": "Two die and three remain critical after Sydney festival",
-            "summary": "Police say two men have died and three other people are in critical condition after attending Saturday night’s Epik music festival at Sydney Olympic Park. The deaths followed medical episodes overnight and were reported this morning after the briefing was checked.",
-            "detail": "Police are investigating suspected drug overdoses, but say they do not yet know what substances were involved or whether the cases are linked. NSW Health says drug checking was available at the festival; it is not yet known whether those affected used it.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-13/nsw-two-die-three-critically-ill-epik-music-festival-/107493830",
-            "published": "13 December, 9:20 am; updated 1:19 pm AEDT",
-            "tag": "Investigation ongoing"
-          },
-          {
-            "id": "albanese-miami-ai-cyber-meetings-20261213-pm",
-            "storyKey": "albanese-miami-ai-cyber-meetings-20261213",
-            "category": "Technology",
-            "title": "Albanese to press AI leaders on cyber attacks",
-            "summary": "Arriving in Miami ahead of the G20, Anthony Albanese said he will urge major AI companies to help tackle cyber attacks rather than accelerate them. He plans talks with leaders from Anthropic, OpenAI and Google as Australia grapples with a series of breaches.",
-            "detail": "The Prime Minister says he will seek access to advanced AI tools that could help detect and prevent attacks. The meetings are still ahead, so no agreement or new protection has yet been announced.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938",
-            "published": "13 December, 12:20 pm AEDT",
-            "tag": "Cyber security"
-          }
-        ],
-        "morningChecked": "2026-12-13T08:22:20+11:00"
       }
     }
   ]
