@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2026-12-21",
+      "label": "Monday, 21 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-21T08:28:46+11:00",
+      "stories": [
+        {
+          "id": "nsw-pacific-highway-bulahdelah-contraflow-20261220-20261221-am",
+          "storyKey": "nsw-pacific-highway-bulahdelah-contraflow-20261220",
+          "category": "Sydney & NSW",
+          "title": "Pacific Highway traffic resumes under restrictions after rollover",
+          "summary": "Traffic began moving in both directions through the southbound lanes near Bulahdelah on Sunday evening after a hazardous cargo clean-up forced a second closure. The earlier disruption caused delays of up to four hours for some holiday travellers.",
+          "detail": "The last confirmed update was a restricted reopening, not a return to normal conditions. If you’re taking the Pacific Highway north from Sydney, check Live Traffic NSW before leaving rather than relying on Sunday’s delay estimates.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+          "published": "20 December 2026, updated 6:54 pm AEDT",
+          "tag": "Holiday travel"
+        },
+        {
+          "id": "newcastle-justice-clinic-evidence-review-20261221-20261221-am",
+          "storyKey": "newcastle-justice-clinic-evidence-review-20261221",
+          "category": "Sydney & NSW",
+          "title": "Newcastle’s Justice Clinic pauses work amid evidence concerns",
+          "summary": "The University of Newcastle’s Justice Clinic has stopped work on current files and is not taking new cases while the university conducts an internal review. Former clients and staff told the ABC that evidence had gone missing and some sensitive information had been sent to the wrong people.",
+          "detail": "An earlier version of the clinic helped secure Kathleen Folbigg’s exoneration. The pause concerns the handling of case material; it is not a new finding in any of the cases the clinic has worked on.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-21/newcastle-university-justice-clinic-loses-key-evidence/107450150",
+          "published": "21 December 2026, 6:32 am AEDT",
+          "tag": "Review underway"
+        },
+        {
+          "id": "queanbeyan-monaro-street-reopens-20261220-20261221-am",
+          "storyKey": "queanbeyan-monaro-street-reopens-20261220",
+          "category": "Sydney & NSW",
+          "title": "Queanbeyan’s Monaro Street reopens after nine months of works",
+          "summary": "Queanbeyan’s main road reopened to traffic on Sunday after an upgrade that ran over time and budget. Businesses on Monaro Street are starting to see customers return after months of disruption, the ABC reports.",
+          "detail": "The reopening restores access ahead of Christmas. It does not settle questions about the project: the local council has voted to refer the upgrade to the NSW auditor-general for independent scrutiny.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-21/queanbeyan-monaro-street-reopens-after-nine-months-roadwork/107521212",
+          "published": "21 December 2026, 8 am AEDT",
+          "tag": "Road reopened"
+        },
+        {
+          "id": "apple-japan-smartwatch-interoperability-2027-20261220-20261221-am",
+          "storyKey": "apple-japan-smartwatch-interoperability-2027-20261220",
+          "category": "Apple",
+          "title": "Apple plans to let rival watches reply to iPhone alerts in Japan",
+          "summary": "Japan’s competition regulator says Apple plans to give third-party accessories more access to iPhone features in 2027. The changes include actionable notifications, such as replies from a compatible watch, as well as nearby pairing and Wi-Fi credential sharing.",
+          "detail": "Apple has already opened these capabilities to accessory makers in the EU under separate rules. Japan’s plan is not a release today, and it does not establish Australian availability or support for a specific watch.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/",
+          "published": "20 December 2026, 9:44 am PST; 21 December, 4:44 am AEDT",
+          "tag": "Japan plan"
+        },
+        {
+          "id": "tesla-app-4640-cybercab-owner-support-20261220-20261221-am",
+          "storyKey": "tesla-app-4640-cybercab-owner-support-20261220",
+          "category": "Tesla",
+          "title": "Tesla’s main app adds support for personally owned Cybercabs",
+          "summary": "Tesla lists Cybercab support in app version 4.64.0, also visible in the Australian iPhone App Store. Not a Tesla App reports that the update prepares owner controls in the main Tesla app, rather than the separate Robotaxi app.",
+          "detail": "The app update does not confirm customer deliveries or Australian availability of the vehicle. There is also no confirmed transfer of the Cybercab’s new parking controls to the Model Y.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries",
+          "published": "20 December 2026, US reporting",
+          "tag": "App update"
+        },
+        {
+          "id": "queensland-councils-ai-swimming-cameras-20261221-20261221-am",
+          "storyKey": "queensland-councils-ai-swimming-cameras-20261221",
+          "category": "AI",
+          "title": "Queensland councils test different uses for AI at swimming spots",
+          "summary": "Two Brisbane council pools are trialling cameras that alert lifeguards to signs of distress, while Redland is using separate cameras to count visits at island swimming enclosures. Redland says it receives count summaries, but some residents say privacy concerns will keep them away.",
+          "detail": "These are local deployments, not a general rollout or a replacement for lifeguards. For a customer-facing AI pilot, a useful takeaway is to explain what is captured, who can access it and when it is deleted, even if the dashboard shows only aggregate numbers.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964",
+          "published": "21 December 2026, 6:56 am AEDT",
+          "tag": "Australian use case"
+        },
+        {
+          "id": "us-senate-chip-export-control-package-20261220-20261221-am",
+          "storyKey": "us-senate-chip-export-control-package-20261220",
+          "category": "Technology",
+          "title": "US Senate passes tighter chip-export package",
+          "summary": "The Senate passed a bipartisan package that would give Congress more oversight of advanced chip exports and require companies to track chips to deter diversion. It would also seek more restrictions from US allies on sales of chipmaking equipment to China.",
+          "detail": "Reuters reports the House is due to consider it on Monday, US time. Senate passage is not the same as new rules taking effect, but the package could change compliance requirements for suppliers if enacted.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+          "published": "20 December 2026, 7:55 pm UTC; 21 December, 6:55 am AEDT",
+          "tag": "Bill passed Senate"
+        },
+        {
+          "id": "mable-platform-safety-payment-investigation-20261221-20261221-am",
+          "storyKey": "mable-platform-safety-payment-investigation-20261221",
+          "category": "Technology",
+          "title": "Mable faces scrutiny over safety and payments",
+          "summary": "An ABC investigation reports concerns about unpaid invoices, suspected fraudulent billing and harassment on the platform, which connects disability and aged care clients with support workers. Mable says it has safeguards in place and reports misuse to police or relevant authorities.",
+          "detail": "New minimum quality and safety requirements for online platforms of this type are due from January 2027. The allegations are not regulator findings, but the reporting highlights how much depends on the platform’s handling of complaints and disputes.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526",
+          "published": "21 December 2026, 5:43 am AEDT",
+          "tag": "Investigation"
+        },
+        {
+          "id": "santos-darwin-lng-nt-epa-emissions-foi-20261221-20261221-am",
+          "storyKey": "santos-darwin-lng-nt-epa-emissions-foi-20261221",
+          "category": "Australia & World",
+          "title": "Emails reveal regulator’s concerns before Santos venting approval",
+          "summary": "Documents obtained under freedom of information show that the NT environmental regulator repeatedly questioned emissions data from Santos’s Darwin LNG facility before approving 26 extra days of venting in June. The regulator asked for evidence about potential health risks, including concerns about benzene.",
+          "detail": "What’s new is the correspondence, not a fresh approval. Redactions leave some of the exchanges and the resolution of the regulator’s questions unclear.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804",
+          "published": "21 December 2026, 7:34 am AEDT",
+          "tag": "FOI disclosure"
+        },
+        {
+          "id": "israel-eisenkot-condemns-pro-netanyahu-protest-violence-20261220-20261221-am",
+          "storyKey": "israel-eisenkot-condemns-pro-netanyahu-protest-violence-20261220",
+          "category": "Australia & World",
+          "title": "Israel’s prime minister condemns violence at Tel Aviv protest",
+          "summary": "Prime Minister Gadi Eisenkot condemned violence on Sunday after a mass rally by supporters of former prime minister Benjamin Netanyahu left more than 60 police and demonstrators injured, according to the ABC. Netanyahu has called the new coalition illegitimate and urged supporters to keep protesting.",
+          "detail": "Eisenkot said he supported the right to protest but would not accept violence. The clash was the largest anti-government demonstration since he took office this month.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-21/israeli-protests-condemned-eisenkot-netanyahu/107522498",
+          "published": "21 December 2026, 7:01 am AEDT",
+          "tag": "Political unrest"
+        },
+        {
+          "id": "ukraine-crimean-bridge-strike-december-ceasefires-20261218-20261221-am",
+          "storyKey": "ukraine-crimean-bridge-strike-december-ceasefires-20261218",
+          "category": "Australia & World",
+          "title": "Ukraine confirms another strike on the Crimean Bridge",
+          "summary": "Ukraine’s military says it struck the bridge’s railway section in a new overnight attack and claims it can no longer carry trains. That is a change from Friday, when rail traffic resumed after a separate strike.",
+          "detail": "The full extent of the latest damage has not been independently established. The attack came before the first planned holiday ceasefire, which is due to begin on 24 December.",
+          "source": "ABC News (US)",
+          "url": "https://abcnews.com/International/ukraine-targets-crimea-bridge-200-munitions-russia-aligned/story?id=139070452",
+          "published": "20 December 2026, US reporting",
+          "tag": "Material update"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "label": "Sunday, 20 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -1038,165 +1178,6 @@
           }
         ],
         "morningChecked": "2026-12-15T08:23:20+11:00"
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "label": "Monday, 14 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-14T08:28:19+11:00",
-      "stories": [
-        {
-          "id": "sydney-heatwave-cool-change-20261214",
-          "storyKey": "sydney-second-december-heatwave-20261212",
-          "category": "Sydney & NSW",
-          "title": "Another 40C day in the west, with relief due tonight",
-          "summary": "This morning's updated forecast puts Penrith and Richmond at 40C, but Sydney city at 32C, with the cool change now expected to reach Sydney tonight rather than provide afternoon relief.",
-          "detail": "The Bureau of Meteorology says the change could bring severe thunderstorms between Wollongong and the Hunter, including Sydney, with damaging winds, hail and heavy rain possible. Those are regional risks, not a prediction that every suburb will be hit, and neither the city nor Penrith maximum should be treated as Epping's forecast. Further inland, western NSW is likely to remain in the high 30s to low 40s until a stronger change on Friday.",
-          "source": "ABC News, reporting Bureau of Meteorology forecasts",
-          "url": "https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238",
-          "published": "14 December 2026, 7:18 am AEDT; updated 7:41 am",
-          "tag": "Updated forecast"
-        },
-        {
-          "id": "bondi-anniversary-dawn-tribute-20261214",
-          "storyKey": "bondi-attack-gregorian-anniversary-tributes-20261214",
-          "category": "Sydney & NSW",
-          "title": "Bondi gathers at dawn, with a statewide silence tonight",
-          "summary": "Surf lifesavers stood together at the water's edge this morning for a minute's silence on the calendar anniversary of the Bondi terror attack, with survivors and Governor-General Sam Mostyn attending the dawn tribute.",
-          "detail": "NSW will observe a further minute's silence at 6:42 pm today, marking the time the attack began. These are today's commemorations, distinct from the Jewish-calendar anniversary gathering earlier this month and the training changes covered on Saturday. For anyone affected, ABC reports that the Bondi Pavilion community support hub is open until 8 pm today without an appointment, offering wellbeing support, practical advice and help finding appropriate services.",
-          "source": "ABC News live coverage",
-          "url": "https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084",
-          "published": "14 December 2026, 4:56 am AEDT; dawn tribute reported by 6:58 am",
-          "tag": "Today in Sydney"
-        },
-        {
-          "id": "tick-allergy-hotspots-study-20261214",
-          "storyKey": "csiro-national-alpha-gal-hotspot-study-dec2026",
-          "category": "Sydney & NSW",
-          "title": "Pittwater stands out in new tick-allergy mapping",
-          "summary": "New CSIRO-led research identifies Pittwater on Sydney's Northern Beaches as having the highest proportion of positive tests for antibodies associated with tick-induced mammalian meat allergy, followed by the Gold Coast and Sunshine Coast hinterlands.",
-          "detail": "The study examined laboratory records from 14,075 people tested between 2014 and 2024, so it is new mapping of historical results, not evidence of a sudden outbreak this morning. Importantly, the paper attributes most of the increase in detections to expanded testing. A positive antibody result indicates sensitisation, not automatically a clinical allergy, and the percentage among people tested is not the percentage of all residents affected.",
-          "source": "ABC News; Medical Journal of Australia study",
-          "url": "https://www.abc.net.au/news/2026-12-14/csiro-tick-induced-mammalian-meat-allergy-hotspots-qld-nsw/107487486",
-          "published": "14 December 2026, 6:55 am AEDT; study published 13 December",
-          "tag": "New research"
-        },
-        {
-          "id": "apple-watch-redesign-rumour-20261214",
-          "storyKey": "apple-watch-2027-redesign-watchos-gurman-dec2026",
-          "category": "Apple",
-          "title": "Rumour: a broader Apple Watch rethink for 2027",
-          "summary": "9to5Mac reports new claims from Bloomberg's Mark Gurman that Apple is considering redesigns across the standard Watch, Ultra and SE, alongside a substantial rethink of watchOS next year.",
-          "detail": "The reported direction puts health tracking and information at a glance ahead of the app-hopping experience Apple originally imagined, which could make the Watch feel more useful without constantly opening apps. However, all three hardware redesigns are described as possibilities, not confirmed launches. Apple has not announced these changes, and there is no verified Australian release timing or compatibility list for existing Watches, so this is a roadmap rumour rather than something available to install.",
-          "source": "9to5Mac, reporting Bloomberg's Mark Gurman",
-          "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
-          "published": "13 December 2026, 7:24 am PST, equivalent to 14 December, 2:24 am AEDT",
-          "tag": "Rumour"
-        },
-        {
-          "id": "albanese-ai-cyber-talks-outcome-20261214",
-          "storyKey": "albanese-miami-ai-cyber-meetings-20261213",
-          "category": "Technology",
-          "title": "AI cyber talks take place, OpenAI responds on Australian attacks",
-          "summary": "The meetings flagged yesterday have now happened: Anthony Albanese has met Anthropic's Dario Amodei, Google's Sundar Pichai and OpenAI's Sam Altman in Miami as Australia seeks help responding to recent cyber attacks.",
-          "detail": "OpenAI says it has found no evidence linking its models to the Australian incidents it examined, a qualified company statement rather than an independent finding that AI played no role. Amodei expressed willingness to work on Australian regulation and cyber defences, while Albanese is seeking access to advanced defensive models; no completed access agreement is reported. For customer conversations at Braze, the useful distinction is between a vendor's investigation, a government request and a service actually available to use.",
-          "source": "ABC News live reporting from Miami",
-          "url": "https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226",
-          "published": "14 December 2026, 6:58 am AEDT; meeting outcome reported 7:02 am",
-          "tag": "Material update"
-        },
-        {
-          "id": "ev-holiday-charging-forecast-20261214",
-          "storyKey": "carloop-christmas2026-highway-charging-queue-forecast",
-          "category": "Technology",
-          "title": "Holiday charging queues forecast on key NSW routes",
-          "summary": "New analysis reported by ABC warns that Australia's fast-charging network is growing more slowly than the EV fleet: charging sites are up 26% over the year, compared with 59% more EVs, creating pressure on holiday travel days.",
-          "detail": "Carloop forecasts bottlenecks on the Hume Highway and potentially the Pacific Highway, particularly around midday on peak days such as 19 December and Boxing Day. This is a congestion forecast, not a current outage, a guaranteed wait at every charger or a Tesla-only problem. My practical suggestion for a Model Y road trip is to identify backup charging stops and leave extra time, rather than assume the usual off-peak journey time will hold over Christmas.",
-          "source": "ABC Science, reporting Carloop analysis",
-          "url": "https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600",
-          "published": "14 December 2026, 5:30 am AEDT",
-          "tag": "Useful for your Model Y"
-        },
-        {
-          "id": "israel-lapid-foreign-policy-speech-20261214",
-          "storyKey": "israel-lapid-first-foreign-policy-speech-20261213",
-          "category": "Australia & World",
-          "title": "Israel signals a diplomatic reset, but rejects Palestinian statehood",
-          "summary": "In his first major speech as Israel's new foreign minister, Yair Lapid criticised the previous government's conduct and said Palestinian suffering did not make Israelis safer, while pledging to rebuild relations with international partners.",
-          "detail": "The new policy detail goes beyond last week's change of prime minister: Lapid also announced restored diplomatic ties with Ireland and Spain and said he had spoken with Australia's Penny Wong on Sunday. However, he explicitly ruled out a Palestinian state under the new government, so a change in diplomatic tone should not be mistaken for agreement on a two-state settlement. Israeli strikes in Gaza have continued despite the incoming government's promises of a different approach.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-14/israel-foreign-minister-yair-lapid-speech-palestinian-suffering/107494684",
-          "published": "14 December 2026, 1:30 am AEDT; updated 7:40 am",
-          "tag": "New foreign-policy position"
-        },
-        {
-          "id": "us-liang-rallies-20261214",
-          "storyKey": "us-nationwide-jacky-liang-memorial-rallies-dec2026",
-          "category": "Australia & World",
-          "title": "Thousands join US rallies after Chinese chef's subway killing",
-          "summary": "Thousands have attended rallies, marches and vigils across the United States to honour Jacky Jie Cai Liang, a Chinese immigrant who died after an attack in New York's subway, with organisers demanding greater protection for immigrant communities.",
-          "detail": "The new development is the nationwide mobilisation and his family's arrival for the funeral, not a newly occurring attack: the assault happened before Thanksgiving and Liang died on 4 December. Three young suspects are in custody, with the oldest indicted on a murder charge and due in court on Monday US time. The motive remains under investigation, so the demonstrators' concern about anti-Asian hatred should not be presented as an established legal finding about motive.",
-          "source": "ABC News, AP and Reuters",
-          "url": "https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450",
-          "published": "13 December 2026, 8:26 pm AEDT",
-          "tag": "United States"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-14T17:04:05+11:00",
-        "stories": [
-          {
-            "id": "bunnings-further-ecommerce-access-20261214-pm",
-            "storyKey": "bunnings-third-party-records-cyber-incident-20261211",
-            "category": "Technology",
-            "title": "Bunnings finds further access to online order information",
-            "summary": "Bunnings has identified further unauthorised access involving its Australian and New Zealand online ordering platforms. It says names, contact details and order information were accessed, but not passwords, dates of birth or credit card details.",
-            "detail": "The retailer says the incidents involve different systems but appear linked, and it is still working to determine the full extent. It is contacting affected customers where identified; unexpected order or account messages should be checked through the Bunnings website or app directly.",
-            "source": "Bunnings",
-            "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident",
-            "published": "14 December, updated 1:14 pm AEDT",
-            "tag": "Further breach identified"
-          },
-          {
-            "id": "origin-1bill-cyber-incident-20261214-pm",
-            "storyKey": "origin-1bill-cyber-incident-20261214",
-            "category": "Technology",
-            "title": "Origin subsidiary 1Bill investigates customer-system breach",
-            "summary": "Origin says its bill-management subsidiary 1Bill is investigating unauthorised access to its customer systems and has taken them offline as a precaution. The company says 1Bill runs separate systems and there is currently no evidence of a specific threat to Origin systems.",
-            "detail": "The scope of affected data is still being investigated, so being an Origin Energy customer alone does not establish that your details were accessed. Origin advises people who have used 1Bill to watch for suspicious calls, emails and texts.",
-            "source": "Origin Energy ASX announcement",
-            "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077szg01ttlq1v.pdf",
-            "published": "14 December, 8:58 am AEDT",
-            "tag": "Scope under investigation"
-          },
-          {
-            "id": "woolworths-cyber-sales-loss-20261214-pm",
-            "storyKey": "woolworths-second-cyberincident-outage-20261208",
-            "category": "Technology",
-            "title": "Woolworths puts cyber disruption sales impact at $180 million",
-            "summary": "Woolworths estimates its cyber disruption reduced group sales by about $180 million between 8 and 13 December, including about $140 million in Australian food sales. Its online operations remain closed and it has not given a date for full restoration.",
-            "detail": "The company says stores in Australia and New Zealand and BIG W continue trading, although distribution disruption has affected stock availability. The figure is a sales impact, not an estimate of profit lost.",
-            "source": "Woolworths Group ASX announcement",
-            "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf",
-            "published": "14 December, 9:17 am AEDT",
-            "tag": "Business impact"
-          },
-          {
-            "id": "china-gansu-quake-casualties-20261214-pm",
-            "storyKey": "china-gansu-huining-earthquake-20261214",
-            "category": "Australia & World",
-            "title": "At least 61 dead after earthquake in north-west China",
-            "summary": "Chinese authorities report at least 61 people have died after an earthquake struck rural Gansu province this morning, with more than 80 injured and people still trapped under collapsed buildings.",
-            "detail": "More than 900 rescuers are responding as snow, freezing temperatures and damaged roads complicate the operation. China reported a magnitude of 5.8 while the US Geological Survey measured it at 5.4; casualty figures may change.",
-            "source": "ABC News, AP and Reuters",
-            "url": "https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062",
-            "published": "14 December, 2:05 pm; updated 4:39 pm AEDT",
-            "tag": "Rescue underway"
-          }
-        ],
-        "morningChecked": "2026-12-14T08:28:19+11:00"
       }
     }
   ]
