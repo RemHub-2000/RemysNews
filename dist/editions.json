@@ -138,7 +138,38 @@
           "published": "19 December 2026, French local reporting",
           "tag": "Protests"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-20T16:57:11+11:00",
+        "stories": [
+          {
+            "id": "home-affairs-online-services-cyber-incident-20261220-pm",
+            "storyKey": "home-affairs-online-services-cyber-incident-20261220",
+            "category": "Technology",
+            "title": "Home Affairs takes some online services offline after cyber incident",
+            "summary": "The Department of Home Affairs says a cyber incident has affected a limited number of non-core online services. It has taken some forms and portals offline as a precaution while it investigates.",
+            "detail": "The department says alternative arrangements are in place where possible. It has not specified which services are affected, and the cause and extent are not yet clear.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+            "published": "20 December 2026, 3:59 pm AEDT",
+            "tag": "Investigation ongoing"
+          },
+          {
+            "id": "qantaslink-a220-pilot-action-begins-20261220-pm",
+            "storyKey": "qantaslink-a220-pilot-industrial-action-dec2026",
+            "category": "Australia & World",
+            "title": "QantasLink pilot action disrupts Christmas flights",
+            "summary": "QantasLink A220 pilots have begun a week of industrial action, with almost 20 flights cancelled by mid-afternoon. The work bans affect a fleet serving routes including Sydney to Canberra, Coffs Harbour and Hobart.",
+            "detail": "The airline says affected passengers can move to another aircraft type or a same-day Jetstar flight, change dates or seek a refund. Qantas and the pilots’ union dispute the size of the pay claim.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+            "published": "20 December 2026, 1:09 pm, updated 4:11 pm AEDT",
+            "tag": "Travel disruption"
+          }
+        ],
+        "morningChecked": "2026-12-20T08:22:35+11:00"
+      }
     },
     {
       "date": "2026-12-19",
