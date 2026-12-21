@@ -138,7 +138,62 @@
           "published": "20 December 2026, US reporting",
           "tag": "Material update"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-21T17:00:13+11:00",
+        "stories": [
+          {
+            "id": "william-tyrrell-inquest-findings-20261221-pm",
+            "storyKey": "william-tyrrell-inquest-findings-due-20261221",
+            "category": "Sydney & NSW",
+            "title": "Coroner finds William Tyrrell has died",
+            "summary": "Deputy State Coroner Harriet Grahame has found that William Tyrrell has died, but the location, time and cause of his death remain unknown. She described the circumstances as suspicious.",
+            "detail": "The coroner found no evidence that his foster mother or anyone related to her was involved in his disappearance. No one has been charged over it.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/latest-news-william-tyrrell-coroner-israel-victoria/107523762",
+            "published": "21 December 2026, 12:18 pm AEDT",
+            "tag": "Inquest findings"
+          },
+          {
+            "id": "canterbury-bankstown-icac-inquiry-announced-20261221-pm",
+            "storyKey": "canterbury-bankstown-icac-contracts-inquiry-20261221",
+            "category": "Sydney & NSW",
+            "title": "ICAC announces inquiry into Sydney council contracts",
+            "summary": "The NSW corruption watchdog will hold a public inquiry into alleged fraudulent invoicing and misappropriation of public money at Canterbury-Bankstown Council. It will examine whether council employees improperly awarded contracts or facilitated payments in return for benefits.",
+            "detail": "Public hearings are scheduled to begin on 15 February and run for three weeks. The matters are allegations under investigation, not findings of corruption.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-21/nsw-icac-inquiry-alleged-fraud-at-canterbury-bankstown-council/107524314",
+            "published": "21 December 2026, 3:50 pm AEDT",
+            "tag": "Inquiry announced"
+          },
+          {
+            "id": "australia-scam-prevention-framework-delay-20261221-pm",
+            "storyKey": "australia-scam-prevention-framework-july2027-delay",
+            "category": "Technology",
+            "title": "Tougher scam prevention obligations delayed until July",
+            "summary": "The federal government has pushed the start of the Scam Prevention Framework back to 1 July, giving banks, telecommunications providers and digital platforms more time to test their systems. Consumer groups say the delay leaves Australians exposed for longer.",
+            "detail": "The government says the extension helps businesses prepare without distracting from cyber defences. The dispute process for victims who lose less than $3,000 is still being finalised.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-21/consumer-groups-blindsided-government-scam-obligation-delay/107523528",
+            "published": "21 December 2026, 2:07 pm AEDT",
+            "tag": "Consumer protection"
+          },
+          {
+            "id": "serbia-factory-blasts-us-assessment-20261221-pm",
+            "storyKey": "serbia-baric-explosives-factory-blasts-20261212",
+            "category": "Australia & World",
+            "title": "US intelligence links Serbian factory blasts to Russia",
+            "summary": "A US intelligence assessment points to Russia’s military intelligence service as responsible for the deadly explosions at Serbia’s Prva Iskra explosives plant, according to reporting citing unnamed officials. The assessment is a significant new development in the investigation.",
+            "detail": "Russia denies involvement and Serbian authorities have not publicly announced the cause. The attribution is an intelligence assessment reported by media, not a publicly established finding by Serbian investigators.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336",
+            "published": "21 December 2026, 11:58 am, updated 3:57 pm AEDT",
+            "tag": "Reported assessment"
+          }
+        ],
+        "morningChecked": "2026-12-21T08:28:46+11:00"
+      }
     },
     {
       "date": "2026-12-20",
