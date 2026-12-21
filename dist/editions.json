@@ -1,6 +1,134 @@
 {
   "editions": [
     {
+      "date": "2026-12-22",
+      "label": "Tuesday, 22 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-22T08:23:48+11:00",
+      "stories": [
+        {
+          "id": "nsw-pre-christmas-heatwave-forecast-20261219-20261222-am",
+          "storyKey": "nsw-pre-christmas-heatwave-forecast-20261219",
+          "category": "Sydney & NSW",
+          "title": "Heatwave warnings stay in place for southern NSW",
+          "summary": "A severe heatwave warning remains in place for the South Coast and Snowy Mountains, with conditions expected to peak on Tuesday and Wednesday before a cooler change. The Bureau of Meteorology forecasts 31°C for Epping today and 36°C tomorrow, with thunderstorms likely on Wednesday afternoon or evening.",
+          "detail": "Conditions vary sharply across the south-east: parts of South Australia face catastrophic fire danger today, while parts of western Victoria are rated extreme. If you're travelling for Christmas, check the warnings for your route rather than relying on Sydney's forecast.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070",
+          "published": "22 December 2026, 5:57 am AEDT",
+          "tag": "Weather update"
+        },
+        {
+          "id": "balmoral-seagrass-whites-seahorses-20261222-20261222-am",
+          "storyKey": "balmoral-seagrass-whites-seahorses-20261222",
+          "category": "Sydney & NSW",
+          "title": "Endangered seahorses turn up in Balmoral's restored seagrass",
+          "summary": "Researchers found two endangered White's seahorses, including a pregnant male, about ten months after seagrass restoration began in Sydney Harbour. The team planted 800 seagrass shoots beneath moorings designed to avoid dragging across the seabed.",
+          "detail": "It's an early sign that the restored habitat is being used, not proof that the local population has recovered. The species has declined sharply along parts of Australia's east coast as its habitat has been lost.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430",
+          "published": "22 December 2026, 7:30 am AEDT",
+          "tag": "Sydney Harbour"
+        },
+        {
+          "id": "apple-ios-ipados-27-3-1-20261221-20261222-am",
+          "storyKey": "apple-ios-ipados-27-3-1-20261221",
+          "category": "Apple",
+          "title": "Apple releases iOS 27.3.1 with security fixes",
+          "summary": "Apple has released iOS and iPadOS 27.3.1, a security update separate from the iOS 27.4 beta. Apple says it is aware of a report that one of the issues fixed may have been used in highly targeted attacks against people running versions older than iOS 27.3.",
+          "detail": "The iPhone update is available for iPhone 11 and later. To install it, open Settings, then General, then Software Update.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new/",
+          "published": "21 December 2026, 10:39 am PST; 22 December, 5:39 am AEDT",
+          "tag": "Released"
+        },
+        {
+          "id": "tesla-swiss-assisted-driving-rollout-20261221-20261222-am",
+          "storyKey": "tesla-swiss-assisted-driving-rollout-20261221",
+          "category": "Tesla",
+          "title": "Tesla starts rolling out supervised driving in Switzerland",
+          "summary": "Tesla says it has begun rolling out Tesla Assisted Driving, its European branding for Full Self-Driving (Supervised), to Swiss owners after approval from Switzerland's roads authority. It is a separate approval from the EU process, where the European Commission still needs to formally adopt the bloc-wide decision.",
+          "detail": "Drivers still need to supervise the system. The Swiss rollout is significant for Tesla's European expansion, but does not change what is available on an Australian Model Y.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout",
+          "published": "21 December 2026, publisher date",
+          "tag": "Swiss rollout"
+        },
+        {
+          "id": "anthropic-claude-opus-sonnet-56-release-20261221-20261222-am",
+          "storyKey": "anthropic-claude-opus-sonnet-56-release-20261221",
+          "category": "AI",
+          "title": "Claude releases Opus 5.6 and makes Sonnet 5.6 the free default",
+          "summary": "Anthropic has released both models in Claude and its developer platform. Sonnet 5.6 is the new default for free accounts, both models are available on paid Claude plans, and their API prices are unchanged from their respective 5.5 predecessors.",
+          "detail": "Anthropic highlights better chart and document reading in Opus and more dependable high-volume work in Sonnet. An idea to try: give both models the same fictional meeting notes and see which does a better job separating customer commitments, proposed next steps and unresolved questions before drafting a follow-up.",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "published": "21 December 2026, US announcement; 22 December AEDT",
+          "tag": "Released"
+        },
+        {
+          "id": "openai-voyager-gpt-ada-preview-20261221-20261222-am",
+          "storyKey": "openai-voyager-gpt-ada-preview-20261221",
+          "category": "AI",
+          "title": "OpenAI previews GPT-Ada through Voyager",
+          "summary": "OpenAI has introduced Voyager, a limited preview programme for advanced models starting with GPT-Ada. Its demos include an editable 3D game environment with generated characters and animations, showing how a small creative team could test ideas without building every asset by hand.",
+          "detail": "This is an invitation-only enterprise preview, not a new model you can select in ChatGPT or access through the public API. There's no general Australian launch to try today.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/voyager/",
+          "published": "21 December 2026, US announcement",
+          "tag": "Limited preview"
+        },
+        {
+          "id": "amazon-instinct-alexa-shopping-20261221-20261222-am",
+          "storyKey": "amazon-instinct-alexa-shopping-20261221",
+          "category": "Technology",
+          "title": "Amazon brings shopping recommendations to an outside messaging assistant",
+          "summary": "Amazon is letting Instinct users in the US get Alexa for Shopping recommendations through iMessage and RCS. Shoppers can browse without an Amazon account, but Instinct sends them to Amazon when they are ready to check out.",
+          "detail": "The retail distinction is that Amazon is letting discovery happen in a third-party conversation while keeping checkout on its own service. The rollout is US-only, with no Australian launch announced.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/",
+          "published": "21 December 2026, Reuters publication date",
+          "tag": "US release"
+        },
+        {
+          "id": "aus-aged-care-hospital-discharge-bottleneck-20261222-20261222-am",
+          "storyKey": "aus-aged-care-hospital-discharge-bottleneck-20261222",
+          "category": "Australia & World",
+          "title": "Aged care shortages leave patients waiting in hospital",
+          "summary": "ABC reporting this morning finds that thousands of older Australians stay in public hospital beds after being medically cleared for discharge, sometimes for months. Families looking for residential care can face a shortage of suitable places, particularly in regional areas.",
+          "detail": "The bottleneck puts pressure on hospital capacity as well as on patients who need a different kind of care. Some families also face a financial hurdle securing a room, even though federal subsidies are available to providers for eligible people who cannot afford a deposit.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-22/thousands-older-australians-stranded-in-hospital-beds/107513074",
+          "published": "22 December 2026, 6:47 am AEDT",
+          "tag": "Aged care"
+        },
+        {
+          "id": "ukraine-grid-power-cuts-sumy-ternopil-20261221-20261222-am",
+          "storyKey": "ukraine-grid-power-cuts-sumy-ternopil-20261221",
+          "category": "Australia & World",
+          "title": "Russian strikes cut power across parts of Ukraine",
+          "summary": "Russia's latest strikes on Ukrainian energy infrastructure caused widespread power outages in Sumy and Ternopil on Monday, according to Ukraine's grid operator. President Volodymyr Zelenskyy called for more electricity imports and faster work to get power to central and eastern regions.",
+          "detail": "Officials in Zaporizhzhia also reported disruption to mobile networks and an emergency medical line. The damage is affecting basic services as well as household electricity during winter.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/",
+          "published": "22 December 2026, 7:08 am AEDT",
+          "tag": "Ukraine"
+        },
+        {
+          "id": "yemen-aden-economic-pressure-abc-20261222-20261222-am",
+          "storyKey": "yemen-aden-economic-pressure-abc-20261222",
+          "category": "Australia & World",
+          "title": "Yemen's merchants face a cash squeeze as fighting intensifies",
+          "summary": "Reporting from Aden, ABC describes how renewed fighting and years of currency instability are squeezing small businesses in Yemen. Shopkeepers say imported goods are costing more while customers have less to spend.",
+          "detail": "The value of the riyal in the government-controlled south has recovered some of its losses since last year's low, but a shortage of physical cash and caps on some currency exchanges are still disrupting trade. It's a reminder that a more stable exchange rate does not by itself resolve the strains households are facing.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412",
+          "published": "22 December 2026, 7:36 am AEDT",
+          "tag": "On-the-ground reporting"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "label": "Monday, 21 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -1062,177 +1190,6 @@
           }
         ],
         "morningChecked": "2026-12-16T08:22:41+11:00"
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "label": "Tuesday, 15 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-15T08:23:20+11:00",
-      "stories": [
-        {
-          "id": "christian-brothers-compensation-hearing-20261215",
-          "storyKey": "christian-brothers-erea-assets-compensation-scheme-dec2026",
-          "category": "Sydney & NSW",
-          "title": "Abuse compensation hearing due as asset transfers face scrutiny",
-          "summary": "A NSW Supreme Court hearing on the Christian Brothers compensation scheme is expected today, following two postponements. ABC reporting reveals an affidavit detailing $542 million in assets transferred to Edmund Rice Education Australia between 2013 and 2023, including several Sydney schools transferred for $1.",
-          "detail": "There are 337 active compensation claims and 540 National Redress Scheme applications. EREA has agreed to assume liabilities under a proposed arrangement, but court and survivor approval are still required, so neither today's hearing nor the proposed payments should be treated as a completed settlement.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-15/nsw-christian-brothers-abuse-survivors-compensation-limbo/107494000",
-          "published": "15 Dec, 6:29 am",
-          "tag": "NSW courts"
-        },
-        {
-          "id": "apple-ios273-public-release-20261215",
-          "storyKey": "apple-ios273-public-release-20261214",
-          "category": "Apple",
-          "title": "iOS 27.3 is out, with Safari changes that suit dark mode",
-          "summary": "Apple has released iOS 27.3 publicly, moving beyond last week's release candidate. Safari gains vertical tabs and an adaptive dark mode for websites without their own, while Siri AI can organise larger batches of messages, emails and files.",
-          "detail": "The redesigned Health app and Siri features need Apple Intelligence-capable hardware, generally iPhone 15 Pro or iPhone 16 and later. English-language Siri AI is supported in Australia but remains a beta with usage limits; installing the operating-system update does not make every feature available on every iPhone.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes/",
-          "published": "15 Dec, 5:25 am (14 Dec, 10:25 am PST)",
-          "tag": "Released"
-        },
-        {
-          "id": "apple-watch-audio-features-delayed-20261215",
-          "storyKey": "apple-watch-siri-recap-live-rewind-delay-20261214",
-          "category": "Apple",
-          "title": "Apple delays two Watch conversation-memory features",
-          "summary": "Siri Recap and Live Rewind are not shipping publicly with watchOS 27.3 after all. Apple told 9to5Mac it needs more time to refine the features, which remain available to developer and public beta testers.",
-          "detail": "These are the conversation-summary and short audio-recall tools announced for Apple Watch Series 12 and Ultra 4, not a general upgrade promised for older Watches. There is no firm replacement launch date, so do not plan a meeting workflow around their public availability yet.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
-          "published": "15 Dec, 5:15 am (14 Dec, 10:15 am PST)",
-          "tag": "Delayed"
-        },
-        {
-          "id": "tesla-fsd1511-customer-model-expansion-20261215",
-          "storyKey": "tesla-fsd1511-customer-model-expansion-20261214",
-          "category": "Tesla",
-          "title": "FSD v15 reaches Model 3 and Cybertruck early-access customers",
-          "summary": "The significant new step is customer rollout beyond the Model Y: Not a Tesla App reports FSD v15.1.1 reaching HW4 Model 3 and Cybertruck vehicles alongside Model Y. Version 2026.44.25.6 also adds a Home Garage arrival option.",
-          "detail": "This is still a limited early-access release, not a fleet-wide launch, and Tesla has not given a firm wider-release date. Australian delivery of this FSD version is unconfirmed; neither owning a Model Y nor receiving other holiday-update features establishes eligibility, and FSD remains supervised rather than autonomous driving.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5197/tesla-rolls-out-fsd-v1511-to-model-3y-cybertruck-needs-more-time-for-wide-release",
-          "published": "14 Dec, US report",
-          "tag": "Limited rollout"
-        },
-        {
-          "id": "tesla-grok-connectivity-voice-change-20261215",
-          "storyKey": "tesla-grok-standard-connectivity-voice-replacement-20261214",
-          "category": "Tesla",
-          "title": "Grok no longer needs Premium Connectivity on eligible updated cars",
-          "summary": "New holiday-update reporting says Grok takes over the old voice-command interface wherever supported, opening with a single press. Tesla's Australian support page now explicitly confirms that Grok can work without Premium Connectivity or Wi-Fi on software 2026.44.25 or later.",
-          "detail": "That is an Australian-confirmed change to the requirement, not confirmation that your Model Y has received it: trim, model year and rollout still matter. Basic Grok needs no separate account subscription, while Grok Bot has its own paid-account requirement; check your car's release notes before changing any connectivity subscription.",
-          "source": "Tesla Australia",
-          "url": "https://www.tesla.com/en_au/support/grok",
-          "published": "Change reported 14 Dec; Australian requirements checked 15 Dec",
-          "tag": "Australia confirmed"
-        },
-        {
-          "id": "claude-custom-phone-widgets-20261215",
-          "storyKey": "claude-custom-home-screen-widgets-beta-20261214",
-          "category": "AI",
-          "title": "Claude can build a personal Home Screen widget",
-          "summary": "Anthropic has launched custom phone widgets in beta for Pro, Max and Ultra subscribers, requiring the latest app and iOS 26.4 or Android 12 onwards. Widgets can use a connected app or approved websites, usually refreshing every 15 to 60 minutes, with background Claude requests counting towards usage.",
-          "detail": "Australia is a supported Claude region and no widget-specific Australian restriction is listed. Suggested experiment: make a next-meeting widget with a join button and an approved, non-sensitive preparation note, building on Anthropic's meeting-prep example; check employer data rules before connecting customer information.",
-          "source": "Anthropic",
-          "url": "https://claude.com/resources/articles/make-widgets",
-          "published": "14 Dec, US announcement",
-          "tag": "Beta"
-        },
-        {
-          "id": "claude-enterprise-model-router-beta-20261215",
-          "storyKey": "claude-enterprise-auto-model-router-beta-20261214",
-          "category": "AI",
-          "title": "Claude Enterprise adds automatic model selection",
-          "summary": "A new opt-in Enterprise beta chooses Haiku, Sonnet or Opus and an effort level from the task in a chat's opening message. That could remove some of the guesswork between a quick customer-email tidy-up and a more demanding account strategy or analysis task.",
-          "detail": "It requires administrator enablement, not merely a personal paid plan, and excludes some organisation configurations, including zero data retention. Australia is a supported region, but organisation eligibility still applies; there is no router surcharge, although Anthropic explicitly says automatic routing does not guarantee lower model spend.",
-          "source": "Anthropic",
-          "url": "https://claude.com/resources/articles/auto-model-router",
-          "published": "14 Dec, US announcement",
-          "tag": "Enterprise beta"
-        },
-        {
-          "id": "uk-russia-energy-cyber-attribution-20261215",
-          "storyKey": "uk-russia-june2026-energy-cyber-attribution-20261214",
-          "category": "Technology",
-          "title": "UK attributes an earlier energy cyber attack to Russia",
-          "summary": "Britain has newly accused Russia's FSB of a June attack on its energy sector and sanctioned FSB Center 16. The government says it is almost certain of the attribution, while Russia denies the allegation.",
-          "detail": "The timing matters: this is a new attribution and sanctions decision, not a fresh overnight outage. UK officials say the incident's impact was limited and energy supply was never threatened, so it should not be conflated with Australia's separate recent customer-data breaches.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-14/uk-accuses-russia-of-energy-cyber-attack/107499214",
-          "published": "14 Dec, 8:46 pm",
-          "tag": "Cyber security"
-        },
-        {
-          "id": "australia-building-code-consultation-20261215",
-          "storyKey": "australia-building-code-energy-accessibility-options-dec2026",
-          "category": "Australia & World",
-          "title": "Government considers cheaper builds with fewer mandatory features",
-          "summary": "A federal options paper canvasses relaxing new-home energy, accessibility and laundry requirements, including lower energy ratings for some homes under 80 square metres. These are consultation proposals, not rules that have already changed in NSW.",
-          "detail": "The government argues simpler requirements could cut construction costs, while disability advocates warn that accessible homes are a necessity and retrofitting costs more. Consultation runs until mid-January and any changes need state involvement, making the trade-off between upfront prices and long-term running costs the issue to watch.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-15/laundries-ramps-on-chopping-block-as-labor-pursues-cheap-homes/107498578",
-          "published": "15 Dec, 5:00 am",
-          "tag": "Consultation"
-        },
-        {
-          "id": "g20-putin-ukraine-address-20261215",
-          "storyKey": "g20-miami-putin-video-address-20261214",
-          "category": "Australia & World",
-          "title": "G20 leaders confront Putin over Ukraine",
-          "summary": "Vladimir Putin defended Russia's war by video at the Miami G20, after Donald Trump invited him to address the summit but did not invite Ukraine's president. Anthony Albanese joined several European and Canadian leaders in calling on Russia to end the war.",
-          "detail": "Trump also claimed another temporary Christmas ceasefire had been agreed, but this report does not establish a permanent peace settlement. The new development is the summit confrontation and diplomatic positioning, rather than a verified end to the fighting.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870",
-          "published": "15 Dec, 6:26 am",
-          "tag": "G20"
-        },
-        {
-          "id": "israel-october7-inquiry-announced-20261215",
-          "storyKey": "israel-october7-state-inquiry-announced-20261214",
-          "category": "Australia & World",
-          "title": "Israel announces a sweeping October 7 inquiry",
-          "summary": "Israel's new government has announced an investigation into the failures surrounding the October 7, 2023 attacks, delivering a central election commitment. Its remit can reach back years before the attacks, rather than examining only the immediate security breakdown.",
-          "detail": "The commission can compel evidence and make findings against individuals, with an interim report due within a year of starting and final recommendations in two years. This is a new accountability process, distinct from yesterday's foreign-policy speech, not findings already delivered or an announcement of a ceasefire.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-15/israel-government-approves-october-7-inquiry/107499382",
-          "published": "15 Dec, 2:22 am",
-          "tag": "Inquiry announced"
-        },
-        {
-          "id": "australia-state-of-climate2026-20261215",
-          "storyKey": "australia-bom-csiro-state-of-climate2026-report",
-          "category": "Australia & World",
-          "title": "New climate report puts humid heat in focus",
-          "summary": "The BOM and CSIRO's new two-year climate assessment finds Australia has warmed about 1.59C since 1910, with oceans around 1.08C warmer since 1900. For the first time, the report examines extremely humid heat, finding a significant increase in these days since the 1980s.",
-          "detail": "It also identifies longer fire seasons and more intense heavy rainfall. This is a fresh national assessment rather than another forecast for yesterday's Sydney heatwave; its practical message is that humidity, not just the headline temperature, increasingly shapes heat risk.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-15/humid-heat-flagged-as-major-risk-in-state-of-the-climate-report/107447866",
-          "published": "15 Dec, 6:05 am",
-          "tag": "New report"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-15T17:04:52+11:00",
-        "stories": [
-          {
-            "id": "tafe-nsw-staff-student-data-access-20261215-pm",
-            "storyKey": "tafe-nsw-staff-student-data-access-20261215",
-            "category": "Sydney & NSW",
-            "title": "TAFE NSW investigates unauthorised access to student and staff details",
-            "summary": "TAFE NSW says the email addresses and TAFE user IDs of about 1,600 staff and students were accessed in a cyber security incident. The education minister says there is currently no evidence the data was taken from its systems.",
-            "detail": "The source of the intrusion is still being investigated with Cyber Security NSW. The minister says affected individuals and the NSW privacy commissioner have been notified, and TAFE has taken steps to contain the incident.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
-            "published": "15 December, 4:01 pm; updated 4:27 pm AEDT",
-            "tag": "Investigation ongoing"
-          }
-        ],
-        "morningChecked": "2026-12-15T08:23:20+11:00"
       }
     }
   ]
