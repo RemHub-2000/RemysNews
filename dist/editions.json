@@ -1,6 +1,134 @@
 {
   "editions": [
     {
+      "date": "2026-12-23",
+      "label": "Wednesday, 23 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-23T08:26:01+11:00",
+      "stories": [
+        {
+          "id": "nsw-holiday-mountains-police-double-demerits-20261223-20261223-am",
+          "storyKey": "nsw-holiday-mountains-police-double-demerits-20261223",
+          "category": "Sydney & NSW",
+          "title": "Police boost Blue Mountains patrols ahead of holiday traffic",
+          "summary": "Police are adding patrols around Mount Victoria as Christmas traffic builds, with Transport for NSW warning of delays on the Great Western Highway detour via the Darling Causeway. NSW double demerits begin at midnight tonight, covering 24 December to 3 January.",
+          "detail": "If you're heading west, allow extra time and check Live Traffic NSW before leaving rather than assuming the usual highway route is open. The double-demerit period targets speeding, illegal mobile phone use, seatbelt and motorcycle helmet offences, not every traffic offence.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-23/central-west-and-western-plains-local-news-briefing/107530504",
+          "published": "23 December 2026, 7:53 am AEDT",
+          "tag": "Holiday roads"
+        },
+        {
+          "id": "nsw-youth-crime-parliament-report-20261223-20261223-am",
+          "storyKey": "nsw-youth-crime-parliament-report-20261223",
+          "category": "Sydney & NSW",
+          "title": "NSW report challenges claims of a statewide youth crime surge",
+          "summary": "A new upper house committee report finds youth offending has declined across NSW over the past 20 years, and criticises politicians and media for exaggerating its prevalence. It also says the evidence does not show that tougher 2024 bail rules reduced crime in Moree or elsewhere.",
+          "detail": "The report recommends police review how they communicate about children accused of crime; NSW Police says it will consider the findings. These are recommendations, not a change to bail law, and the statewide trend does not mean particular communities have no serious local problems.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-23/nsw-youth-crime-in-decline-new-report-finds/107529386",
+          "published": "23 December 2026, 6:23 am AEDT",
+          "tag": "NSW inquiry"
+        },
+        {
+          "id": "apple-ios-27-4-revised-beta1-20261222-20261223-am",
+          "storyKey": "apple-ios-27-4-revised-beta1-20261222",
+          "category": "Apple",
+          "title": "Apple issues a revised iOS 27.4 beta",
+          "summary": "Apple has released a revised first beta of iOS 27.4 for developer and public beta users, alongside fresh test builds for other platforms. This is a new build of the beta already covered last week, not the general release of iOS 27.4.",
+          "detail": "No new iPhone features have been confirmed, and the reason for the revision is still unclear: suggestions that it incorporates yesterday's security fixes remain speculation. If you're not enrolled in beta testing, this isn't an update you need to install.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
+          "published": "22 December 2026, 10:44 am PST; 23 December, 5:44 am AEDT",
+          "tag": "Beta update"
+        },
+        {
+          "id": "tesla-europe-v2l-outlet-adapter-20261222-20261223-am",
+          "storyKey": "tesla-europe-v2l-outlet-adapter-20261222",
+          "category": "Tesla",
+          "title": "Tesla announces vehicle-to-load power for Europe",
+          "summary": "Tesla has announced vehicle-to-load support for compatible European Model 3 and Model Y vehicles, with the required Outlet Adapter due on sale next month. Tesla's UK listing specifies up to 3 kW, enough for appliances and tools, rather than whole-home backup.",
+          "detail": "The important limit is hardware: Tesla lists compatibility for vehicles produced from late 2026 and tells owners to check for enabled Powershare support. This is not evidence of a software-only upgrade for older Model Ys, and this European announcement does not confirm Australian adapter availability.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5241/tesla-launches-vehicle-to-load-in-europe-for-model-3-and-y",
+          "published": "22 December 2026, publisher date",
+          "tag": "Europe announcement"
+        },
+        {
+          "id": "moonshot-kimi-k32-flash-release-20261222-20261223-am",
+          "storyKey": "moonshot-kimi-k32-flash-release-20261222",
+          "category": "AI",
+          "title": "Kimi launches a faster model for everyday document work",
+          "summary": "Moonshot AI has launched Kimi K3.2 Flash across its web and app products, Kimi Work and Kimi Code, with rollout taking up to 12 hours. It supports a one-million-token context window plus image and video inputs, while the company says K3.1 Pro remains stronger on demanding tasks.",
+          "detail": "The API and downloadable weights are promised for coming weeks, not available as part of this launch; Australian-specific access and billing have not been confirmed. One suggested test is to use fictional meeting notes to compare how well it extracts actions, owners and missing deadlines against your usual assistant.",
+          "source": "Moonshot AI",
+          "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+          "published": "22 December 2026, release announcement",
+          "tag": "Rolling out"
+        },
+        {
+          "id": "spacex-starship-flight16-double-catch-20261222-20261223-am",
+          "storyKey": "spacex-starship-flight16-double-catch-20261222",
+          "category": "Technology",
+          "title": "Starship completes its first double catch",
+          "summary": "SpaceX has recovered both major stages of Starship on the same test mission, with the upper stage returning to the Texas tower about 22 hours after the booster was caught. It is the first full recovery of the orbital launch system's major components, rather than just another booster landing.",
+          "detail": "The milestone moves SpaceX closer to its goal of reducing launch costs through full reuse. Recovering the hardware is not yet the same as proving it can be refurbished and flown repeatedly at low cost; the next planned flight is from Florida early next year.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-23/spacex-lands-historic-starship-double-catch-mission/107530442",
+          "published": "23 December 2026, 7:29 am AEDT",
+          "tag": "Spaceflight milestone"
+        },
+        {
+          "id": "iran-iraq-drone-strike-response-20261222-20261223-am",
+          "storyKey": "iran-iraq-drone-strike-response-20261222",
+          "category": "Australia & World",
+          "title": "Iran threatens a response after deadly strike in Iraq",
+          "summary": "Iran says an attack that killed three of its nationals in southern Iraq will not go unanswered, blaming the United States. Regional officials identified those killed as Quds Force commanders, while Iraq's prime minister confirmed a drone had struck a vehicle.",
+          "detail": "Reuters could not independently confirm a report attributing the strike to the US, and the Pentagon declined to comment. That distinction matters as the incident adds to tensions around Iraq and Gulf shipping.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/iran-condemns-us-attack-iraq-that-killed-three-iranians-2026-12-22/",
+          "published": "22 December 2026, Reuters publication date",
+          "tag": "Middle East"
+        },
+        {
+          "id": "eu-ukraine-defence-macro-financial-transfer-20261222-20261223-am",
+          "storyKey": "eu-ukraine-defence-macro-financial-transfer-20261222",
+          "category": "Australia & World",
+          "title": "EU transfers nearly €10 billion to Ukraine",
+          "summary": "The European Union says it is transferring almost €10 billion to Ukraine, including €8.37 billion for defence and €1.45 billion in macro-financial assistance. The latter is intended to help meet financing needs and maintain the operation of the state and public services.",
+          "detail": "This is a new transfer announcement, rather than a fresh estimate of the war's costs or a promise without a funding breakdown.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/eu-transfers-nearly-10-billion-ukraine-2026-12-22/",
+          "published": "22 December 2026, Reuters publication date",
+          "tag": "Ukraine support"
+        },
+        {
+          "id": "cotality-september2026-resale-profit-report-20261223-20261223-am",
+          "storyKey": "cotality-september2026-resale-profit-report-20261223",
+          "category": "Australia & World",
+          "title": "More Australian property sellers record a loss",
+          "summary": "Cotality's latest resale report finds 5.4% of homes sold at a loss in the September quarter, up from 4.6% in June. People who had owned their property for two years or less were more exposed, with almost one in ten selling below their purchase price.",
+          "detail": "The other side of the figures is that 94.6% still sold above what they paid, although the national median resale profit has fallen. These are completed resale results, not a forecast or a measure of profit after every ownership and transaction cost.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716",
+          "published": "23 December 2026, 1:01 am AEDT",
+          "tag": "Housing data"
+        },
+        {
+          "id": "maradona-medical-team-convictions-20261223-20261223-am",
+          "storyKey": "maradona-medical-team-convictions-20261223",
+          "category": "Australia & World",
+          "title": "Six medical staff convicted over Maradona's death",
+          "summary": "An Argentinian court has convicted six members of Diego Maradona's medical team over his death in 2020 while recovering from brain surgery. Neurosurgeon Leopoldo Luque received the longest sentence, ten years, while psychiatrist Agustina Cosachov was sentenced to nine years.",
+          "detail": "Three other defendants received shorter sentences for involuntary manslaughter, rather than the more serious offence applied to Luque, Cosachov and home-care coordinator Nancy Forlini. The verdict follows a case centred on responsibility for the footballer's care.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082",
+          "published": "23 December 2026, 2:48 am AEDT; updated 4:22 am",
+          "tag": "Court verdict"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "label": "Tuesday, 22 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -1074,166 +1202,6 @@
           }
         ],
         "morningChecked": "2026-12-17T08:26:31+11:00"
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "label": "Wednesday, 16 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "checked": "2026-12-16T08:22:41+11:00",
-      "stories": [
-        {
-          "id": "legal-aid-nsw-police-cyber-disclosures-20261216",
-          "storyKey": "legal-aid-nsw-police-insurance-data-breaches-20261215",
-          "category": "Sydney & NSW",
-          "title": "Legal Aid and a police service disclose further NSW cyber incidents",
-          "summary": "Late disclosures go beyond yesterday afternoon's TAFE report: Legal Aid NSW has suffered a breach declared a major incident, while data accessible through a third-party service on the NSW Police website was also accessed. Investigators are still establishing what was taken from Legal Aid.",
-          "detail": "Police say the third-party information initially appears to concern insurance matters, not a confirmed compromise of all police systems. The new disclosures were added to ABC's coverage on Tuesday evening; there is no established evidence here that these incidents share an attacker or were AI-assisted.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
-          "published": "15 Dec, updated 8:01 pm with further disclosures",
-          "tag": "New disclosures"
-        },
-        {
-          "id": "nsw-hsc-results-release-20261216",
-          "storyKey": "nsw-hsc2026-results-first-in-course-20261216",
-          "category": "Sydney & NSW",
-          "title": "HSC results arrive today, with ATARs due at 9 am",
-          "summary": "NSW's HSC cohort can access results from 6 am today, with ATARs released from 9 am. Yesterday's first-in-course ceremony recognised students across city and regional schools, including 59 students from 42 public schools.",
-          "detail": "One standout is Mount Carmel Catholic College's Adarsha Timilsina, who topped English Standard after failing English in year 10. It is a timely reminder that an earlier school result need not define a student's eventual outcome.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-16/first-in-course-student-recipients-honoured-in-nsw-hsc-2026/107501824",
-          "published": "16 Dec, 6:31 am",
-          "tag": "NSW education"
-        },
-        {
-          "id": "apple-ios274-first-developer-beta-20261216",
-          "storyKey": "apple-ios274-first-developer-beta-20261215",
-          "category": "Apple",
-          "title": "iOS 27.4 testing starts, including Australian Siri voice changes",
-          "summary": "Apple has released the first iOS 27.4 developer beta, build 24D5036h, rather than a new public stable update. Early changes include image search from Safari's address bar and expressive Siri AI voices for Australian, Irish and South African English.",
-          "detail": "The voice controls have stricter hardware requirements than basic Apple Intelligence, so they are not promised for every supported iPhone. This is developer testing, not confirmed public-beta or general availability; there is no need to move a working everyday phone onto it simply because 27.3 has shipped.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/",
-          "published": "16 Dec, 7:16 am (15 Dec, 12:16 pm PST)",
-          "tag": "Developer beta"
-        },
-        {
-          "id": "tesla-eu-assisted-driving-vote-20261216",
-          "storyKey": "tesla-eu-wide-assisted-driving-vote-20261215",
-          "category": "Tesla",
-          "title": "Tesla clears a major EU assisted-driving hurdle, rollout still pending",
-          "summary": "EU member states have backed Tesla Assisted Driving across the bloc, a significant regulatory advance beyond the individual national approvals. However, the European Commission must still formally adopt its decision, expected in January, before the wider rollout can start.",
-          "detail": "Tesla says its software is ready, but approval is not the same as delivery to owners today. The European system remains supervised and has region-specific restrictions; this vote neither confirms Australian availability of a newer FSD version nor changes eligibility for your particular Model Y.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january",
-          "published": "15 Dec, European vote and announcement",
-          "tag": "Regulatory approval step"
-        },
-        {
-          "id": "gemini-agent-australia-rollout-20261216",
-          "storyKey": "google-gemini-agent-australia-personal-accounts-20261215",
-          "category": "AI",
-          "title": "Google's new Gemini agent starts rolling out free in Australia",
-          "summary": "Google has begun an Australian rollout of a continuous Agent conversation that can prepare daily rundowns, spot schedule clashes and work across connected Google apps. Gemini Live also gains tasks that continue after a call ends, including preparing documents, spreadsheets and draft emails.",
-          "detail": "This is a staged release over coming days for adults using personal accounts across mobile, web and desktop, not confirmed access for employer-managed Workspace accounts. Suggested first test: use a dummy meeting email to prepare a calendar plan and follow-up draft, keeping real customer information out until workplace permissions and data rules are clear.",
-          "source": "Google Australia",
-          "url": "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/",
-          "published": "15 Dec, Australian launch announcement",
-          "tag": "Australian rollout"
-        },
-        {
-          "id": "salesforce-in-claude-general-availability-20261216",
-          "storyKey": "salesforce-in-claude-team-enterprise-ga-20261215",
-          "category": "AI",
-          "title": "Salesforce in Claude becomes generally available",
-          "summary": "Anthropic's Salesforce plugin is now generally available on Team and Enterprise, with 37 skills covering account research, meeting preparation, pipeline reviews and CRM updates. Salesforce permissions still govern access, and proposed record changes require approval by default.",
-          "detail": "For customer success, the useful reported workflow is turning notes or a transcript into a follow-up email, Slack summary and proposed CRM next steps. Australia is a supported Claude region and no specific Australian exclusion is stated, but an administrator must enable the integration; do not assume it is already approved or available in your organisation.",
-          "source": "Anthropic",
-          "url": "https://claude.com/resources/articles/salesforce-in-claude",
-          "published": "15 Dec, general availability update",
-          "tag": "Generally available"
-        },
-        {
-          "id": "esafety-final-transparency-report-20261216",
-          "storyKey": "esafety-final-bose-child-safety-report4-dec2026",
-          "category": "Technology",
-          "title": "eSafety finds persistent gaps in platforms' child-safety detection",
-          "summary": "The regulator's final report in a two-year transparency series finds limited progress in detecting newly created abuse material and live online abuse. The findings concern major messaging, video and social services, not just public social-media feeds.",
-          "detail": "There has been progress, including faster responses and new reporting or blocking tools, but eSafety says protection remains uneven as AI-generated material expands. Its latest assessment will inform Australia's transition towards stronger transparency and Digital Duty of Care obligations, rather than representing a new fine or a blanket finding that every service has identical failings.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282",
-          "published": "15 Dec, 10:49 pm",
-          "tag": "Online safety"
-        },
-        {
-          "id": "australian-housing-wealth-november-data-20261216",
-          "storyKey": "cotality-national-housing-wealth-nov2026-release",
-          "category": "Australia & World",
-          "title": "Housing values lose $500 billion, with Sydney leading price falls",
-          "summary": "New Cotality figures put Australia's residential property value at $11.7 trillion in November, down from $12.2 trillion a year earlier. National dwelling values fell 5.8 per cent, with Sydney recording the largest annual decline at 11.7 per cent.",
-          "detail": "The aggregate wealth figure and the dwelling-price index are different measures, so the $500 billion should not be read as a cash loss realised by every owner. Economists warn falling housing wealth can weaken spending; forecasts of further declines remain forecasts, not a measured outcome for an individual suburb or property.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826",
-          "published": "16 Dec, midnight",
-          "tag": "New housing data"
-        },
-        {
-          "id": "russia-ukraine-prisoner-exchange-starts-20261216",
-          "storyKey": "russia-ukraine-multiday-prisoner-exchange-20261215",
-          "category": "Australia & World",
-          "title": "Russia and Ukraine begin a major prisoner exchange",
-          "summary": "Ukraine says 500 of its troops have returned in the first stage of a multi-day exchange, while Russia also says it received 500 personnel. Some Ukrainians had been held since 2022, and the arrangement followed US-mediated negotiations.",
-          "detail": "Further stages are expected, with the overall swap described as potentially the largest of the war when completed, not already finished. This is a concrete humanitarian development beyond yesterday's G20 speeches, but it is not evidence that a permanent ceasefire or broader peace agreement is now in force.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
-          "published": "16 Dec, 2:40 am",
-          "tag": "Prisoner exchange"
-        },
-        {
-          "id": "iv-wellness-infusion-safety-alert-20261216",
-          "storyKey": "tga-ahpra-iv-wellness-infusion-hospitalisations-20261215",
-          "category": "Australia & World",
-          "title": "Six hospitalisations prompt warning over IV 'wellness' infusions",
-          "summary": "Health authorities are investigating at least six hospitalisations in NSW and Victoria after compounded IV infusions marketed for wellness. The TGA and Ahpra warn these unapproved products have not been assessed for safety, quality or effectiveness, with little evidence for many advertised benefits.",
-          "detail": "The investigation is ongoing, so a specific cause has not been established for every Australian case. Regulators advise discussing the risks with a healthcare practitioner before considering an infusion, and seeking urgent medical care if unwell afterwards; ordinary medically indicated IV treatment is not what this warning targets.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-15/australians-in-hospital-after-iv-wellness-infusions/107504118",
-          "published": "15 Dec, 10:22 pm",
-          "tag": "Health alert"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-16T17:02:46+11:00",
-        "stories": [
-          {
-            "id": "nsw-police-portal-precautionary-shutdown-20261216-pm",
-            "storyKey": "legal-aid-nsw-police-insurance-data-breaches-20261215",
-            "updatesStoryId": "legal-aid-nsw-police-cyber-disclosures-20261216",
-            "category": "Sydney & NSW",
-            "title": "NSW Police takes online reporting portal offline",
-            "summary": "NSW Police has temporarily taken its Community Portal and GunSafe services offline as a precaution, affecting online crime reports, police checks and several licence applications and payments. The shutdown follows advice from the Australian Signals Directorate and Cyber Security NSW.",
-            "detail": "Police say there is no evidence that their COPS database was accessed or that further data was taken. For non-emergency assistance while online reporting is unavailable, police direct people to 131 444; call 000 for emergencies.",
-            "source": "NSW Police",
-            "url": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwMjcxLmh0bWwmYWxsPTE%3D",
-            "published": "16 December, 10:31 am AEDT",
-            "tag": "Service disruption"
-          },
-          {
-            "id": "newcastle-mp-terror-plea-20261216-pm",
-            "storyKey": "newcastle-mp-terror-plea-20261216",
-            "category": "Sydney & NSW",
-            "title": "Man pleads guilty over attempted terror attack on NSW MP",
-            "summary": "Jordan Patten has pleaded guilty to attempting a terrorist act targeting Newcastle MP Tim Crakanthorp, changing his earlier not-guilty plea. A judge formally convicted him, with sentencing due in April.",
-            "detail": "Court facts say Patten entered the MP’s office in June 2024 intending to kill him; Crakanthorp was not there at the time. The case concerns that earlier incident, not a new attack today.",
-            "source": "ABC Newcastle",
-            "url": "https://www.abc.net.au/news/2026-12-16/man-pleads-guilty-to-mp-terror-charge/107351248",
-            "published": "16 December, 2:41 pm AEDT",
-            "tag": "NSW courts"
-          }
-        ],
-        "morningChecked": "2026-12-16T08:22:41+11:00"
       }
     }
   ]
