@@ -126,7 +126,51 @@
           "published": "22 December 2026, 7:36 am AEDT",
           "tag": "On-the-ground reporting"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-22T16:56:45+11:00",
+        "stories": [
+          {
+            "id": "new-lambton-landslip-buyback-package-20261222-pm",
+            "storyKey": "new-lambton-landslip-buyback-package-20261222",
+            "category": "Sydney & NSW",
+            "title": "Governments announce $50 million for Newcastle landslip recovery",
+            "summary": "The NSW and federal governments will fund a $50 million package to stabilise land and buy back properties affected by the New Lambton landslip. Sixteen households were displaced when the slope gave way in May 2025.",
+            "detail": "The package includes demolition and remediation work, with about $15 million set aside for land acquisition. Residents are due to hear more about individual payments and timing at a meeting in January.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-22/landslip-hit-land-in-new-lambton-to-be-bought-back-and-fixed/107524092",
+            "published": "22 December 2026, 3:31 pm AEDT",
+            "tag": "Recovery funding"
+          },
+          {
+            "id": "national-cabinet-cyber-criminal-attribution-20261222-pm",
+            "storyKey": "national-cabinet-cyber-attack-response-20261222",
+            "category": "Technology",
+            "title": "Cyber agencies attribute recent attacks to criminal groups",
+            "summary": "After briefing national cabinet, Australian Signals Directorate chief Abigail Bradshaw said agencies are confident opportunistic criminal syndicates, rather than state actors, are behind the recent wave of cyber attacks. The government urged people to use passkeys or multi-factor authentication, update software and back up important files.",
+            "detail": "Leaders also asked shoppers to buy only what they need to avoid adding pressure to disrupted supply chains. The attribution is the agencies’ assessment of the recent wave and does not establish the cause of every separate incident.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032",
+            "published": "22 December 2026, 1:42 pm AEDT",
+            "tag": "National cabinet"
+          },
+          {
+            "id": "dereel-grassfires-leave-now-20261222-pm",
+            "storyKey": "nsw-pre-christmas-heatwave-forecast-20261219",
+            "updatesStoryId": "nsw-pre-christmas-heatwave-forecast-20261219-20261222-am",
+            "category": "Australia & World",
+            "title": "Residents told to leave as Victorian grassfires spread",
+            "summary": "Two fast-moving grassfires south of Ballarat have prompted leave-now warnings for communities including Dereel, Corindhap and Rokewood. Strong northerly winds are making conditions difficult for firefighters.",
+            "detail": "The Colac-Ballarat Road is closed through Dereel. Conditions and warning areas can change quickly, so anyone nearby should check current VicEmergency advice.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310",
+            "published": "22 December 2026, 2 pm, updated 4:34 pm AEDT",
+            "tag": "Emergency warning"
+          }
+        ],
+        "morningChecked": "2026-12-22T08:23:48+11:00"
+      }
     },
     {
       "date": "2026-12-21",
