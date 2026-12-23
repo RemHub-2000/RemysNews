@@ -126,7 +126,50 @@
           "published": "23 December 2026, 2:48 am AEDT; updated 4:22 am",
           "tag": "Court verdict"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-23T17:05:19+11:00",
+        "stories": [
+          {
+            "id": "nsw-waste-energy-moratorium-rejected-20261223-pm",
+            "storyKey": "nsw-waste-energy-moratorium-rejected-20261223",
+            "category": "Sydney & NSW",
+            "title": "NSW rejects proposed pause on waste incinerators",
+            "summary": "The NSW government has rejected a parliamentary inquiry’s call for a moratorium on waste-to-energy incinerators, while giving full or in-principle support to 14 of its 22 recommendations.",
+            "detail": "The decision keeps proposals eligible for assessment in four designated areas, including Parkes and Tarago. Opponents have raised concerns about community acceptance, while the government says individual applications must be assessed on their merits.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+            "published": "23 December 2026, 3:21 pm AEDT",
+            "tag": "NSW policy"
+          },
+          {
+            "id": "asic-holiday-services-offline-20261223-pm",
+            "storyKey": "asic-holiday-precautionary-online-shutdown-20261223",
+            "category": "Technology",
+            "title": "ASIC suspends online services until 4 January",
+            "summary": "The corporate regulator is temporarily taking services offline as a precaution against cyber attacks over the holiday period. Company and business-name registrations, online registers and document lodgements will be unavailable.",
+            "detail": "ASIC says it will not pursue late fees or regulatory action where the shutdown causes missed lodgement or annual review deadlines. Several other government portals are also taking precautionary breaks.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722",
+            "published": "23 December 2026, 3:01 pm AEDT",
+            "tag": "Service interruption"
+          },
+          {
+            "id": "clint-eastwood-dies-20261223-pm",
+            "storyKey": "clint-eastwood-death-dec2026",
+            "category": "Australia & World",
+            "title": "Clint Eastwood dies aged 96",
+            "summary": "Actor and director Clint Eastwood has died at his California ranch, a family spokesperson confirmed. He became known for westerns and Dirty Harry before a directing career that included Unforgiven and Million Dollar Baby.",
+            "detail": "Both films won best picture and best director Oscars. Steven Spielberg, Morgan Freeman and Arnold Schwarzenegger were among those paying tribute.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980",
+            "published": "23 December 2026, 1:01 pm AEDT",
+            "tag": "Film"
+          }
+        ],
+        "morningChecked": "2026-12-23T08:26:01+11:00"
+      }
     },
     {
       "date": "2026-12-22",
