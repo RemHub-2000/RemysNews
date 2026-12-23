@@ -1,6 +1,98 @@
 {
   "editions": [
     {
+      "date": "2026-12-24",
+      "label": "Thursday, 24 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-24T08:26:57+11:00",
+      "stories": [
+        {
+          "id": "nsw-christmas-coastal-low-hazardous-surf-20261224-20261224-am",
+          "storyKey": "nsw-christmas-coastal-low-hazardous-surf-20261224",
+          "category": "Sydney & NSW",
+          "title": "A wet Christmas and hazardous surf are forecast for Sydney",
+          "summary": "The Bureau of Meteorology expects a low off the NSW coast to bring a cool, wet and windy Christmas, with hazardous surf extending from East Gippsland to Port Macquarie. ABC reports a Sydney maximum around 21°C and a high chance of rain tomorrow, a sharp change from the heat earlier this week.",
+          "detail": "The warning matters more than the temperature if you're planning a beach visit: waves of up to three metres are forecast, and the Bureau is discouraging a Christmas swim along the affected coast. Have an indoor alternative for lunch and recheck coastal warnings before heading out.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-24/christmas-day-weather-sydney-melbourne-brisbane-perth-mixed/107532052",
+          "published": "24 December 2026, 6:36 am AEDT",
+          "tag": "Christmas forecast"
+        },
+        {
+          "id": "western-sydney-seniors-social-housing-opening-20261224-20261224-am",
+          "storyKey": "western-sydney-seniors-social-housing-opening-20261224",
+          "category": "Sydney & NSW",
+          "title": "Twenty seniors move into new Western Sydney social housing",
+          "summary": "Residents are moving into an $8.5 million social housing complex managed by Homes NSW in time for Christmas. It has one- and two-bedroom units for people over 55 who cannot find affordable accommodation in the private rental market.",
+          "detail": "The opening provides permanent homes for 20 people, against a much larger statewide shortage: NSW's social housing waiting list reached 73,121 households in October. Separately, the Australian Homelessness Monitor cited in ABC's report found requests for help driven by rental stress had risen by 33% over six years.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
+          "published": "24 December 2026, 5:57 am AEDT; updated 6:25 am",
+          "tag": "Housing"
+        },
+        {
+          "id": "tesla-first-private-cybercab-delivery-20261223-20261224-am",
+          "storyKey": "tesla-first-private-cybercab-delivery-20261223",
+          "category": "Tesla",
+          "title": "Tesla delivers its first Cybercab to a private customer",
+          "summary": "Tesla has delivered a Cybercab to Austin buyer Matt Holm, moving the steering-wheel-free vehicle beyond Tesla's own ride-hailing fleet. The US offer is still invitation-only and restricted to approved robotaxi operating areas, with a US$29,990 purchase price and a required US$299 monthly autonomy subscription.",
+          "detail": "It's a significant commercial milestone, but not a general launch of unrestricted driverless ownership: US regulators are still investigating the vehicle's compliance with safety standards, without having made a finding of a violation. There is no confirmed Australian consumer launch, and the delivery does not change the capabilities or supervision requirements of an existing Model Y.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery",
+          "published": "23 December 2026; corroborated by Reuters at 5:07 am AEDT, 24 December",
+          "tag": "First private delivery"
+        },
+        {
+          "id": "jd-dreame-capital-injection-20261223-20261224-am",
+          "storyKey": "jd-dreame-capital-injection-20261223",
+          "category": "Technology",
+          "title": "JD.com steps in to support robot-vacuum maker Dreame",
+          "summary": "JD.com says it will inject capital into Dreame, acknowledging that the robot-vacuum manufacturer has been experiencing difficulties. The size and terms of the investment have not been disclosed, and Dreame did not respond to Reuters' request for comment.",
+          "detail": "IDC data cited by Reuters shows Dreame remained the world's second-largest robot-vacuum brand over January to September, despite shipments falling 42% in the third quarter from the second. This is a funding intervention, not an announcement that Australian products, app support or warranties are being withdrawn.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/chinas-jdcom-inject-capital-into-struggling-robot-vacuum-maker-dreame-2026-12-23/",
+          "published": "23 December 2026, Reuters publication date",
+          "tag": "Consumer technology"
+        },
+        {
+          "id": "ukraine-christmas-eve-barrage-icrc-strike-20261223-20261224-am",
+          "storyKey": "ukraine-christmas-eve-barrage-icrc-strike-20261223",
+          "category": "Australia & World",
+          "title": "Russian barrage kills at least 19 ahead of holiday truce",
+          "summary": "Russian missile and drone attacks on Ukraine killed at least 19 people and injured dozens before a 48-hour Christmas ceasefire scheduled to start at 8am today, Sydney time. A strike also hit the International Committee of the Red Cross delegation building in Kyiv, with the organisation reporting one person lightly injured.",
+          "detail": "The attacks affected energy and logistics infrastructure as well as residential areas, and thousands sheltered in metro stations. Both sides pledged to observe the holiday ceasefires, but the reports of these pre-truce attacks do not establish whether the ceasefire is holding after its scheduled start.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644",
+          "published": "24 December 2026, 1:09 am AEDT; updated 5:42 am",
+          "tag": "Ukraine"
+        },
+        {
+          "id": "trump-eisenkot-first-meeting-iran-syria-20261223-20261224-am",
+          "storyKey": "trump-eisenkot-first-meeting-iran-syria-20261223",
+          "category": "Australia & World",
+          "title": "Trump says there is no immediate plan for further action on Iran",
+          "summary": "Donald Trump says he has no immediate plan for further action against Iran following his first meeting with Israel's new prime minister, Gadi Eisenkot. The comments came after Benjamin Netanyahu publicly urged the leaders to plan another strike.",
+          "detail": "Trump also said he expected Israel to return Syrian territory, without identifying the areas or giving a timetable. Those statements are not an agreement to withdraw or an end to the wider conflict, but they set out the US position after the new Israeli leader's first face-to-face talks with him.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-23/new-israeli-pm-gadi-eisenkot-meets-donald-trump-in-florida/107526522",
+          "published": "23 December 2026, 12:16 pm AEDT; updated 2:10 pm",
+          "tag": "Middle East"
+        },
+        {
+          "id": "bicheno-five-missing-boat-search-20261224-20261224-am",
+          "storyKey": "bicheno-five-missing-boat-search-20261224",
+          "category": "Australia & World",
+          "title": "Search resumes for five missing off Tasmania",
+          "summary": "An air and sea search has resumed for two men and three children whose boat did not return from a craypot trip off Tasmania's east coast yesterday. The group left Bicheno in a 5.1-metre boat on Wednesday morning, and a relative raised the alarm when they failed to return by lunchtime.",
+          "detail": "Police vessels, helicopters and an Australian Maritime Safety Authority aircraft have been involved, with searching continuing into the night and resuming at first light. Police say conditions deteriorated into a treacherous swell; no trace of the boat or its passengers had been reported in ABC's 7:41am update.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-24/search-for-overdue-boat-off-tasmania-east-coast/107533156",
+          "published": "24 December 2026, 6:46 am AEDT; updated 7:41 am",
+          "tag": "Search and rescue"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "label": "Wednesday, 23 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -1074,177 +1166,6 @@
           }
         ],
         "morningChecked": "2026-12-18T08:22:53+11:00"
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "label": "Thursday, 17 December 2026",
-      "note": "Morning edition. Times are Sydney local unless stated.",
-      "stories": [
-        {
-          "id": "woolworths-online-2027-20261217-am",
-          "storyKey": "woolworths-second-cyberincident-outage-20261208",
-          "category": "Sydney & NSW",
-          "title": "Woolworths online ordering will not return until the new year",
-          "summary": "The material change this morning is the recovery timetable: Woolworths says online ordering will not resume until 2027 after its cyber attack. A staged return will happen only when systems are safe, while full operational recovery could take months.",
-          "detail": "That does not mean physical supermarkets will close for months, but Sydney shoppers still face stock gaps and manual workarounds. For Christmas groceries, do not rely on a normal Woolworths delivery slot returning next week; the company has also briefed staff about possible effects on casual hours.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074",
-          "published": "17 December 2026, 7:50 am AEDT",
-          "tag": "Material update"
-        },
-        {
-          "id": "coffs-bypass-opening-20261217-am",
-          "storyKey": "coffs-harbour-bypass-opening-20261217",
-          "category": "Sydney & NSW",
-          "title": "Coffs Harbour bypass reaches its opening date",
-          "summary": "The government scheduled the Coffs Harbour bypass to open to traffic in the early hours of today, following yesterday's ribbon-cutting. The 14-kilometre project completes the final Pacific Highway bypass between Sydney and Brisbane, a useful change ahead of the Christmas driving peak.",
-          "detail": "The new route is designed to avoid up to 12 sets of traffic lights and save up to 12 minutes, rather than guaranteeing those savings in holiday congestion. If you are heading north, check current traffic advice and navigation before travelling; the opening announcement does not establish new charging access for your Model Y.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-16/last-pacific-highway-bypass-opens-coffs-harbour/107498588",
-          "published": "16 December 2026, 8:54 am AEDT; opening scheduled for 17 December",
-          "tag": "NSW transport"
-        },
-        {
-          "id": "bronte-christmas-warning-20261217-am",
-          "storyKey": "bronte-christmas-day-gathering-warnings-20261216",
-          "category": "Sydney & NSW",
-          "title": "Bronte warns against another mass Christmas party",
-          "summary": "Waverley Council has put up warnings discouraging an unauthorised Christmas Day gathering at Bronte Beach after previous celebrations brought large crowds, rubbish and complaints. The new signs have prompted criticism from civil liberties advocates over their tone and implications.",
-          "detail": "The practical point for 25 December is to expect closer scrutiny of large, alcohol-fuelled gatherings, not to assume the beach itself has been announced closed. This is a dispute about managing crowds and public space, not evidence that all backpackers have been legally barred from visiting.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-16/waverley-council-no-backpacker-christmas-day-party-bronte-beach/107506426",
-          "published": "16 December 2026, 2:06 pm AEDT",
-          "tag": "Christmas planning"
-        },
-        {
-          "id": "apple-epic-documents-20261217-am",
-          "storyKey": "epic-apple-financial-document-sampling-filing-20261216",
-          "category": "Apple",
-          "title": "Epic challenges Apple's handling of court-ordered documents",
-          "summary": "Epic Games says a court-ordered sample revealed that Apple withheld financial documents relevant to the US dispute over external App Store payment commissions. In a new filing reported overnight, Epic is seeking broader access without Apple's existing pre-review process.",
-          "detail": "These are Epic's allegations and requests, not a fresh judicial finding that Apple broke the rules; Apple's response is due on 22 December. The commercial significance is the evidence underpinning payment fees and developer access, but this filing does not itself change App Store charges or payment options in Australia.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
-          "published": "16 December 2026, 12:41 pm PST, equivalent to 17 December, 7:41 am AEDT",
-          "tag": "Court filing"
-        },
-        {
-          "id": "tesla-california-driverless-application-20261217-am",
-          "storyKey": "tesla-california-driverless-testing-permit-application-20261216",
-          "category": "Tesla",
-          "title": "Tesla seeks California permission to test without a safety driver",
-          "summary": "California's DMV confirmed it is reviewing Tesla's application for driverless vehicle testing, Reuters reports. This is an application, not an approval: Tesla's existing testing permission requires a safety driver, and commercial driverless passenger services would also need separate regulatory clearance.",
-          "detail": "The distinction matters because testing permission would be a step towards wider autonomy operations, not a general right to sell unsupervised driving to owners. There is no confirmed change here to Australian availability or your Model Y's capabilities, hardware eligibility or subscription requirements.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/tesla-seeks-driverless-vehicle-testing-permit-california-bloomberg-news-reports-2026-12-16/",
-          "published": "16 December 2026, 3:59 pm UTC, equivalent to 17 December, 2:59 am AEDT",
-          "tag": "Application, not approval"
-        },
-        {
-          "id": "gemini-live-duplex-models-20261217-am",
-          "storyKey": "google-gemini-live-1-duplex-1-release-20261216",
-          "category": "AI",
-          "title": "Google releases new real-time voice models",
-          "summary": "Google has introduced Gemini Live 1 and Gemini Live Duplex 1 through AI Studio and its Live Interactions API. Duplex is designed to listen, speak and watch simultaneously, while the standard Live 1 model also begins rolling out in the mobile Gemini app.",
-          "detail": "AI Studio supports Australia, but developer availability is not proof that Duplex is already in your consumer app or employer-managed account; account access and workplace controls still apply. One suggested experiment is a mock business review where an assistant watches your slides and challenges your argument in conversation, using non-sensitive material until your workplace approves the tool.",
-          "source": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-          "published": "16 December 2026",
-          "tag": "Released, with staged app rollout"
-        },
-        {
-          "id": "claude-plugin-signin-20261217-am",
-          "storyKey": "sign-in-with-claude-third-party-plugins-beta-20261216",
-          "category": "AI",
-          "title": "Claude account sign-in expands to third-party plugins",
-          "summary": "Anthropic has launched a beta allowing supported third-party plugins to offer sign-in with a Claude account. The announcement lists Free, Pro, Max, Ultra and Team accounts, with partners including workflow services such as Zapier; Enterprise is not among the listed eligible plans.",
-          "detail": "This is an authentication capability, not a promise that your Claude subscription pays for a partner's service or provides free model usage there. It could reduce setup friction for a future workflow, but check each plugin's permissions, billing and Australian eligibility before connecting work accounts; the announcement does not establish universal availability.",
-          "source": "Anthropic",
-          "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
-          "published": "16 December 2026",
-          "tag": "Beta"
-        },
-        {
-          "id": "us-states-ai-oversight-suit-20261217-am",
-          "storyKey": "four-us-states-independent-ai-safety-oversight-lawsuit-20261216",
-          "category": "Technology",
-          "title": "Four US states seek independent oversight of high-risk AI",
-          "summary": "Rhode Island, Kentucky, New Hampshire and New Mexico have sued major American and Chinese AI companies, seeking restrictions on high-risk model development and release until independent safety oversight exists. The defendants include OpenAI, Anthropic, Google and Meta, alongside other developers.",
-          "detail": "This is a request to a federal court, not an order already stopping products, and the states' safety claims remain allegations. For people adopting AI at work, the potential significance is future release conditions and assurance requirements, not an immediate Australian ban or a reason to assume your existing tools have been switched off.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656",
-          "published": "17 December 2026, 4:48 am AEDT",
-          "tag": "Legal action"
-        },
-        {
-          "id": "un-peacekeepers-syria-strike-20261217-am",
-          "storyKey": "israeli-fire-un-peacekeepers-syria-20261216",
-          "category": "Australia & World",
-          "title": "UN peacekeepers killed after Israeli fire hits Syria outpost",
-          "summary": "Israeli fire has struck a UN position in Syria near the occupied Golan Heights, killing Nepalese peacekeepers. Israel says the hit was unintended, and Prime Minister Gadi Eisenkot has ordered an investigation.",
-          "detail": "The casualty figures are still developing: the UN's initial briefing confirmed two deaths and 12 wounded, while subsequent ABC reporting cited four deaths. Those figures have not been reconciled in the material checked for this edition, so treat the exact toll as provisional rather than a settled count.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646",
-          "published": "17 December 2026",
-          "tag": "Developing"
-        },
-        {
-          "id": "india-mine-rescue-australian-expert-20261217-am",
-          "storyKey": "arnold-dix-india-chinakuri-mine-rescue-20261216",
-          "category": "Australia & World",
-          "title": "Australian expert heads to India's mine rescue",
-          "summary": "Australian engineer Arnold Dix is heading to assist the rescue operation at West Bengal's Chinakuri No. 3 mine after Sunday's explosion killed at least 18 people and left others trapped. The new development is his involvement in the rescue, rather than a new explosion.",
-          "detail": "Toxic gases, poor ventilation and unstable debris are complicating access, with further explosions a concern. Dix says survivors may still be possible, but that is an assessment of rescue prospects, not confirmation that trapped miners have been found alive or brought out.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-16/australian-helps-indian-mine-rescue-operatio/107508716",
-          "published": "16 December 2026, 8:46 pm AEDT",
-          "tag": "Rescue operation"
-        }
-      ],
-      "checked": "2026-12-17T08:26:31+11:00",
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-17T17:04:42+11:00",
-        "stories": [
-          {
-            "id": "david-jones-four-additional-closures-20261217-pm",
-            "storyKey": "david-jones-additional-store-closures-dec2026",
-            "category": "Australia & World",
-            "title": "David Jones to close four more stores",
-            "summary": "Receivers have decided to close four additional David Jones stores in Adelaide, Brisbane and Melbourne. The retail workers’ union says more than 500 further jobs are set to go.",
-            "detail": "The new sites are Adelaide Central Plaza, Indooroopilly, Carindale and Southland. Final trading dates have not been confirmed, and the administrators are still seeking a buyer for the business.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922",
-            "published": "17 December, 2:52 pm; updated 4:47 pm AEDT",
-            "tag": "Retail"
-          },
-          {
-            "id": "australia-november2026-unemployment-20261217-pm",
-            "storyKey": "australia-labour-force-november2026-release",
-            "category": "Australia & World",
-            "title": "Unemployment dips, but full-time jobs fall",
-            "summary": "Australia’s unemployment rate edged down from 4.9% to 4.8% in November, according to new seasonally adjusted figures. Employment rose by 17,900, but the increase was entirely in part-time work.",
-            "detail": "Full-time employment fell by 41,800 while part-time employment increased by 59,700. The mix points to a softer labour market despite the lower headline unemployment rate.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
-            "published": "17 December, 11:49 am; updated 2:42 pm AEDT",
-            "tag": "Jobs data"
-          },
-          {
-            "id": "trump-epstein-records-bill-veto-20261217-pm",
-            "storyKey": "trump-epstein-records-bill-veto-20261217",
-            "category": "Australia & World",
-            "title": "Trump vetoes bill seeking further Epstein file releases",
-            "summary": "US President Donald Trump has vetoed legislation intended to require the release of more records concerning Jeffrey Epstein. Trump called the bill unconstitutional, while congressional leaders are considering an attempt to override his veto.",
-            "detail": "An override would require the necessary votes in both chambers of Congress. That process has not yet happened, so the bill’s ultimate outcome remains uncertain.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-17/trump-vetoes-legislation-requiring-release-of-epstein-files/107513404",
-            "published": "17 December, 4:10 pm; updated 4:41 pm AEDT",
-            "tag": "United States"
-          }
-        ],
-        "morningChecked": "2026-12-17T08:26:31+11:00"
       }
     }
   ]
