@@ -90,7 +90,63 @@
           "published": "24 December 2026, 6:46 am AEDT; updated 7:41 am",
           "tag": "Search and rescue"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-24T17:05:34+11:00",
+        "stories": [
+          {
+            "id": "bicheno-three-children-found-20261224-pm",
+            "storyKey": "bicheno-five-missing-boat-search-20261224",
+            "updatesStoryId": "bicheno-five-missing-boat-search-20261224-20261224-am",
+            "category": "Australia & World",
+            "title": "Three children found dead in Tasmanian boat search",
+            "summary": "Police have found the bodies of three children and an overturned boat off Tasmania’s east coast. They believe the children were from the missing party, although formal identification is yet to take place.",
+            "detail": "Two adult men remain missing and the air and sea search continues. Police say they have significant concerns for their welfare.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-24/three-bodies-located-in-search-for-recreational-crayfish-boat/107535318",
+            "published": "24 December 2026, 4:31 pm AEDT",
+            "tag": "Search update"
+          },
+          {
+            "id": "qantaslink-christmas-eve-50-cancellations-20261224-pm",
+            "storyKey": "qantaslink-a220-pilot-industrial-action-dec2026",
+            "category": "Australia & World",
+            "title": "At least 50 Qantas flights cancelled on Christmas Eve",
+            "summary": "Qantas says at least 50 domestic flights were cancelled today as QantasLink pilot industrial action continues, with disruptions affecting airports including Sydney, Melbourne and Brisbane.",
+            "detail": "The airline says it has added 25 services and expects most affected passengers to arrive within a few hours of their original time. Check your flight directly with the airline before leaving for the airport.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
+            "published": "24 December 2026, 2:13 pm AEDT",
+            "tag": "Travel disruption"
+          },
+          {
+            "id": "victoria-youth-justice-legislation-passes-20261224-pm",
+            "storyKey": "victoria-youth-justice-adult-crime-legislation-20261224",
+            "category": "Australia & World",
+            "title": "Victoria passes youth justice changes",
+            "summary": "Victoria’s parliament has passed legislation expanding the serious offences for which young people can be tried in the County Court, including armed robbery, kidnapping and rape. It is the first legislation passed by Premier Jess Wilson’s government.",
+            "detail": "The upper house passed the bill without amendments with One Nation’s support. Other government bills remained under debate on Christmas Eve.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-24/victoria-parliament-passes-adult-crime-adult-time-laws/107534420",
+            "published": "24 December 2026, 11:40 am AEDT",
+            "tag": "Victoria"
+          },
+          {
+            "id": "us-china-trade-truce-extension-20261224-pm",
+            "storyKey": "us-china-busan-trade-truce-extension-20261224",
+            "category": "Australia & World",
+            "title": "US announces six-month extension to China trade truce",
+            "summary": "The US administration says its trade truce with China has been extended until July 2027, with lower tariffs and eased restrictions on some exports to continue. Beijing has not yet confirmed the extension.",
+            "detail": "The announcement follows talks between Donald Trump and Xi Jinping at the G20. It comes as a separate US chip-export bill awaits the president’s signature.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346",
+            "published": "24 December 2026, 12:50 pm AEDT",
+            "tag": "Trade"
+          }
+        ],
+        "morningChecked": "2026-12-24T08:26:57+11:00"
+      }
     },
     {
       "date": "2026-12-23",
