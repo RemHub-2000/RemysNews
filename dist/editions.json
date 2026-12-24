@@ -1,6 +1,122 @@
 {
   "editions": [
     {
+      "date": "2026-12-25",
+      "label": "Friday, 25 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-25T08:26:04+11:00",
+      "stories": [
+        {
+          "id": "central-coast-budgewoi-kayak-fatality-20261224-20261225-am",
+          "storyKey": "central-coast-budgewoi-kayak-fatality-20261224",
+          "category": "Sydney & NSW",
+          "title": "Father dies and daughter is rescued after Central Coast kayak capsizes",
+          "summary": "A 35-year-old man has died after a kayak carrying him and his seven-year-old daughter overturned on Budgewoi Lake near Toukley on Christmas Eve. Police say emergency crews were called after 4pm as deteriorating weather made it difficult for the pair to return, before the kayak capsized during rescue efforts.",
+          "detail": "The girl was rescued and treated for non-life-threatening injuries. It's a separate incident from the Tasmanian boat search covered yesterday, and a reminder that dangerous conditions can develop on sheltered waterways as well as exposed beaches.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-24/kayaker-found-dead-on-central-coast/107536100",
+          "published": "24 December 2026, 11:48 pm AEDT; updated 25 December, 12:18 am",
+          "tag": "Central Coast"
+        },
+        {
+          "id": "apple-tv-cancellation-report-20261224-20261225-am",
+          "storyKey": "apple-tv-cancellation-report-20261224",
+          "category": "Apple",
+          "title": "Apple TV reportedly ends several series, including Dark Matter",
+          "summary": "9to5Mac, citing a new Deadline report, says Apple TV has cancelled several series including Dark Matter, Loot and Pachinko. The report mixes cancellations affecting shows that aired new seasons this year with older decisions that had not previously been publicly reported.",
+          "detail": "That does not mean every show was cancelled on Christmas Eve, or that existing episodes are being removed from the catalogue. The useful takeaway for your watchlist is that these reported cancellations mean further seasons are not planned, rather than an announced shutdown of the streaming service.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/",
+          "published": "24 December 2026, 11:29 am PST; 25 December, 6:29 am AEDT",
+          "tag": "Reported cancellations"
+        },
+        {
+          "id": "tesla-fsd-v152-tap-to-drive-demonstration-20261224-20261225-am",
+          "storyKey": "tesla-fsd-v152-tap-to-drive-demonstration-20261224",
+          "category": "Tesla",
+          "title": "Tesla previews choosing a parking spot directly on screen",
+          "summary": "Tesla has demonstrated a forthcoming FSD v15.2 feature that lets a driver select a destination within the car's Reality View, including a particular parking space or a spot at the kerb. A preview of the parked car can be flipped to choose whether it reverses in or parks nose-first.",
+          "detail": "Tesla says the feature will roll out shortly, so this is an announced capability, not confirmation that owners can install it now. The demonstration uses a Model Y, but Australian availability, eligible hardware and applicability to your car have not been confirmed; it should not be confused with permission for unsupervised driving.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5251/tesla-fsd-v152-adds-tap-to-park-in-reality-view-lets-you-choose-to-back-in-or-pull-in",
+          "published": "24 December 2026, Tesla announcement",
+          "tag": "Preview, not general release"
+        },
+        {
+          "id": "openai-sound-generation-paid-plans-release-20261224-20261225-am",
+          "storyKey": "openai-sound-generation-paid-plans-release-20261224",
+          "category": "AI",
+          "title": "ChatGPT and Codex gain sound generation",
+          "summary": "OpenAI has announced sound generation for speech, effects and ambience in ChatGPT and Codex. Its current support guidance says the feature is available globally, including Australia, on paid plans through web and desktop, with usage limits; it is not available through the API or in Instant.",
+          "detail": "One idea to try is a short narration from a written, fictional customer-demo script, then compare a friendly and a more formal delivery before deciding what suits a presentation. This is new audio generation rather than a tool for editing an existing recording, and generated speech should be reviewed before it is used externally.",
+          "source": "OpenAI",
+          "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+          "published": "24 December 2026, release announcement; current availability checked today",
+          "tag": "Released"
+        },
+        {
+          "id": "netherlands-meta-smart-glasses-sales-halt-20261224-20261225-am",
+          "storyKey": "netherlands-meta-smart-glasses-sales-halt-20261224",
+          "category": "Technology",
+          "title": "Dutch court orders Meta to stop selling camera-equipped glasses",
+          "summary": "A Dutch court has ordered an immediate halt to Meta smart-glasses sales in the Netherlands, finding that the discreet design and recording indicator did not adequately protect bystanders from covert filming. The interim decision also restricts processing recordings of Dutch residents and using those recordings to train AI.",
+          "detail": "Meta says it fundamentally disagrees and will appeal. The order is Dutch, not an Australian sales ban, but it is a significant test of whether manufacturers can leave responsibility for recording privacy entirely to users.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "published": "24 December 2026, Reuters publication date",
+          "tag": "Privacy ruling"
+        },
+        {
+          "id": "us-senate-chip-export-control-package-20261220-20261225-am",
+          "storyKey": "us-senate-chip-export-control-package-20261220",
+          "category": "Technology",
+          "title": "Trump says he will sign tighter AI-chip export controls",
+          "summary": "Donald Trump has told NBC he will sign the chip-export legislation passed by Congress, after earlier expressing concerns about its impact. China has warned it will take countermeasures if the restrictions go ahead.",
+          "detail": "This moves the story beyond the Senate vote covered earlier in the week, but Reuters says the White House has not confirmed when he will sign. The bill would strengthen tracking and export restrictions for advanced chips and chipmaking equipment, with implications for suppliers in the US, Japan and the Netherlands as well as China.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+          "published": "25 December 2026, 4:56 am AEDT",
+          "tag": "Decision to sign, not yet enacted"
+        },
+        {
+          "id": "ukraine-christmas-eve-barrage-icrc-strike-20261223-20261225-am",
+          "storyKey": "ukraine-christmas-eve-barrage-icrc-strike-20261223",
+          "category": "Australia & World",
+          "title": "Christmas truce reduces major strikes, but both sides allege breaches",
+          "summary": "Ukraine and Russia are accusing each other of violating the holiday ceasefire that began yesterday. ABC reports no major assaults or strikes on Thursday, while Volodymyr Zelenskyy says frontline attacks killed civilians and Vladimir Putin describes the truce as largely being observed.",
+          "detail": "The significant change from yesterday's pre-truce bombardment is a reported reduction in large-scale attacks, not an absence of fighting. Kyiv wants the pause extended across the holiday period; Moscow says it has received no proposal beyond the three planned two-day truces.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
+          "published": "25 December 2026, 5:55 am AEDT",
+          "tag": "Ceasefire update"
+        },
+        {
+          "id": "cyanergy-collapse-creditor-referral-afp-20261225-20261225-am",
+          "storyKey": "cyanergy-collapse-creditor-referral-afp-20261225",
+          "category": "Australia & World",
+          "title": "Cyanergy creditors refer company collapse to federal police",
+          "summary": "ABC reports that creditors have referred the collapse of energy installer Cyanergy to the AFP, which confirms receiving a report of a crime. The company, which sold solar panels, heat pumps and air-conditioning through a Victorian rebate scheme and also operated in NSW and Queensland, went into administration in March owing about $17 million.",
+          "detail": "Liquidators have been examining transactions, but say many previously unallocated payments can now be linked to recipients and access to company records has improved. A referral and enquiries are not a finding of criminal wrongdoing, and the amount creditors may recover remains uncertain.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096",
+          "published": "25 December 2026, 5:30 am AEDT",
+          "tag": "New reporting"
+        },
+        {
+          "id": "us-cuba-maritime-training-confirmation-20261225-20261225-am",
+          "storyKey": "us-cuba-maritime-training-confirmation-20261225",
+          "category": "Australia & World",
+          "title": "US confirms military exercises near Cuba amid rising tensions",
+          "summary": "US Southern Command has confirmed maritime and amphibious training near its Guantánamo Bay base, as tensions with Cuba continue to rise. US officials told the Associated Press that the exercises relate to the wider campaign against drug trafficking, not an operation against Cuba.",
+          "detail": "ABC's report canvasses experts' concerns about possible escalation, but those assessments are forecasts, not evidence that an attack has been ordered. The confirmed development is the training activity; its significance should be kept separate from speculation about Washington's next move.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
+          "published": "25 December 2026, 5:59 am AEDT",
+          "tag": "US and Cuba"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "label": "Thursday, 24 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -1014,214 +1130,6 @@
           }
         ],
         "morningChecked": "2026-12-19T08:21:36+11:00"
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "label": "Friday, 18 December 2026",
-      "note": "Morning edition. Dates and times are Sydney local unless stated.",
-      "checked": "2026-12-18T08:22:53+11:00",
-      "stories": [
-        {
-          "id": "bondi-royal-commission-final-report-20261218-20261218-am",
-          "storyKey": "bondi-royal-commission-final-report-20261218",
-          "category": "Sydney & NSW",
-          "title": "Bondi royal commission’s final report is due today",
-          "summary": "Virginia Bell is due to deliver the final report of the Royal Commission on Antisemitism and Social Cohesion today. It follows 62 hearing days and will address issues including antisemitism in institutions, how authorities respond and how to strengthen social cohesion.",
-          "detail": "The findings are not yet public. Material about the attack itself will be withheld to protect criminal proceedings, so the public report will not provide a full account of what happened at Bondi.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-final-report-/107455064",
-          "published": "18 December 2026, 5:17 am AEDT",
-          "tag": "Report due"
-        },
-        {
-          "id": "garfield-road-east-construction-start-20261217-20261218-am",
-          "storyKey": "garfield-road-east-construction-start-20261217",
-          "category": "Sydney & NSW",
-          "title": "Construction starts on a $440 million north-west Sydney road upgrade",
-          "summary": "Work has begun on the 3.1 km Garfield Road East upgrade between Riverstone and Box Hill. The project will replace two lanes with a four-lane divided road and improve facilities for people walking, cycling or using public transport.",
-          "detail": "Vegetation clearing is underway and barriers are due in the coming weeks; the new road capacity is not expected until late 2029. A separate $360 million NSW commitment advances the Garfield Road West upgrade.",
-          "source": "NSW Government",
-          "url": "https://www.nsw.gov.au/ministerial-releases/garfield-road-east-upgrade-moving-ahead",
-          "published": "17 December 2026",
-          "tag": "Construction underway"
-        },
-        {
-          "id": "apple-27-4-first-public-beta-20261217-20261218-am",
-          "storyKey": "apple-27-4-first-public-beta-20261217",
-          "category": "Apple",
-          "title": "iOS 27.4 moves from developer testing to public beta",
-          "summary": "Apple has opened 27.4 testing to people enrolled in its public beta programme, including on iPhone, iPad and Apple TV. The iPhone beta adds photo search in Safari and extends Siri pace and expressivity controls to Australian English on supported devices.",
-          "detail": "The change is wider access to testing, not a general update or a confirmed fix for existing issues. If you rely on your phone for work or travel, it is reasonable to wait for the stable release.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more/",
-          "published": "17 December 2026, 10:32 am PST; 18 December, 5:32 am AEDT",
-          "tag": "Public beta"
-        },
-        {
-          "id": "tesla-round-rock-cybercab-crash-routing-20261217-20261218-am",
-          "storyKey": "tesla-round-rock-cybercab-crash-routing-20261217",
-          "category": "Tesla",
-          "title": "Tesla robotaxis take slower routes after a Texas crash",
-          "summary": "A Cybercab hit a barrier in Round Rock on 15 December. The new development is a reported routing restriction: Not a Tesla App says some local rides have resumed, but robotaxis appear to be avoiding roads signed at 45 mph or above, making trips between Round Rock and Austin difficult to book.",
-          "detail": "Tesla has not publicly confirmed how long the change will last. This concerns the US robotaxi service, not a confirmed change to supervised driving or software eligibility for Australian Model Y owners.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
-          "published": "17 December 2026, US reporting",
-          "tag": "Reported service change"
-        },
-        {
-          "id": "meta-muse-realtime-voice-developer-api-20261217-20261218-am",
-          "storyKey": "meta-muse-realtime-voice-developer-api-20261217",
-          "category": "AI",
-          "title": "Meta opens its voice model to developers",
-          "summary": "Meta has made Muse Realtime Voice available through its Model API; the model already powers voice in Muse itself. The developer release enables an app to keep a conversation going while a separate agent handles a task like looking up an account in the background.",
-          "detail": "That could help with voice support where searches interrupt the conversation, but it is an integration rather than a ready-made contact centre feature. Meta ties API access to regional and billing support; Australian access for this model was not independently confirmed.",
-          "source": "Meta AI Research",
-          "url": "https://research.meta.ai/blog/muse-realtime-voice",
-          "published": "17 December 2026",
-          "tag": "Developer release"
-        },
-        {
-          "id": "elyx-1-0-free-agent-design-editor-20261217-20261218-am",
-          "storyKey": "elyx-1-0-free-agent-design-editor-20261217",
-          "category": "AI",
-          "title": "Elyx launches a free design editor that agents can edit",
-          "summary": "The Sketch co-founders have released Elyx 1.0, a downloadable visual editor that stores designs in readable text files. Codex or Claude Code can edit those files, while you can still move and adjust elements on the canvas yourself.",
-          "detail": "The free editor is offered for Mac, Windows and Linux; the Mac version needs Apple silicon and macOS Tahoe 26 or later, and AI usage limits still apply. One idea: use a fictional brand to mock up two onboarding screens, then compare them in a workshop without sharing customer data.",
-          "source": "Elyx",
-          "url": "https://elyx.design/updates/launch",
-          "published": "17 December 2026",
-          "tag": "Released"
-        },
-        {
-          "id": "eu-tiktok-addictive-design-dsa-fine-20261217-20261218-am",
-          "storyKey": "eu-tiktok-addictive-design-dsa-fine-20261217",
-          "category": "Technology",
-          "title": "EU fines TikTok €1.91 billion over addictive design",
-          "summary": "The European Commission says TikTok failed to adequately assess and reduce risks from features including infinite scroll and autoplay, particularly for minors and vulnerable adults. It has ordered design changes, such as meaningful screen-time breaks, and says TikTok must submit a plan by May.",
-          "detail": "TikTok disputes the decision and says it will challenge it in court. This is an EU enforcement action, so it does not mean the Australian app has already changed.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502",
-          "published": "17 December 2026, 11:15 pm AEDT",
-          "tag": "EU enforcement"
-        },
-        {
-          "id": "yotpo-retailer-data-breach-dec2026-20261218-am",
-          "storyKey": "yotpo-retailer-data-breach-dec2026",
-          "category": "Technology",
-          "title": "Yotpo brings forward mandatory multi-factor authentication",
-          "summary": "Yotpo has made multi-factor authentication mandatory for all organisations from 17 December, bringing the change forward from January. It follows a breach at the reviews and loyalty provider affecting customer or order details at multiple retailers, including Kathmandu and Rip Curl, according to ABC reporting.",
-          "detail": "Staff are prompted at their next sign-in. For retail teams, this is also a reminder to check which vendors hold order data and who owns breach communications; Yotpo says payment details and passwords were not stolen.",
-          "source": "Yotpo Status",
-          "url": "https://status.yotpo.com/incidents/qw1sg9n5hjby",
-          "published": "17 December 2026, 4 pm UTC; 18 December, 3 am AEDT",
-          "tag": "Security control"
-        },
-        {
-          "id": "coles-november-cyberattack-impact-report-20261218-20261218-am",
-          "storyKey": "coles-november-cyberattack-impact-report-20261218",
-          "category": "Technology",
-          "title": "Coles disruption was wider than disclosed, ABC reports",
-          "summary": "ABC reporting on the November incident says three stores went offline and grocery distribution and refunds were affected. Two sources told the ABC that AI appears to have helped the attacker, an assessment rather than a confirmed finding from Coles.",
-          "detail": "Coles says security experts consider the incident contained and did not comment on the specific claims. This is new reporting about the earlier breach, not news of another attack or a current Coles outage.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
-          "published": "18 December 2026, 5 am AEDT",
-          "tag": "New reporting"
-        },
-        {
-          "id": "trump-epstein-records-bill-veto-20261217-20261218-am",
-          "storyKey": "trump-epstein-records-bill-veto-20261217",
-          "category": "Australia & World",
-          "title": "US Congress overrides Trump’s Epstein bill veto",
-          "summary": "Both chambers voted to override the veto, turning the bill into law without President Donald Trump’s signature. It gives Epstein’s victims, state attorneys-general and members of Congress standing to sue to enforce disclosure, and narrows grounds for withholding documents.",
-          "detail": "That gives those parties a way to challenge delays, but does not mean the remaining records have already been released. Trump says he will continue opposing the measure.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-18/epstein-vote-override-veto/107514596",
-          "published": "18 December 2026, updated 7:07 am AEDT",
-          "tag": "Material update"
-        },
-        {
-          "id": "uk-burnham-house-of-lords-replacement-plan-20261217-20261218-am",
-          "storyKey": "uk-burnham-house-of-lords-replacement-plan-20261217",
-          "category": "Australia & World",
-          "title": "Burnham proposes replacing the House of Lords",
-          "summary": "UK Prime Minister Andy Burnham has proposed an indirectly elected senate representing the nations and regions of the UK. The Commons would retain its lead role in making laws, while the new chamber would scrutinise legislation.",
-          "detail": "It is a proposal, not an abolition vote: the government plans to bring forward legislation in this parliament. Buckingham Palace says it is discussing how to preserve the upper chamber’s scrutiny role.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810",
-          "published": "18 December 2026, 4 am AEDT",
-          "tag": "Proposal"
-        },
-        {
-          "id": "russia-ukraine-zaporizhzhia-kharkiv-strikes-20261217-20261218-am",
-          "storyKey": "russia-ukraine-zaporizhzhia-kharkiv-strikes-20261217",
-          "category": "Australia & World",
-          "title": "Russian strikes kill at least eight in two Ukrainian regions",
-          "summary": "Officials in Ukraine say at least eight people were killed and more than 70 wounded in attacks on Zaporizhzhia and Kharkiv. In Zaporizhzhia city, emergency workers fought a fire at an apartment block and residents fled damaged homes.",
-          "detail": "The strikes are a separate development from this week’s prisoner exchange. They underline that progress on returning detainees has not produced a wider halt in fighting.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/europe/more-than-20-injured-russian-strikes-batter-southeastern-ukraine-2026-12-17/",
-          "published": "17 December 2026",
-          "tag": "Conflict update"
-        },
-        {
-          "id": "arnold-dix-india-chinakuri-mine-rescue-20261216-20261218-am",
-          "storyKey": "arnold-dix-india-chinakuri-mine-rescue-20261216",
-          "category": "Australia & World",
-          "title": "India mine disaster toll rises to at least 33",
-          "summary": "At least 33 bodies have been recovered from the Chinakuri No. 3 mine in West Bengal, with up to 30 more workers feared trapped. Australian engineer Arnold Dix is now at the site and says restoring ventilation after the blast carries a risk of further explosions.",
-          "detail": "The recovery effort continues, but the figures for people still underground remain provisional. The higher confirmed toll and the new assessment of rescue risks are the changes since yesterday’s briefing.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-18/australian-fears-pike-river-mining-disaster-repeat-in-india/107514758",
-          "published": "18 December 2026, 3:35 am AEDT",
-          "tag": "Material update"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-18T17:02:40+11:00",
-        "stories": [
-          {
-            "id": "bondi-royal-commission-report-released-20261218-pm",
-            "storyKey": "bondi-royal-commission-final-report-20261218",
-            "updatesStoryId": "bondi-royal-commission-final-report-20261218-20261218-am",
-            "category": "Sydney & NSW",
-            "title": "Bondi royal commission releases 74 recommendations",
-            "summary": "The final report is now public, and the federal government says it supports all 74 recommendations in principle. They include armed rapid response capacity for police forces and Commonwealth funding for necessary security at Jewish community sites while the threat remains elevated.",
-            "detail": "Commissioner Virginia Bell found police resources at the Bondi event were inadequate and the firearms licensing process flawed. She found no reasonable basis to conclude that extra counterterrorism resources would have prevented the attack.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684",
-            "published": "18 December 2026, 11:09 am, updated 3:53 pm AEDT",
-            "tag": "Report released"
-          },
-          {
-            "id": "qld-justice-breach-199-victims-20261218-pm",
-            "storyKey": "queensland-justice-teams-impersonation-breach-dec2026",
-            "category": "Technology",
-            "title": "Queensland justice breach affected data on 199 victims",
-            "summary": "Queensland now says an initial review identified confidential information about 199 crime victims among more than 11,600 files accessed in its justice department phishing breach. Earlier reporting had identified at least 12 victims or witnesses whose information was accessed.",
-            "detail": "The attorney-general says there is no evidence at this stage that the information has been released. Authorities are contacting those affected and further reviews are underway, so the number could change.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980",
-            "published": "18 December 2026, 4:53 pm AEDT",
-            "tag": "Breach update"
-          },
-          {
-            "id": "victoria-labor-williams-leader-20261218-pm",
-            "storyKey": "victoria-labor-gabrielle-williams-leadership-20261218",
-            "category": "Australia & World",
-            "title": "Gabrielle Williams elected Victorian Labor leader",
-            "summary": "Former deputy premier Gabrielle Williams has been chosen to lead Victorian Labor, with Natalie Suleyman as deputy, following the party’s election defeat.",
-            "detail": "Labor has nine MPs across both houses and the Greens will form the official opposition. Williams says rebuilding trust with voters is the new leadership team’s central task.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-18/gabrielle-williams-named-new-victorian-labor-leader/107515548",
-            "published": "18 December 2026, 12:40 pm, updated 4:24 pm AEDT",
-            "tag": "State politics"
-          }
-        ],
-        "morningChecked": "2026-12-18T08:22:53+11:00"
       }
     }
   ]
