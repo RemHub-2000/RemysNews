@@ -1,6 +1,122 @@
 {
   "editions": [
     {
+      "date": "2026-12-26",
+      "label": "Saturday, 26 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-26T08:26:51+11:00",
+      "stories": [
+        {
+          "id": "sydney-hobart-2026-race-day-start-20261226-20261226-am",
+          "storyKey": "sydney-hobart-2026-race-day-start-20261226",
+          "category": "Sydney & NSW",
+          "title": "Sydney Hobart fleet is due to start at 1pm today",
+          "summary": "The 81st Sydney Hobart Yacht Race is scheduled to leave Sydney Harbour at 1pm AEDT today. The organiser lists Nine, 9Now and CYCA TV as coverage options, so watching from home is an alternative to heading to the harbour.",
+          "detail": "Spectator boats face special restrictions, including an exclusion zone from noon and speed and no-wash rules from 11:30am. Check the organiser's current guide before taking a boat out, particularly after yesterday's severe coastal weather; this morning's briefing is not confirmation of safe conditions on the water.",
+          "source": "Rolex Sydney Hobart / CYCA",
+          "url": "https://www.rolexsydneyhobart.com/spectators/how-to-follow-the-start/",
+          "published": "26 December 2026, race-day arrangements checked at verification",
+          "tag": "Boxing Day"
+        },
+        {
+          "id": "iphone20pro-quad-curved-cover-glass-leak-20261225-20261226-am",
+          "storyKey": "iphone20pro-quad-curved-cover-glass-leak-20261225",
+          "category": "Apple",
+          "title": "Rumour: leaked glass hints at a more curved iPhone design",
+          "summary": "New images shared by leaker Ice Universe allegedly show cover glass for a future iPhone 20 Pro with curves around all four edges. 9to5Mac says the claim concerns the more extensively redesigned models rumoured for next year, rather than every future Pro model.",
+          "detail": "These are unverified component images, not an Apple announcement or a working phone demonstration. They do not establish final display sizes, Australian pricing or a release date, so there is no confirmed buying decision to make from the pictures alone.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+          "published": "24 December 2026, 5:33 pm PST; 25 December, 12:33 pm AEDT",
+          "tag": "Rumour"
+        },
+        {
+          "id": "japan-driver-assistance-rules-fsd-status-20261225-20261226-am",
+          "storyKey": "japan-driver-assistance-rules-fsd-status-20261225",
+          "category": "Tesla",
+          "title": "Japan's new driving rules are not a Tesla FSD launch",
+          "summary": "TeslaNorth reports that Japan has formally published updated hands-off driving rules due to take effect on 27 December. The important distinction is that the rules set requirements for driver-assistance systems, rather than authorising Tesla's software by themselves.",
+          "detail": "Tesla still needs approval for FSD in Japan, and the company says the framework does not fully cover its city-street capabilities. This is regulatory progress in a major potential market, not a confirmed rollout, and it changes neither Australian availability nor the features of an existing Model Y.",
+          "source": "TeslaNorth",
+          "url": "https://teslanorth.com/2026/12/25/japan-hands-off-driving-rules-tesla-fsd/",
+          "published": "25 December 2026, publisher date",
+          "tag": "Regulation, not release"
+        },
+        {
+          "id": "sydney-mread-minereader-angola-field-tests-20261226-20261226-am",
+          "storyKey": "sydney-mread-minereader-angola-field-tests-20261226",
+          "category": "Technology",
+          "title": "Sydney-developed device is being tested for safer mine clearance",
+          "summary": "Western Sydney company MRead is testing its MineReader with humanitarian de-miners from the HALO Trust in Angola. The device uses magnetic resonance to detect explosive material, with the aim of reducing the false alarms that make conventional mine clearance so slow.",
+          "detail": "The company's chief executive says the early field trials roughly halved false positives, a claim that should be distinguished from an independently certified performance guarantee. The units are still hand-built prototypes, with commercial production planned for next year rather than already deployed at scale.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484",
+          "published": "26 December 2026, 6:00 am AEDT",
+          "tag": "Field trials"
+        },
+        {
+          "id": "south-korea-customs-traveller-breach-20261225-20261226-am",
+          "storyKey": "south-korea-customs-traveller-breach-20261225",
+          "category": "Technology",
+          "title": "South Korea discloses breach affecting about 860,000 travellers",
+          "summary": "South Korea's customs agency says a breach of its online declaration system may have exposed data about 860,000 travellers. Potentially affected information includes names, birth dates, customs details and the first three characters of passport numbers, not a confirmed leak of complete passport numbers.",
+          "detail": "The agency says it blocked abnormal access and plans to notify those potentially affected while investigating the scale. It suspects AI involvement but has not explained the basis for that attribution, so the AI claim remains unverified.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+          "published": "25 December 2026, Reuters publication date",
+          "tag": "Data breach"
+        },
+        {
+          "id": "ongerup-wa-christmas-fire-evacuation-20261225-20261226-am",
+          "storyKey": "ongerup-wa-christmas-fire-evacuation-20261225",
+          "category": "Australia & World",
+          "title": "WA town evacuated as Christmas Day fire sweeps farmland",
+          "summary": "Residents were evacuated from Ongerup in Western Australia's Great Southern region as a fast-moving fire approached during Christmas Day heat and strong winds. Firefighters, farmers and aircraft worked to protect the town, about 400km south-east of Perth.",
+          "detail": "ABC's early-morning report says crews continued overnight and an evacuation centre opened at Jerramungup. Reports of damage to nearby buildings had not been confirmed, and officials had not reported buildings lost inside the town; conditions and warnings can change, so local residents should follow current emergency advice.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204",
+          "published": "26 December 2026, 12:12 am AEDT; updated 5:41 am",
+          "tag": "Bushfire"
+        },
+        {
+          "id": "nigeria-calabar-christmas-crowd-crush-20261225-20261226-am",
+          "storyKey": "nigeria-calabar-christmas-crowd-crush-20261225",
+          "category": "Australia & World",
+          "title": "Nigerian crowd crush kills at least 19",
+          "summary": "At least 19 people died and 12 were injured in a crowd crush in Calabar, southern Nigeria, after people gathered expecting a Christmas rice distribution. Police say information about a handout had circulated, but no distribution was taking place.",
+          "detail": "The immediate trigger for the crush remains under investigation. A senator associated with previous years' Christmas distributions was being questioned, but police had not established whether he had planned an event this year or whether residents had assumed one would happen.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/",
+          "published": "25 December 2026, Reuters publication date",
+          "tag": "Nigeria"
+        },
+        {
+          "id": "japan-us-host-nation-support-2027-2031-20261225-20261226-am",
+          "storyKey": "japan-us-host-nation-support-2027-2031-20261225",
+          "category": "Australia & World",
+          "title": "Japan agrees a larger five-year contribution for US bases",
+          "summary": "Japan says it will contribute 1.66 trillion yen, about US$10.25 billion, towards hosting US forces over the five financial years from 2027 to 2031. That is more than 50% above the previous five-year package, not a US$10 billion annual payment.",
+          "detail": "The funding covers costs such as Japanese base workers, utilities and maintenance, as well as a new US Forces Japan headquarters building. The agreement strengthens the financial backing for the US presence in the region after months of negotiations between Tokyo and Washington.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/japan-agrees-record-10-bln-us-troop-hosting-payment-2026-12-25/",
+          "published": "25 December 2026, Reuters publication date",
+          "tag": "Regional security"
+        },
+        {
+          "id": "bangladesh-hasina-planned-return-20261225-20261226-am",
+          "storyKey": "bangladesh-hasina-planned-return-20261225",
+          "category": "Australia & World",
+          "title": "Hasina's party announces a planned return to Bangladesh",
+          "summary": "Sheikh Hasina's Awami League says the ousted Bangladeshi prime minister plans to return on Monday, 28 December, more than two years after fleeing to India. She faces a death sentence imposed over the crackdown on the uprising that ended her government.",
+          "detail": "Bangladesh wants India to extradite her, while India says the proposed voluntary return is separate from that request. Authorities have tightened security following recent deadly clashes, and Hasina has said she intends to challenge the cases against her; the return remains a stated plan, not an accomplished event.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/",
+          "published": "25 December 2026, Reuters publication date",
+          "tag": "Bangladesh"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "label": "Friday, 25 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -1002,165 +1118,6 @@
           }
         ],
         "morningChecked": "2026-12-20T08:22:35+11:00"
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "label": "Saturday, 19 December 2026",
-      "note": "Morning edition. Dates and times are Sydney local unless stated.",
-      "checked": "2026-12-19T08:21:36+11:00",
-      "stories": [
-        {
-          "id": "nsw-pre-christmas-heatwave-forecast-20261219-20261219-am",
-          "storyKey": "nsw-pre-christmas-heatwave-forecast-20261219",
-          "category": "Sydney & NSW",
-          "title": "Another burst of heat is forecast before Christmas",
-          "summary": "The next hot spell is expected to reach NSW on Tuesday or Wednesday. ABC meteorologist Tom Saunders puts Wednesday’s forecast at 34°C in Sydney and around 40°C in Western Sydney, with parts of south-east NSW rated for severe heatwave conditions.",
-          "detail": "The Bureau of Meteorology’s Epping forecast is for 35°C on Tuesday and 38°C on Wednesday, with a chance of a storm on Wednesday. If you’re planning a long ride or outdoor jobs, the earlier part of the day is likely to be more comfortable; check the forecast again before heading out.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
-          "published": "19 December 2026, 5 am AEDT",
-          "tag": "Forecast"
-        },
-        {
-          "id": "bondi-royal-commission-final-report-20261218-20261219-am",
-          "storyKey": "bondi-royal-commission-final-report-20261218",
-          "category": "Sydney & NSW",
-          "title": "Gun buyback still faces resistance after Bondi findings",
-          "summary": "The first responses to the final report show that the commission’s backing for a national gun buyback has not broken the deadlock. The federal Coalition has ruled out support, while Victoria and South Australia say they will consider the findings.",
-          "detail": "NSW and the ACT remain the only jurisdictions with deals under the Commonwealth scheme, although WA has run its own buyback. The recommendation has not automatically extended the NSW arrangements to other states.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-19/royal-commission-vindicates-albanese-gun-buyback-push/107517144",
-          "published": "19 December 2026, 8:09 am AEDT",
-          "tag": "Policy response"
-        },
-        {
-          "id": "wests-tigers-arlc-board-intervention-20261218-20261219-am",
-          "storyKey": "wests-tigers-arlc-board-intervention-20261218",
-          "category": "Sydney & NSW",
-          "title": "NRL intervenes in Wests Tigers board dispute",
-          "summary": "The Australian Rugby League Commission will appoint two directors to a reshaped six-person Wests Tigers board after months of infighting. Holman Barnes Group keeps two seats but loses its previous board control; Balmain and Western Suburbs each get one.",
-          "detail": "Stadium decisions will require NRL approval. That gives the league a direct say over decisions affecting home games in places such as Campbelltown and Leichhardt, but does not itself change where matches are played.",
-          "source": "ABC News / AAP",
-          "url": "https://www.abc.net.au/news/2026-12-18/pvl-intervenes-to-end-wests-tigers-boardroom-dramas/107518068",
-          "published": "18 December 2026, 4:13 pm AEDT",
-          "tag": "Club governance"
-        },
-        {
-          "id": "iphone-18-air2-18e-dummy-design-rumour-20261218-20261219-am",
-          "storyKey": "iphone-18-air2-18e-dummy-design-rumour-20261218",
-          "category": "Apple",
-          "title": "Rumour: dummy units hint at three new iPhone designs",
-          "summary": "New dummy models reported by 9to5Mac suggest the base iPhone 18 may have separate camera lenses rather than a shared raised platform. The iPhone 18e mock-up points to a larger 6.3-inch display and Dynamic Island, while the Air 2 mock-up shows a second rear camera.",
-          "detail": "These are unverified physical mock-ups, not working phones or Apple specifications. They give a sense of possible design changes, but not enough to make a purchase decision or assume a release date.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/",
-          "published": "18 December 2026, 5:23 am PST; 19 December, 12:23 am AEDT",
-          "tag": "Rumour"
-        },
-        {
-          "id": "tesla-fsd-v14-lite-ai3-australia-new-zealand-20261218-20261219-am",
-          "storyKey": "tesla-fsd-v14-lite-ai3-australia-new-zealand-20261218",
-          "category": "Tesla",
-          "title": "Tesla starts Australian FSD v14 Lite rollout for older cars",
-          "summary": "Tesla says it has started rolling out Full Self-Driving (Supervised) v14 Lite to AI3, also known as Hardware 3, Model 3 and Model Y owners in Australia and New Zealand. It is the local rollout of the lighter build for older hardware, not simply an announcement that it is in development.",
-          "detail": "Delivery is staged and Tesla has not set out which full v14 features made it into the local Lite build. For a Model Y, check the fitted hardware, software and FSD entitlement in the car or app; the driver still needs to supervise and be ready to take over.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5216/tesla-releases-fsd-v14-lite-in-australia-new-zealand",
-          "published": "18 December 2026; Tesla AU/NZ announced the rollout at 7:30 am AEDT",
-          "tag": "Australian rollout"
-        },
-        {
-          "id": "tesla-australia-supercharger-waitlist-20261218-20261219-am",
-          "storyKey": "tesla-australia-supercharger-waitlist-20261218",
-          "category": "Tesla",
-          "title": "Virtual queues reach 27 Australian Supercharger sites",
-          "summary": "Tesla has introduced a Supercharger waitlist at selected Australian sites, including 11 in NSW, ahead of holiday travel. At a participating site, an eligible Tesla navigating to a busy charger can be added automatically; other EV drivers can use the Tesla app where the site is open to them.",
-          "detail": "A stall is allocated when it is your turn, with three minutes to reach it and plug in. For a Model Y road trip, check the site and your software in advance: this manages the queue, but does not create extra stalls or reserve a charger at every stop.",
-          "source": "The Driven",
-          "url": "https://thedriven.io/2026/12/18/tesla-introduces-waitlist-for-selected-australian-superchargers-ahead-of-holiday-rush/",
-          "published": "18 December 2026",
-          "tag": "Selected Australian sites"
-        },
-        {
-          "id": "openai-gpt-live-1-2-full-duplex-video-20261218-20261219-am",
-          "storyKey": "openai-gpt-live-1-2-full-duplex-video-20261218",
-          "category": "AI",
-          "title": "ChatGPT Voice can follow live video while it speaks",
-          "summary": "OpenAI has released GPT-Live-1.2, restoring camera and screen sharing to the newer Voice experience on iOS and Android. The model can keep processing a live feed as it listens and replies, so you can scroll or move the camera without pausing to describe every change.",
-          "detail": "Mobile video is available on Plus, Pro, Business and Enterprise; Free and Go get the Quip voice model instead. One idea for meeting prep: share a dummy product demo on your phone and ask it to flag where a first-time customer might get lost, without exposing live customer data.",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-          "published": "18 December 2026, US release",
-          "tag": "Released"
-        },
-        {
-          "id": "openai-dots-watch-iphone-plugins-mac-menu-20261217-20261219-am",
-          "storyKey": "openai-dots-watch-iphone-plugins-mac-menu-20261217",
-          "category": "AI",
-          "title": "ChatGPT Dots arrive on Apple Watch and connect to iPhone apps",
-          "summary": "The new Watch app lets eligible users read Dot messages, dictate replies and start a voice call from their wrist. Dots can also connect to supported iPhone apps such as Reminders, Home and Contacts, and can be accessed from the Mac menu bar.",
-          "detail": "Watch access is rolling out globally for eligible adults on Plus, Pro or Business with an active Dot and watchOS 26 or later, but not on Enterprise or workspaces requiring single sign-on. The Watch app is for Dots, not ordinary ChatGPT conversations.",
-          "source": "OpenAI Help Centre",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-          "published": "17 December 2026, US release; reported 18 December at 1:58 pm AEDT",
-          "tag": "Rolling out"
-        },
-        {
-          "id": "bennell-pegg-esa-iss-funding-bid-rejected-20261218-20261219-am",
-          "storyKey": "bennell-pegg-esa-iss-funding-bid-rejected-20261218",
-          "category": "Technology",
-          "title": "Australia’s bid to send Katherine Bennell-Pegg to the ISS falls through",
-          "summary": "The European Space Agency rejected Australia’s final funding bid for astronaut Katherine Bennell-Pegg to join its 2028 EPIC mission to the International Space Station. The federal government also declined separate offers from private space company Vast.",
-          "detail": "A seat would have made Bennell-Pegg the first person to fly to space under the Australian flag. The decision closes these proposed routes to the station, not every possibility of a future flight.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318",
-          "published": "18 December 2026, 5:05 pm AEDT",
-          "tag": "Mission bid rejected"
-        },
-        {
-          "id": "ukraine-crimean-bridge-strike-december-ceasefires-20261218-20261219-am",
-          "storyKey": "ukraine-crimean-bridge-strike-december-ceasefires-20261218",
-          "category": "Australia & World",
-          "title": "Crimean Bridge traffic disrupted ahead of planned holiday truces",
-          "summary": "A strike on the bridge linking Russia to annexed Crimea temporarily stopped traffic, according to the Russia-installed regional leader. Rail services resumed on Friday, but the extent of the damage was unclear and Ukraine had not immediately commented, Reuters reports.",
-          "detail": "The first of three planned 48-hour holiday ceasefires is due to begin on 24 December. Neither side had said whether the strike would affect that plan; it is not a ceasefire already in effect.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/",
-          "published": "18 December 2026, European reporting",
-          "tag": "Developing"
-        },
-        {
-          "id": "berlin-eight-nations-commercial-shipping-20261218-20261219-am",
-          "storyKey": "berlin-eight-nations-commercial-shipping-20261218",
-          "category": "Australia & World",
-          "title": "Eight countries call for an end to attacks on commercial ships",
-          "summary": "Foreign ministers meeting in Berlin called for an end to attacks on commercial vessels after discussing threats to routes through the Strait of Hormuz, the Red Sea and the Black Sea. Germany hosted counterparts from Britain, France, Italy, Egypt, Pakistan, Saudi Arabia and Turkey.",
-          "detail": "The statement does not establish a truce or guarantee safe passage for vessels. Iran questioned the good faith of the talks, so the immediate outcome is a shared diplomatic position rather than a settlement.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
-          "published": "18 December 2026, European reporting",
-          "tag": "Diplomacy"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-19T17:03:40+11:00",
-        "stories": [
-          {
-            "id": "australia-minimum-fuel-stockholding-july2027-20261219-pm",
-            "storyKey": "australia-minimum-fuel-stockholding-july2027-announcement-20261219",
-            "category": "Australia & World",
-            "title": "Australia will lift minimum fuel reserves next year",
-            "summary": "Fuel importers and refiners will have to hold more fuel onshore from July 2027, under changes announced by Energy Minister Chris Bowen. Minimum holdings will rise to 30 days of petrol, 34 days of diesel and 29 days of jet fuel.",
-            "detail": "Temporarily relaxed requirements first return to their previous levels in February. Bowen says the increase needs to be gradual to avoid driving up prices, and says he expects fuel supply to remain secure over Christmas.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-19/fuel-secure-christmas-mso-lift-july/107519866",
-            "published": "19 December 2026, 1:05 pm AEDT",
-            "tag": "Fuel security"
-          }
-        ],
-        "morningChecked": "2026-12-19T08:21:36+11:00"
       }
     }
   ]
