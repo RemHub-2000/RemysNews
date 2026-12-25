@@ -114,7 +114,38 @@
           "published": "25 December 2026, 5:59 am AEDT",
           "tag": "US and Cuba"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-25T17:05:43+11:00",
+        "stories": [
+          {
+            "id": "nsw-christmas-storm-response-20261225-pm",
+            "storyKey": "nsw-christmas-coastal-low-hazardous-surf-20261224",
+            "category": "Sydney & NSW",
+            "title": "NSW storm prompts hundreds of emergency responses",
+            "summary": "The NSW SES had responded to 776 incidents, including nine flood rescues, between midnight and mid-afternoon as rain and strong winds hit the coast. The agency also issued a watch and act warning for coastal erosion at Batemans Bay.",
+            "detail": "Manly ferries were paused and a fallen tree stopped trains between Sutherland and Cronulla, according to Transport for NSW. Conditions may change, so check live transport and emergency information before travelling or heading to the coast.",
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+            "published": "25 December 2026, updated 3:15 pm AEDT",
+            "tag": "Storm response"
+          },
+          {
+            "id": "bicheno-five-deaths-confirmed-20261225-pm",
+            "storyKey": "bicheno-five-missing-boat-search-20261224",
+            "category": "Australia & World",
+            "title": "All five people in Tasmanian boating accident found dead",
+            "summary": "Police have found the bodies of two men after the search resumed on Christmas morning, bringing the confirmed death toll from the Bicheno boating accident to five. The second man was found at about 9 am, after this morning's briefing was checked.",
+            "detail": "The three children on board were found yesterday. Police say the cause of the boat overturning remains under investigation and a report will be prepared for the coroner.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
+            "published": "25 December 2026, 12:04 pm, updated 2:04 pm AEDT",
+            "tag": "Search update"
+          }
+        ],
+        "morningChecked": "2026-12-25T08:26:04+11:00"
+      }
     },
     {
       "date": "2026-12-24",
