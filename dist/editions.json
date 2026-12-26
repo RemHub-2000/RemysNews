@@ -114,7 +114,50 @@
           "published": "25 December 2026, Reuters publication date",
           "tag": "Bangladesh"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-26T17:06:33+11:00",
+        "stories": [
+          {
+            "id": "nsw-storm-boxing-day-response-20261226-pm",
+            "storyKey": "nsw-christmas-coastal-low-hazardous-surf-20261224",
+            "category": "Sydney & NSW",
+            "title": "Storm clean-up continues as NSW flood rescues rise",
+            "summary": "NSW emergency crews have responded to 2,620 incidents, including 52 flood rescues, since Christmas Eve. More than 250 jobs remained in Sydney as residents in Newcastle and surrounding suburbs cleaned up after flash flooding.",
+            "detail": "The SES says high tides have also affected some roads and homes near the Cooks River and Botany Bay. Check current emergency and transport advice before travelling.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548",
+            "published": "26 December 2026, updated 4:29 pm AEDT",
+            "tag": "Storm recovery"
+          },
+          {
+            "id": "electrolux-card-skimming-period-20261226-pm",
+            "storyKey": "electrolux-five-websites-card-skimming-20261225",
+            "category": "Technology",
+            "title": "Electrolux identifies four-month card-skimming window",
+            "summary": "Electrolux says malicious payment-skimming code affected five Australian online shops from 1 September to 25 December, including its Electrolux, Westinghouse and AEG stores. It says the sites have been remediated and checkout is operating again.",
+            "detail": "The number of potentially affected customers is still under investigation. If you used an affected website during that period, monitor card transactions and contact your card issuer about anything suspicious.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944",
+            "published": "26 December 2026, 4:45 pm AEDT",
+            "tag": "Security update"
+          },
+          {
+            "id": "kyiv-strikes-after-christmas-truce-20261226-pm",
+            "storyKey": "ukraine-christmas-eve-barrage-icrc-strike-20261223",
+            "category": "Australia & World",
+            "title": "Kyiv reports missile attack after Christmas truce ends",
+            "summary": "Kyiv's mayor says missiles struck the city shortly after the 48-hour Christmas ceasefire ended at midnight local time. AFP reporters heard explosions, while Ukrainian outlets reported power and water disruptions.",
+            "detail": "The short pause had reduced major long-range attacks, though both sides accused each other of breaches. Two further 48-hour ceasefires are planned for New Year's Day and Orthodox Christmas.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
+            "published": "26 December 2026, 11:49 am AEDT",
+            "tag": "Truce ends"
+          }
+        ],
+        "morningChecked": "2026-12-26T08:26:51+11:00"
+      }
     },
     {
       "date": "2026-12-25",
