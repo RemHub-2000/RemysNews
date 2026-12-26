@@ -1,6 +1,110 @@
 {
   "editions": [
     {
+      "date": "2026-12-27",
+      "label": "Sunday, 27 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-27T08:25:23+11:00",
+      "stories": [
+        {
+          "id": "nsw-post-rain-shark-safety-warning-20261227-20261227-am",
+          "storyKey": "nsw-post-rain-shark-safety-warning-20261227",
+          "category": "Sydney & NSW",
+          "title": "Fresh beach warning after NSW's heavy rain",
+          "summary": "Authorities are urging NSW swimmers to avoid murky water after the recent downpour, which can create favourable conditions for sharks close to shore. In this morning's ABC report, marine ecologist Rob Harcourt says warmer water may also alter shark behaviour, but stresses there is no evidence of an overall increase in shark numbers.",
+          "detail": "The practical message for a beach trip is to use patrolled swimming areas, check shark-activity alerts and take discoloured water seriously rather than assuming sunshine means conditions have cleared. This is a fresh safety warning following the rain, not a report of a new attack.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628",
+          "published": "27 December 2026, 6:48am AEDT",
+          "tag": "Local safety"
+        },
+        {
+          "id": "sydney-hobart-2026-race-day-start-20261226-20261227-am",
+          "storyKey": "sydney-hobart-2026-race-day-start-20261226",
+          "category": "Sydney & NSW",
+          "title": "Palm Beach XI takes the early Sydney Hobart lead",
+          "summary": "The race has moved from yesterday's start-line preparations to a tactical contest in very light winds: Palm Beach XI passed early leader Tribeca Loyal late on Boxing Day. At ABC's 7pm Saturday checkpoint, Palm Beach XI was off Wollongong, 2.5 nautical miles ahead of InfoTrack, with Tribeca Loyal another 0.3 miles behind.",
+          "detail": "Those are timestamped first-evening positions, not a claim about the order this morning. The fleet's slow progress made a record passage unlikely, and line honours remain separate from the handicap competition for the overall winner.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270",
+          "published": "26 December 2026, updated 7:04pm AEDT",
+          "tag": "Race update"
+        },
+        {
+          "id": "iqrenew-soft-plastics-feedstock-shortage-20261227-20261227-am",
+          "storyKey": "iqrenew-soft-plastics-feedstock-shortage-20261227",
+          "category": "Sydney & NSW",
+          "title": "NSW's largest soft-plastics plant warns it could close",
+          "summary": "ABC reports that iQRenew's Kundle Kundle facility near Taree is operating at just 14 per cent of capacity because too little collected plastic is reaching it. After exhausting the old REDcycle stockpile in September, the plant received only 97 tonnes in November, despite having capacity to process 14,000 tonnes a year.",
+          "detail": "Staffing and operating days have been sharply reduced, and management says the business is running month to month while diversifying into other materials. The problem is not a lack of plastic waste, but the collection and funding system needed to get it recycled, with experts calling for national packaging standards.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982",
+          "published": "27 December 2026, 5:57am AEDT",
+          "tag": "Recycling"
+        },
+        {
+          "id": "tesla-fsd-v152-tap-to-drive-demonstration-20261224-20261227-am",
+          "storyKey": "tesla-fsd-v152-tap-to-drive-demonstration-20261224",
+          "category": "Tesla",
+          "title": "FSD 15.2 moves beyond the preview into limited early access",
+          "summary": "The substantive change since the earlier parking demonstration is a reported release: Not a Tesla App says FSD 15.2, software 2026.44.25.15, reached early-access owners on Christmas Day, following employees on Christmas Eve. Its 26 December report also details Grok voice commands for starting supervised driving and changing speed profiles or routes.",
+          "detail": "The accompanying release notes list Tap to Go and the new Grok driving controls for HW4 vehicles including Model Y, but the rollout remains early access, not general availability. Australian availability of these particular features is not confirmed by the sources checked, so this is not a promise that any individual Model Y will receive them, and FSD still requires driver supervision.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls",
+          "published": "26 December 2026; early-access rollout reported",
+          "tag": "Limited rollout"
+        },
+        {
+          "id": "booking-com-fraudulent-listing-investigation-20261227-20261227-am",
+          "storyKey": "booking-com-fraudulent-listing-investigation-20261227",
+          "category": "Technology",
+          "title": "Booking.com scam report raises questions about trusted messages",
+          "summary": "A new ABC investigation describes a Melbourne family losing more than $7,000 after paying for a fraudulent accommodation listing, despite twice checking the payment request with Booking.com's customer service. The transfer happened on 28 August, not today, and the family eventually accepted a cash refund more than three months later.",
+          "detail": "Booking.com says it confirmed the listing was fraudulent and removed it; the report also cites 478 Australian scam reports mentioning the platform in the year to October. The useful takeaway for summer travel is that an in-platform conversation or convincing listing is not, by itself, proof that an unusual payment request is genuine.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556",
+          "published": "27 December 2026, 5:42am AEDT",
+          "tag": "Consumer security"
+        },
+        {
+          "id": "iraq-kataib-hezbollah-security-alert-20261226-20261227-am",
+          "storyKey": "iraq-kataib-hezbollah-security-alert-20261226",
+          "category": "Australia & World",
+          "title": "Iraq raises security alert after militia threats",
+          "summary": "Iraq put its military and security forces on their highest alert on Saturday after Iran-backed Kataib Hezbollah issued threats against the US embassy's surroundings and interests linked to Prime Minister Ali al-Zaidi. The interior minister ordered additional deployments across Baghdad.",
+          "detail": "This is a new escalation in the government's confrontation with armed groups over state control, not confirmation that an embassy attack has occurred. Iran's foreign minister separately urged calm and dialogue.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/",
+          "published": "26 December 2026",
+          "tag": "Security escalation"
+        },
+        {
+          "id": "gaza-strikes-nine-killed-20261226-20261227-am",
+          "storyKey": "gaza-strikes-nine-killed-20261226",
+          "category": "Australia & World",
+          "title": "Nine killed in Gaza strikes, Palestinian rescuers say",
+          "summary": "Gaza's Palestinian Civil Defense said Israeli strikes killed nine people, including a child, on Saturday; Hamas separately said a member of its leadership bureau had been killed. Israel's military said it had carried out strikes against militants.",
+          "detail": "The new deaths come as US-backed efforts press Hamas to disarm and link reconstruction and Israeli withdrawals to verified demilitarisation. Both sides accuse the other of breaching the ceasefire, while humanitarian agencies say restrictions on aid and shortages of essentials persist.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+          "published": "26 December 2026",
+          "tag": "Gaza"
+        },
+        {
+          "id": "hezbollah-beirut-airport-access-blockade-20261226-20261227-am",
+          "storyKey": "hezbollah-beirut-airport-access-blockade-20261226",
+          "category": "Australia & World",
+          "title": "Beirut airport access blocked for hours by Hezbollah protest",
+          "summary": "Hezbollah resumed demonstrations after a two-day Christmas pause, blocking access to Lebanon's main airport for at least six hours on Saturday. Passengers had to cross a dirt barrier, and Middle East Airlines cancelled an evening Doha flight without explicitly attributing that cancellation to the protest.",
+          "detail": "The airport itself was not reported closed and other evening flights remained scheduled. The prolonged blockade marks an escalation in protests against government moves to restrict Hezbollah's military activities.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/",
+          "published": "26 December 2026",
+          "tag": "Travel disruption"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "label": "Saturday, 26 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -990,177 +1094,6 @@
           }
         ],
         "morningChecked": "2026-12-21T08:28:46+11:00"
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "label": "Sunday, 20 December 2026",
-      "note": "Morning edition. Dates and times are Sydney local unless stated.",
-      "checked": "2026-12-20T08:22:35+11:00",
-      "stories": [
-        {
-          "id": "sydney-earthshot-prize-host-2027-announcement-20261219-20261220-am",
-          "storyKey": "sydney-earthshot-prize-host-2027-announcement-20261219",
-          "category": "Sydney & NSW",
-          "title": "Sydney will host the 2027 Earthshot Prize",
-          "summary": "Sydney has been named host of next year’s Earthshot Prize, the first time the environmental awards will be held in Australia. Organisers say the event will showcase work from Australia, New Zealand and Pacific Island nations, with five winners each receiving £1 million to expand their projects.",
-          "detail": "The host city is confirmed. Prince William is expected to attend, but that is not the same as a confirmed royal itinerary.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576",
-          "published": "20 December 2026, 12:01 am AEDT",
-          "tag": "Host city confirmed"
-        },
-        {
-          "id": "william-tyrrell-inquest-findings-due-20261221-20261220-am",
-          "storyKey": "william-tyrrell-inquest-findings-due-20261221",
-          "category": "Sydney & NSW",
-          "title": "William Tyrrell inquest findings are due on Monday",
-          "summary": "Deputy State Coroner Harriet Grahame is expected to deliver her findings on 21 December, more than 12 years after three-year-old William disappeared in Kendall on the NSW Mid North Coast. The hearings ran from 2019 to 2024.",
-          "detail": "The coroner is expected to address whether the evidence shows William has died. The findings have not yet been released, and no outcome should be assumed ahead of Monday.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968",
-          "published": "20 December 2026, 6:21 am AEDT",
-          "tag": "Findings pending"
-        },
-        {
-          "id": "nsw-holiday-road-safety-two-fatal-crashes-20261219-20261220-am",
-          "storyKey": "nsw-holiday-road-safety-two-fatal-crashes-20261219",
-          "category": "Sydney & NSW",
-          "title": "NSW police urge patience on holiday roads after three deaths",
-          "summary": "Three people died in two separate crashes on Friday evening: two drivers on the Barton Highway near Jeir and a passenger in a rollover at Rutherford in the Hunter. Police are investigating both crashes and have not established their causes.",
-          "detail": "Highway Patrol is asking holiday travellers to be patient and courteous. If you’re leaving Sydney for Christmas, allow time for delays and breaks instead of relying on the original arrival estimate.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-19/three-people-dead-nsw-roads-holiday-warning/107519746",
-          "published": "19 December 2026, 1:48 pm AEDT",
-          "tag": "Holiday travel"
-        },
-        {
-          "id": "apple-motion-dismiss-openai-counterclaims-20261218-20261220-am",
-          "storyKey": "apple-motion-dismiss-openai-counterclaims-20261218",
-          "category": "Apple",
-          "title": "Apple asks court to dismiss OpenAI’s counterclaims",
-          "summary": "Apple has moved to dismiss all 12 counterclaims in its dispute with OpenAI, including allegations about trade secrets and supplier relationships. Its filing cites arguments OpenAI made when it defended itself against earlier claims from xAI.",
-          "detail": "This is a request, not a ruling, and Apple’s original lawsuit is separate from the motion. A hearing on the dismissal bid is scheduled for 25 February 2027; the filing does not announce any change to Apple products or OpenAI integration.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/",
-          "published": "18 December 2026, 5:54 pm PST; 19 December, 12:54 pm AEDT",
-          "tag": "Court filing"
-        },
-        {
-          "id": "tesla-fsd-v14-lite-ai3-australia-new-zealand-20261218-20261220-am",
-          "storyKey": "tesla-fsd-v14-lite-ai3-australia-new-zealand-20261218",
-          "category": "Tesla",
-          "title": "Tesla’s local FSD Lite build is now identifiable",
-          "summary": "The new detail for Australian owners is the build number: release notes for vehicle software 2026.44.26 list FSD (Supervised) 14.3 Lite for Hardware 3 Model 3 and Model Y vehicles in Australia and New Zealand. Australian owner reports also show the build reaching cars, rather than just being announced.",
-          "detail": "It is still a staged release. A Model Y needs the eligible hardware and FSD entitlement, and seeing that build on another car does not establish when it will reach yours. The driver remains responsible for supervising and taking over when needed.",
-          "source": "Not a Tesla App release notes",
-          "url": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes",
-          "published": "19 December 2026",
-          "tag": "Build confirmed"
-        },
-        {
-          "id": "google-gemini-helium-workspace-release-20261218-20261220-am",
-          "storyKey": "google-gemini-helium-workspace-release-20261218",
-          "category": "AI",
-          "title": "Gemini Helium starts rolling out across Google Workspace",
-          "summary": "Google’s new Helium model is designed for repeatable, high-volume tasks at lower latency and cost than its predecessor. It is available in the Gemini app and developer tools, while Google is gradually bringing it to eligible features in Docs, Sheets, Slides and Apps Script.",
-          "detail": "The rollout is global, but seeing Helium in a personal account does not mean it has reached a managed work account. One idea: compare how quickly it turns a fictional meeting transcript into actions, owners and unanswered questions, then check the output against the original before using it for follow-ups.",
-          "source": "Google Workspace Updates",
-          "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
-          "published": "18 December 2026, US announcement",
-          "tag": "Rolling out"
-        },
-        {
-          "id": "anthropic-claude-new-pretraining-safeguards-20261218-20261220-am",
-          "storyKey": "anthropic-claude-new-pretraining-safeguards-20261218",
-          "category": "AI",
-          "title": "Anthropic plans new limits on Claude’s AI research assistance",
-          "summary": "Anthropic says its next Opus model will block assistance with pretraining research for large language models. It also intends to slow improvements in that specific area across public Claude models because it is concerned about uncontrolled acceleration in AI development.",
-          "detail": "This is a policy for future releases, not a new Claude model or a blanket restriction on coding and machine learning. Anthropic says work on applications such as recommendation or fraud models is not the target.",
-          "source": "Anthropic",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "published": "18 December 2026, US announcement; reported 19 December AEDT",
-          "tag": "Policy announcement"
-        },
-        {
-          "id": "meta-muse-interests-connector-announcement-20261218-20261220-am",
-          "storyKey": "meta-muse-interests-connector-announcement-20261218",
-          "category": "Technology",
-          "title": "Meta plans to use Muse interest summaries for ad personalisation",
-          "summary": "Meta has announced a connector that will let Muse share a summary of interests and shopping preferences with linked Facebook and Instagram profiles. Meta says it will share the summary rather than the full conversation, and that the connector will be on by default for new Muse users with other profiles in their Meta account.",
-          "detail": "Users can review, edit or disconnect it. Meta says ad personalisation will begin no earlier than 31 March 2027 and the feature will reach most regions; a specific Australian start date was not confirmed.",
-          "source": "Meta Muse",
-          "url": "https://muse.ai/blog/muse-interests-connector",
-          "published": "18 December 2026, US announcement",
-          "tag": "Announced"
-        },
-        {
-          "id": "naoero-offshore-processing-foi-spending-20261220-20261220-am",
-          "storyKey": "naoero-offshore-processing-foi-spending-20261220",
-          "category": "Australia & World",
-          "title": "FOI documents reveal more of Australia’s offshore detention spending",
-          "summary": "Documents released under freedom of information show Australia spent about $4.5 billion on regional processing arrangements in Naoero, formerly Nauru, over nearly a decade. The ABC reports that the first nine months of 2025-26 included $278.6 million in regional processing costs, of which $175 million was a hosting fee.",
-          "detail": "Those figures are distinct from the newer agreement to resettle former Australian detainees. The documents give a clearer view of historical costs, but the Greens say there is still too little public oversight.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892",
-          "published": "20 December 2026, 5 am AEDT",
-          "tag": "FOI disclosure"
-        },
-        {
-          "id": "romania-black-sea-shipping-drone-attacks-attribution-20261219-20261220-am",
-          "storyKey": "romania-black-sea-shipping-drone-attacks-attribution-20261219",
-          "category": "Australia & World",
-          "title": "Romania accuses Russia of attacks on Black Sea shipping",
-          "summary": "Romania’s president says drones launched from Russian-occupied Crimea hit three commercial vessels on Friday evening. Moscow denies involvement; separately, Romania’s defence ministry says its pilots shot down a drone that entered Romanian airspace on Saturday.",
-          "detail": "The new development is the attribution and the airspace incident, following Friday’s international call to protect commercial shipping. Crew on two vessels were reported safe; the status of people on the third was not immediately clear.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
-          "published": "20 December 2026, 5:51 am AEDT",
-          "tag": "Developing"
-        },
-        {
-          "id": "france-cost-of-living-protests-december-2026-20261219-20261220-am",
-          "storyKey": "france-cost-of-living-protests-december-2026-20261219",
-          "category": "Australia & World",
-          "title": "French police make hundreds of arrests during cost-of-living protests",
-          "summary": "About 73,000 people joined Saturday’s demonstrations across France, according to the interior ministry, disrupting a busy Christmas shopping weekend. Interior Minister Laurent Nunez said police had arrested 662 people by his evening briefing.",
-          "detail": "Reuters reported no serious violence or looting at that stage and described marches in several cities as mainly peaceful. The rallies followed earlier student protests that broadened into demonstrations over living costs.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/",
-          "published": "19 December 2026, French local reporting",
-          "tag": "Protests"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-20T16:57:11+11:00",
-        "stories": [
-          {
-            "id": "home-affairs-online-services-cyber-incident-20261220-pm",
-            "storyKey": "home-affairs-online-services-cyber-incident-20261220",
-            "category": "Technology",
-            "title": "Home Affairs takes some online services offline after cyber incident",
-            "summary": "The Department of Home Affairs says a cyber incident has affected a limited number of non-core online services. It has taken some forms and portals offline as a precaution while it investigates.",
-            "detail": "The department says alternative arrangements are in place where possible. It has not specified which services are affected, and the cause and extent are not yet clear.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-            "published": "20 December 2026, 3:59 pm AEDT",
-            "tag": "Investigation ongoing"
-          },
-          {
-            "id": "qantaslink-a220-pilot-action-begins-20261220-pm",
-            "storyKey": "qantaslink-a220-pilot-industrial-action-dec2026",
-            "category": "Australia & World",
-            "title": "QantasLink pilot action disrupts Christmas flights",
-            "summary": "QantasLink A220 pilots have begun a week of industrial action, with almost 20 flights cancelled by mid-afternoon. The work bans affect a fleet serving routes including Sydney to Canberra, Coffs Harbour and Hobart.",
-            "detail": "The airline says affected passengers can move to another aircraft type or a same-day Jetstar flight, change dates or seek a refund. Qantas and the pilots’ union dispute the size of the pay claim.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
-            "published": "20 December 2026, 1:09 pm, updated 4:11 pm AEDT",
-            "tag": "Travel disruption"
-          }
-        ],
-        "morningChecked": "2026-12-20T08:22:35+11:00"
       }
     }
   ]
