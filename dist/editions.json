@@ -1,6 +1,134 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "label": "Monday, 28 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-28T08:28:03+11:00",
+      "stories": [
+        {
+          "id": "myrc-marrickville-youth-hub-funding-20261228-20261228-am",
+          "storyKey": "myrc-marrickville-youth-hub-funding-20261228",
+          "category": "Sydney & NSW",
+          "title": "Marrickville youth hub cuts numbers as funding runs short",
+          "summary": "The Midjuburi Youth Resource Centre, which has operated in Marrickville since 1985, says insecure funding threatens its future. Chief executive Louise Hammond told ABC that daily attendance has been reduced from about 85 young people to around 20 because the service cannot safely support larger numbers with its current resources.",
+          "detail": "The centre provides food, cultural connection and support for young people facing housing instability and other complex problems. This morning's report also highlights calls for more youth spaces in western Sydney, making this a question of access to early support, not simply the possible loss of a recreation venue.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-28/insecure-funding-could-close-myrc-youth-hub-marrickville-sydney/107538120",
+          "published": "28 December 2026, 6:24am AEDT; updated 7:12am",
+          "tag": "Community"
+        },
+        {
+          "id": "sydney-hobart-2026-race-day-start-20261226-20261228-am",
+          "storyKey": "sydney-hobart-2026-race-day-start-20261226",
+          "category": "Sydney & NSW",
+          "title": "Tribeca Loyal leads as Sydney Hobart finish approaches",
+          "summary": "Tribeca Loyal has regained the lead since the early-race positions covered yesterday and was 13 nautical miles clear at 7am today, with InfoTrack second. The leading supermaxis are now moving down Tasmania's east coast, and ABC reports a possible finish this evening rather than a result already decided.",
+          "detail": "Tribeca Loyal was about 120 nautical miles from the finish this morning; Palm Beach XI and Wild Thing 100 trailed by 48 and 64 miles respectively. Ichi Ban was the current handicap favourite, while 89 of the 91 starters remained racing after two technical retirements, so the overall competition is still distinct from line honours.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
+          "published": "28 December 2026, 7:29am AEDT",
+          "tag": "Race update"
+        },
+        {
+          "id": "tesla-fsd-v152-tap-to-drive-demonstration-20261224-20261228-am",
+          "storyKey": "tesla-fsd-v152-tap-to-drive-demonstration-20261224",
+          "category": "Tesla",
+          "title": "Early FSD 15.2 tests find less lag in Reality View",
+          "summary": "The new information is measured display performance, not another rollout announcement: Not a Tesla App reports an owner's comparison putting median Reality View lag at 409 milliseconds in FSD 15.2, versus 501 milliseconds in earlier builds. That is roughly an 18 per cent reduction, based on a small independent test rather than a Tesla-certified benchmark.",
+          "detail": "It concerns the on-screen reconstruction, not proof that the car's driving reactions improved by the same amount. Version 15.2 remains early access, and Australian availability of these changes for any particular Model Y cannot be confirmed from this report.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5266/tesla-fsd-v152-cuts-reality-view-lag-and-improves-graphics",
+          "published": "27 December 2026",
+          "tag": "Early-access testing"
+        },
+        {
+          "id": "sk-hynix-hbm4e-production-start-20261227-20261228-am",
+          "storyKey": "sk-hynix-hbm4e-production-start-20261227",
+          "category": "Technology",
+          "title": "SK hynix starts production of next-generation AI memory",
+          "summary": "SK hynix says it has completed HBM4E development and begun early production of an eight-layer, 32GB version for AI systems. Its official announcement claims more than 20 per cent better power efficiency than HBM4, alongside higher data speeds, with initial units supporting customer qualification and system optimisation.",
+          "detail": "This is a manufacturing milestone, not evidence that new AI services or cheaper subscriptions are available today. The company says volume will scale with customer demand and launch schedules, an important distinction between starting production and supplying the next wave of data centres at scale.",
+          "source": "SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "published": "27 December 2026",
+          "tag": "AI infrastructure"
+        },
+        {
+          "id": "abc-deepfake-demerit-car-dealer-investigation-20261228-20261228-am",
+          "storyKey": "abc-deepfake-demerit-car-dealer-investigation-20261228",
+          "category": "Technology",
+          "title": "Deepfake 'lawyer' linked to a second social-media scam",
+          "summary": "An ABC investigation has traced a fake traffic-lawyer persona to altered footage of a real Canadian paralegal, and linked its contact number to fraudulent advertisements impersonating a Cairns car dealership. The dealer says people arrived expecting cars he was not selling, with some callers reporting that they had already paid deposits.",
+          "detail": "TikTok removed the impersonating accounts after ABC enquiries, while the report says some related material remained on Meta platforms and Meta had not responded. The practical lesson is that a convincing face and professional-looking video do not verify a seller's identity, especially when payment is being arranged outside an independently checked business channel.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856",
+          "published": "28 December 2026, 5:52am AEDT",
+          "tag": "Consumer security"
+        },
+        {
+          "id": "wong-middle-power-ai-standards-interview-20261228-20261228-am",
+          "storyKey": "wong-middle-power-ai-standards-interview-20261228",
+          "category": "Australia & World",
+          "title": "Wong says Australia will pursue AI rules with other middle powers",
+          "summary": "Penny Wong says Australia will work with other middle powers on AI safeguards, security and trade even where agreement with Washington or Beijing is difficult. In a new ABC interview, she described the US as Australia's principal strategic partner while arguing for more partnerships beyond the two largest powers.",
+          "detail": "For technology businesses, the relevant signal is continued Australian interest in common standards despite US resistance to regulation. This is a statement of diplomatic direction, not a new AI law or an immediate change to the rules businesses must follow.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-28/foreign-minister-penny-wong-australia-us-china-global-rules/107539158",
+          "published": "28 December 2026, 7:09am AEDT",
+          "tag": "Australian diplomacy"
+        },
+        {
+          "id": "israel-lebanon-bekaa-strikes-20261227-20261228-am",
+          "storyKey": "israel-lebanon-bekaa-strikes-20261227",
+          "category": "Australia & World",
+          "title": "Israel escalates Lebanon strikes after commander's killing",
+          "summary": "Israel launched further strikes in eastern Lebanon after killing Hezbollah military commander Abu Issa south of Beirut. Lebanon's civil defence said two of its personnel were wounded while responding to an earlier strike, and President Joseph Aoun condemned the attacks as a violation of sovereignty and international agreements.",
+          "detail": "Israel says it is targeting Hezbollah infrastructure, while its new leadership has warned of further military action. This is a separate escalation from the airport-access protest covered yesterday, adding pressure as Lebanon's government tries to secure Hezbollah's disarmament.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
+          "published": "28 December 2026, 12:01am AEDT",
+          "tag": "Middle East"
+        },
+        {
+          "id": "us-iran-direct-talks-overture-disclosed-20261227-20261228-am",
+          "storyKey": "us-iran-direct-talks-overture-disclosed-20261227",
+          "category": "Australia & World",
+          "title": "Iranian official says US proposed direct talks",
+          "summary": "A senior Iranian official told Reuters that US Vice President JD Vance proposed direct talks earlier this month, but Tehran has not responded. Sunday's disclosure concerns an earlier invitation, not talks newly agreed or under way.",
+          "detail": "The reported approach aims to break a stalemate over Iran's nuclear programme and security guarantees, with tensions still affecting the Strait of Hormuz. The White House and relevant US offices did not immediately comment, so the account remains attributed rather than a jointly confirmed diplomatic breakthrough.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/",
+          "published": "27 December 2026, 8:25pm UTC, reported",
+          "tag": "Diplomacy"
+        },
+        {
+          "id": "serbia-saicic-presidential-election-projection-20261227-20261228-am",
+          "storyKey": "serbia-saicic-presidential-election-projection-20261227",
+          "category": "Australia & World",
+          "title": "Student-backed candidate heads for Serbia's presidency",
+          "summary": "Radomir Saicic was on course to win Serbia's presidential election, with pollster Crta projecting 83.7 per cent and an early official count also showing a strong lead. The previously dominant Serbian Progressive Party boycotted the vote, and turnout was much lower than October's parliamentary election.",
+          "detail": "The result would extend the student movement's electoral gains, but remains preliminary in the reporting checked. Executive power mainly rests with the government, and the parliamentary majority has yet to form one, so this does not resolve Serbia's political transition on its own.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/",
+          "published": "27 December 2026, election report",
+          "tag": "Election"
+        },
+        {
+          "id": "cameroon-yaounde-concert-crowd-crush-20261227-20261228-am",
+          "storyKey": "cameroon-yaounde-concert-crowd-crush-20261227",
+          "category": "Australia & World",
+          "title": "Cameroon concert crowd crush kills at least 21",
+          "summary": "Authorities say at least 21 people died and 31 were injured in a crowd crush ahead of French rapper Tiakola's concert in Yaounde on Saturday evening. The provisional toll was reported as officials continued explaining the circumstances, so the precise cause should not be assumed.",
+          "detail": "Tiakola's production company said on Sunday that it was cancelling the remainder of his African tour out of respect for the victims. This is a separate tragedy from the Nigerian crowd crush reported earlier in the week.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
+          "published": "28 December 2026, 7:35am AEDT",
+          "tag": "World"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "label": "Sunday, 27 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -930,201 +1058,6 @@
           }
         ],
         "morningChecked": "2026-12-22T08:23:48+11:00"
-      }
-    },
-    {
-      "date": "2026-12-21",
-      "label": "Monday, 21 December 2026",
-      "note": "Morning edition. Dates and times are Sydney local unless stated.",
-      "checked": "2026-12-21T08:28:46+11:00",
-      "stories": [
-        {
-          "id": "nsw-pacific-highway-bulahdelah-contraflow-20261220-20261221-am",
-          "storyKey": "nsw-pacific-highway-bulahdelah-contraflow-20261220",
-          "category": "Sydney & NSW",
-          "title": "Pacific Highway traffic resumes under restrictions after rollover",
-          "summary": "Traffic began moving in both directions through the southbound lanes near Bulahdelah on Sunday evening after a hazardous cargo clean-up forced a second closure. The earlier disruption caused delays of up to four hours for some holiday travellers.",
-          "detail": "The last confirmed update was a restricted reopening, not a return to normal conditions. If you’re taking the Pacific Highway north from Sydney, check Live Traffic NSW before leaving rather than relying on Sunday’s delay estimates.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
-          "published": "20 December 2026, updated 6:54 pm AEDT",
-          "tag": "Holiday travel"
-        },
-        {
-          "id": "newcastle-justice-clinic-evidence-review-20261221-20261221-am",
-          "storyKey": "newcastle-justice-clinic-evidence-review-20261221",
-          "category": "Sydney & NSW",
-          "title": "Newcastle’s Justice Clinic pauses work amid evidence concerns",
-          "summary": "The University of Newcastle’s Justice Clinic has stopped work on current files and is not taking new cases while the university conducts an internal review. Former clients and staff told the ABC that evidence had gone missing and some sensitive information had been sent to the wrong people.",
-          "detail": "An earlier version of the clinic helped secure Kathleen Folbigg’s exoneration. The pause concerns the handling of case material; it is not a new finding in any of the cases the clinic has worked on.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-21/newcastle-university-justice-clinic-loses-key-evidence/107450150",
-          "published": "21 December 2026, 6:32 am AEDT",
-          "tag": "Review underway"
-        },
-        {
-          "id": "queanbeyan-monaro-street-reopens-20261220-20261221-am",
-          "storyKey": "queanbeyan-monaro-street-reopens-20261220",
-          "category": "Sydney & NSW",
-          "title": "Queanbeyan’s Monaro Street reopens after nine months of works",
-          "summary": "Queanbeyan’s main road reopened to traffic on Sunday after an upgrade that ran over time and budget. Businesses on Monaro Street are starting to see customers return after months of disruption, the ABC reports.",
-          "detail": "The reopening restores access ahead of Christmas. It does not settle questions about the project: the local council has voted to refer the upgrade to the NSW auditor-general for independent scrutiny.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-21/queanbeyan-monaro-street-reopens-after-nine-months-roadwork/107521212",
-          "published": "21 December 2026, 8 am AEDT",
-          "tag": "Road reopened"
-        },
-        {
-          "id": "apple-japan-smartwatch-interoperability-2027-20261220-20261221-am",
-          "storyKey": "apple-japan-smartwatch-interoperability-2027-20261220",
-          "category": "Apple",
-          "title": "Apple plans to let rival watches reply to iPhone alerts in Japan",
-          "summary": "Japan’s competition regulator says Apple plans to give third-party accessories more access to iPhone features in 2027. The changes include actionable notifications, such as replies from a compatible watch, as well as nearby pairing and Wi-Fi credential sharing.",
-          "detail": "Apple has already opened these capabilities to accessory makers in the EU under separate rules. Japan’s plan is not a release today, and it does not establish Australian availability or support for a specific watch.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/",
-          "published": "20 December 2026, 9:44 am PST; 21 December, 4:44 am AEDT",
-          "tag": "Japan plan"
-        },
-        {
-          "id": "tesla-app-4640-cybercab-owner-support-20261220-20261221-am",
-          "storyKey": "tesla-app-4640-cybercab-owner-support-20261220",
-          "category": "Tesla",
-          "title": "Tesla’s main app adds support for personally owned Cybercabs",
-          "summary": "Tesla lists Cybercab support in app version 4.64.0, also visible in the Australian iPhone App Store. Not a Tesla App reports that the update prepares owner controls in the main Tesla app, rather than the separate Robotaxi app.",
-          "detail": "The app update does not confirm customer deliveries or Australian availability of the vehicle. There is also no confirmed transfer of the Cybercab’s new parking controls to the Model Y.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries",
-          "published": "20 December 2026, US reporting",
-          "tag": "App update"
-        },
-        {
-          "id": "queensland-councils-ai-swimming-cameras-20261221-20261221-am",
-          "storyKey": "queensland-councils-ai-swimming-cameras-20261221",
-          "category": "AI",
-          "title": "Queensland councils test different uses for AI at swimming spots",
-          "summary": "Two Brisbane council pools are trialling cameras that alert lifeguards to signs of distress, while Redland is using separate cameras to count visits at island swimming enclosures. Redland says it receives count summaries, but some residents say privacy concerns will keep them away.",
-          "detail": "These are local deployments, not a general rollout or a replacement for lifeguards. For a customer-facing AI pilot, a useful takeaway is to explain what is captured, who can access it and when it is deleted, even if the dashboard shows only aggregate numbers.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-21/artificial-intelligence-cameras-swimming-enclosures-and-pools/107500964",
-          "published": "21 December 2026, 6:56 am AEDT",
-          "tag": "Australian use case"
-        },
-        {
-          "id": "us-senate-chip-export-control-package-20261220-20261221-am",
-          "storyKey": "us-senate-chip-export-control-package-20261220",
-          "category": "Technology",
-          "title": "US Senate passes tighter chip-export package",
-          "summary": "The Senate passed a bipartisan package that would give Congress more oversight of advanced chip exports and require companies to track chips to deter diversion. It would also seek more restrictions from US allies on sales of chipmaking equipment to China.",
-          "detail": "Reuters reports the House is due to consider it on Monday, US time. Senate passage is not the same as new rules taking effect, but the package could change compliance requirements for suppliers if enacted.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
-          "published": "20 December 2026, 7:55 pm UTC; 21 December, 6:55 am AEDT",
-          "tag": "Bill passed Senate"
-        },
-        {
-          "id": "mable-platform-safety-payment-investigation-20261221-20261221-am",
-          "storyKey": "mable-platform-safety-payment-investigation-20261221",
-          "category": "Technology",
-          "title": "Mable faces scrutiny over safety and payments",
-          "summary": "An ABC investigation reports concerns about unpaid invoices, suspected fraudulent billing and harassment on the platform, which connects disability and aged care clients with support workers. Mable says it has safeguards in place and reports misuse to police or relevant authorities.",
-          "detail": "New minimum quality and safety requirements for online platforms of this type are due from January 2027. The allegations are not regulator findings, but the reporting highlights how much depends on the platform’s handling of complaints and disputes.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526",
-          "published": "21 December 2026, 5:43 am AEDT",
-          "tag": "Investigation"
-        },
-        {
-          "id": "santos-darwin-lng-nt-epa-emissions-foi-20261221-20261221-am",
-          "storyKey": "santos-darwin-lng-nt-epa-emissions-foi-20261221",
-          "category": "Australia & World",
-          "title": "Emails reveal regulator’s concerns before Santos venting approval",
-          "summary": "Documents obtained under freedom of information show that the NT environmental regulator repeatedly questioned emissions data from Santos’s Darwin LNG facility before approving 26 extra days of venting in June. The regulator asked for evidence about potential health risks, including concerns about benzene.",
-          "detail": "What’s new is the correspondence, not a fresh approval. Redactions leave some of the exchanges and the resolution of the regulator’s questions unclear.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804",
-          "published": "21 December 2026, 7:34 am AEDT",
-          "tag": "FOI disclosure"
-        },
-        {
-          "id": "israel-eisenkot-condemns-pro-netanyahu-protest-violence-20261220-20261221-am",
-          "storyKey": "israel-eisenkot-condemns-pro-netanyahu-protest-violence-20261220",
-          "category": "Australia & World",
-          "title": "Israel’s prime minister condemns violence at Tel Aviv protest",
-          "summary": "Prime Minister Gadi Eisenkot condemned violence on Sunday after a mass rally by supporters of former prime minister Benjamin Netanyahu left more than 60 police and demonstrators injured, according to the ABC. Netanyahu has called the new coalition illegitimate and urged supporters to keep protesting.",
-          "detail": "Eisenkot said he supported the right to protest but would not accept violence. The clash was the largest anti-government demonstration since he took office this month.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-21/israeli-protests-condemned-eisenkot-netanyahu/107522498",
-          "published": "21 December 2026, 7:01 am AEDT",
-          "tag": "Political unrest"
-        },
-        {
-          "id": "ukraine-crimean-bridge-strike-december-ceasefires-20261218-20261221-am",
-          "storyKey": "ukraine-crimean-bridge-strike-december-ceasefires-20261218",
-          "category": "Australia & World",
-          "title": "Ukraine confirms another strike on the Crimean Bridge",
-          "summary": "Ukraine’s military says it struck the bridge’s railway section in a new overnight attack and claims it can no longer carry trains. That is a change from Friday, when rail traffic resumed after a separate strike.",
-          "detail": "The full extent of the latest damage has not been independently established. The attack came before the first planned holiday ceasefire, which is due to begin on 24 December.",
-          "source": "ABC News (US)",
-          "url": "https://abcnews.com/International/ukraine-targets-crimea-bridge-200-munitions-russia-aligned/story?id=139070452",
-          "published": "20 December 2026, US reporting",
-          "tag": "Material update"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-21T17:00:13+11:00",
-        "stories": [
-          {
-            "id": "william-tyrrell-inquest-findings-20261221-pm",
-            "storyKey": "william-tyrrell-inquest-findings-due-20261221",
-            "category": "Sydney & NSW",
-            "title": "Coroner finds William Tyrrell has died",
-            "summary": "Deputy State Coroner Harriet Grahame has found that William Tyrrell has died, but the location, time and cause of his death remain unknown. She described the circumstances as suspicious.",
-            "detail": "The coroner found no evidence that his foster mother or anyone related to her was involved in his disappearance. No one has been charged over it.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/latest-news-william-tyrrell-coroner-israel-victoria/107523762",
-            "published": "21 December 2026, 12:18 pm AEDT",
-            "tag": "Inquest findings"
-          },
-          {
-            "id": "canterbury-bankstown-icac-inquiry-announced-20261221-pm",
-            "storyKey": "canterbury-bankstown-icac-contracts-inquiry-20261221",
-            "category": "Sydney & NSW",
-            "title": "ICAC announces inquiry into Sydney council contracts",
-            "summary": "The NSW corruption watchdog will hold a public inquiry into alleged fraudulent invoicing and misappropriation of public money at Canterbury-Bankstown Council. It will examine whether council employees improperly awarded contracts or facilitated payments in return for benefits.",
-            "detail": "Public hearings are scheduled to begin on 15 February and run for three weeks. The matters are allegations under investigation, not findings of corruption.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-21/nsw-icac-inquiry-alleged-fraud-at-canterbury-bankstown-council/107524314",
-            "published": "21 December 2026, 3:50 pm AEDT",
-            "tag": "Inquiry announced"
-          },
-          {
-            "id": "australia-scam-prevention-framework-delay-20261221-pm",
-            "storyKey": "australia-scam-prevention-framework-july2027-delay",
-            "category": "Technology",
-            "title": "Tougher scam prevention obligations delayed until July",
-            "summary": "The federal government has pushed the start of the Scam Prevention Framework back to 1 July, giving banks, telecommunications providers and digital platforms more time to test their systems. Consumer groups say the delay leaves Australians exposed for longer.",
-            "detail": "The government says the extension helps businesses prepare without distracting from cyber defences. The dispute process for victims who lose less than $3,000 is still being finalised.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-21/consumer-groups-blindsided-government-scam-obligation-delay/107523528",
-            "published": "21 December 2026, 2:07 pm AEDT",
-            "tag": "Consumer protection"
-          },
-          {
-            "id": "serbia-factory-blasts-us-assessment-20261221-pm",
-            "storyKey": "serbia-baric-explosives-factory-blasts-20261212",
-            "category": "Australia & World",
-            "title": "US intelligence links Serbian factory blasts to Russia",
-            "summary": "A US intelligence assessment points to Russia’s military intelligence service as responsible for the deadly explosions at Serbia’s Prva Iskra explosives plant, according to reporting citing unnamed officials. The assessment is a significant new development in the investigation.",
-            "detail": "Russia denies involvement and Serbian authorities have not publicly announced the cause. The attribution is an intelligence assessment reported by media, not a publicly established finding by Serbian investigators.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336",
-            "published": "21 December 2026, 11:58 am, updated 3:57 pm AEDT",
-            "tag": "Reported assessment"
-          }
-        ],
-        "morningChecked": "2026-12-21T08:28:46+11:00"
       }
     }
   ]
