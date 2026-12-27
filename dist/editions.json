@@ -102,7 +102,38 @@
           "published": "26 December 2026",
           "tag": "Travel disruption"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-27T17:06:06+11:00",
+        "stories": [
+          {
+            "id": "bunnings-broader-breach-warning-20261227-pm",
+            "storyKey": "bunnings-ecommerce-data-breach-dec2026",
+            "category": "Technology",
+            "title": "Bunnings warns all online customers about possible data exposure",
+            "summary": "Bunnings has broadened its warning to all online customers, saying it cannot confirm whether people beyond those already identified were affected by its December data breach. It had previously reported that about 70,000 customers and suppliers were affected.",
+            "detail": "Potentially exposed information includes contact and order details and Flybuys numbers. Bunnings says it has found no evidence that passwords, dates of birth or credit card details were accessed. Treat unexpected messages cautiously and check updates directly with Bunnings.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944",
+            "published": "27 December 2026, updated 2:11 pm AEDT",
+            "tag": "Breach update"
+          },
+          {
+            "id": "electrolux-18000-customers-20261227-pm",
+            "storyKey": "electrolux-five-websites-card-skimming-20261225",
+            "category": "Technology",
+            "title": "Electrolux estimates 18,000 customers may be affected",
+            "summary": "Electrolux now estimates that about 18,000 customers may have been affected by the card-skimming incident and says it will begin contacting those potentially impacted once contact details are clearer. Yesterday the company could not say how many people were affected.",
+            "detail": "The company says information entered at checkout may include payment card and contact details. Customers who used the affected stores between 1 September and 25 December should check statements and contact their bank about suspicious transactions.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
+            "published": "27 December 2026, updated 3:41 pm AEDT",
+            "tag": "Breach update"
+          }
+        ],
+        "morningChecked": "2026-12-27T08:25:23+11:00"
+      }
     },
     {
       "date": "2026-12-26",
