@@ -1,6 +1,122 @@
 {
   "editions": [
     {
+      "date": "2026-12-29",
+      "label": "Tuesday, 29 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-29T08:22:35+11:00",
+      "stories": [
+        {
+          "id": "david-jones-dec28-store-closures-20261228-20261229-am",
+          "storyKey": "david-jones-dec28-store-closures-20261228",
+          "category": "Sydney & NSW",
+          "title": "David Jones shuts Warringah Mall and Macarthur Square stores",
+          "summary": "David Jones stores at Warringah Mall and Macarthur Square traded for the final time on Monday, turning previously announced closures into a concrete change for Sydney shoppers and staff. They were among several stores closing across the country after the department-store chain entered administration in November.",
+          "detail": "ABC's report lists Macquarie Centre, Parramatta and Hornsby among other NSW locations slated for closure, but does not say they all shut yesterday. The distinction matters before making a shopping trip: Monday's confirmed closures are not a blanket announcement that every affected store is already gone.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-28/david-jones-closes-stores-for-the-last-time/107540098",
+          "published": "28 December 2026, 4:20pm AEDT; updated 7:39pm",
+          "tag": "Sydney retail"
+        },
+        {
+          "id": "sydney-hobart-2026-race-day-start-20261226-20261229-am",
+          "storyKey": "sydney-hobart-2026-race-day-start-20261226",
+          "category": "Sydney & NSW",
+          "title": "Tribeca Loyal wins Sydney Hobart line honours",
+          "summary": "Yesterday's approaching finish is now a result: Tribeca Loyal crossed first on Monday evening in two days, five hours, 46 minutes and 28 seconds. InfoTrack could not close the gap, giving the yacht formerly known as Comanche its sixth line-honours victory.",
+          "detail": "Palm Beach XI finished later on Monday and Wild Thing 100 arrived early this morning, according to ABC's updated report. The overall handicap prize is a separate contest and was not settled by this line-honours result, so there is still more racing to follow beyond the supermaxis' arrival.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
+          "published": "28 December 2026 result; report updated 29 December, 7:40am AEDT",
+          "tag": "Race result"
+        },
+        {
+          "id": "iphone20pro-battery-width-leak-20261228-20261229-am",
+          "storyKey": "iphone20pro-battery-width-leak-20261228",
+          "category": "Apple",
+          "title": "Rumour: larger batteries and wider iPhone 20 Pro models",
+          "summary": "A fresh claim from leaker Fixed Focus Digital says next year's iPhone 20 Pro models will have bigger batteries and slightly wider bodies. The 9to5Mac report provides neither capacities nor measurements, and Apple has not confirmed the changes.",
+          "detail": "This is a new battery-and-width claim, not another retelling of the curved-glass leak covered earlier. More capacity would not automatically mean longer battery life, since power demands could also change.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design/",
+          "published": "28 December 2026, 5:58am PST, equivalent to 29 December, 12:58am AEDT",
+          "tag": "Rumour"
+        },
+        {
+          "id": "tesla-sweden-assisted-driving-rollout-20261228-20261229-am",
+          "storyKey": "tesla-sweden-assisted-driving-rollout-20261228",
+          "category": "Tesla",
+          "title": "Tesla starts supervised-driving rollout in Sweden",
+          "summary": "Tesla says its Assisted Driving rollout has begun in Sweden after the transport agency accepted the Netherlands' provisional approval rather than waiting for the EU's remaining administrative process. The agency's updated guidance confirms the acceptance and stresses that drivers remain responsible and must be ready to take over.",
+          "detail": "This is a Swedish rollout, not an Australian feature release or confirmation that a particular Model Y qualifies. For existing Swedish vehicles, the regulator has opened an exemption process covering registration inspections, but the manufacturer must tell owners whether their cars are included, so approval does not mean every eligible-looking car immediately receives the software.",
+          "source": "TeslaNorth; verified against Transportstyrelsen",
+          "url": "https://teslanorth.com/2026/12/28/tesla-assisted-driving-sweden-approval/",
+          "published": "28 December 2026; Swedish regulator updated 2:57pm CET",
+          "tag": "Overseas rollout"
+        },
+        {
+          "id": "openai-codex-cloud-ios-app-previews-20261228-20261229-am",
+          "storyKey": "openai-codex-cloud-ios-app-previews-20261228",
+          "category": "AI",
+          "title": "Codex Cloud adds live iPhone and iPad app previews",
+          "summary": "OpenAI has added browser-based iPhone and iPad app previews to Codex Cloud, letting you test controls and request changes alongside the chat without first setting up Xcode. Its support page lists Plus, Pro and Business users with Codex Cloud access, subject to workspace controls, but gives no Australia-specific rollout timetable.",
+          "detail": "An environment must first be prepared on desktop or web, and a preview link does not install an app: building, signing and installing the native version still needs a Mac with Xcode. Suggested experiment: prototype a mobile meeting-preparation checklist with invented account data, then test its layout on your phone before committing to a native build.",
+          "source": "OpenAI Help Center; launch reported by 9to5Mac",
+          "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+          "published": "28 December 2026 launch; reported 29 December, 5:52am AEDT",
+          "tag": "Available with Cloud access"
+        },
+        {
+          "id": "cxmt-pentagon-list-removal-20261228-20261229-am",
+          "storyKey": "cxmt-pentagon-list-removal-20261228",
+          "category": "Technology",
+          "title": "US removes Chinese memory maker CXMT from Pentagon list",
+          "summary": "The US is removing CXMT from its list of companies accused of helping China's military, according to a Federal Register notice reported by Reuters. The Pentagon cited a court ruling concerning another company's opportunity to challenge blacklisting evidence.",
+          "detail": "The removal leaves open the possibility of relisting on additional grounds, rather than clearing every regulatory issue. CXMT is a major Chinese memory supplier and competitor to Samsung, SK hynix and Micron, making this a significant development in the semiconductor supply chain.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
+          "published": "28 December 2026",
+          "tag": "Semiconductor policy"
+        },
+        {
+          "id": "us-cuba-maritime-training-confirmation-20261225-20261229-am",
+          "storyKey": "us-cuba-maritime-training-confirmation-20261225",
+          "category": "Australia & World",
+          "title": "US strikes Cuba, Australia condemns military escalation",
+          "summary": "The situation has moved far beyond last week's exercises: US forces struck a Havana shipyard on Monday, and Donald Trump has threatened a much larger attack if Cuba retaliates. Washington says it targeted offensive weapons posing a threat; Cuba denies developing weapons to attack the US and says it is breaking diplomatic relations.",
+          "detail": "The UN secretary-general condemned the strikes as a violation of international law, while Australia's acting defence minister Pat Conroy said this morning that Australia does not support military escalation. DFAT now advises against travel to Cuba because of the strikes and unpredictable security situation, with further attacks possible without warning.",
+          "source": "ABC News live; travel advice checked with Smartraveller",
+          "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+          "published": "29 December 2026, 4:57am AEDT; updated 8:14am",
+          "tag": "Major world development"
+        },
+        {
+          "id": "us-senate-chip-export-control-package-20261220-20261229-am",
+          "storyKey": "us-senate-chip-export-control-package-20261220",
+          "category": "Australia & World",
+          "title": "Trump reverses signing stance on chip bill and draws Taiwan rebuke",
+          "summary": "Trump now says he will allow tighter AI-chip restrictions to become law without his signature, reversing his earlier promise to sign the bill. In criticising it, he also described Taiwan as part of China in a social-media post.",
+          "detail": "Taiwan's foreign ministry rejected the remarks on Monday and stressed that China has never ruled Taiwan. The immediate development is the president's changed stance and the diplomatic reaction, not confirmation that the bill has already taken effect or that formal US Taiwan policy has changed.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/",
+          "published": "28 December 2026 report, including Monday's Taiwan response",
+          "tag": "US-China relations"
+        },
+        {
+          "id": "sa-catastrophic-fire-danger-dec29-20261228-20261229-am",
+          "storyKey": "sa-catastrophic-fire-danger-dec29-20261228",
+          "category": "Australia & World",
+          "title": "South Australia warns 75,000 customers about possible power cuts",
+          "summary": "The new operational warning is that SA Power Networks has contacted about 75,000 customers about possible pre-emptive disconnections as four districts face catastrophic fire danger today. The Riverland, Murraylands and Upper and Lower South East are affected, with total fire bans across those and four other districts.",
+          "detail": "These are possible last-resort outages, not confirmation that all 75,000 customers have lost power. Authorities expect very strong winds and fast-moving grassfire conditions, and urge holidaymakers unfamiliar with the region to review their safer-place plans and keep devices charged.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242",
+          "published": "29 December 2026, 5:38am AEDT",
+          "tag": "Fire danger update"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "label": "Monday, 28 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -917,178 +1033,6 @@
           }
         ],
         "morningChecked": "2026-12-23T08:26:01+11:00"
-      }
-    },
-    {
-      "date": "2026-12-22",
-      "label": "Tuesday, 22 December 2026",
-      "note": "Morning edition. Dates and times are Sydney local unless stated.",
-      "checked": "2026-12-22T08:23:48+11:00",
-      "stories": [
-        {
-          "id": "nsw-pre-christmas-heatwave-forecast-20261219-20261222-am",
-          "storyKey": "nsw-pre-christmas-heatwave-forecast-20261219",
-          "category": "Sydney & NSW",
-          "title": "Heatwave warnings stay in place for southern NSW",
-          "summary": "A severe heatwave warning remains in place for the South Coast and Snowy Mountains, with conditions expected to peak on Tuesday and Wednesday before a cooler change. The Bureau of Meteorology forecasts 31°C for Epping today and 36°C tomorrow, with thunderstorms likely on Wednesday afternoon or evening.",
-          "detail": "Conditions vary sharply across the south-east: parts of South Australia face catastrophic fire danger today, while parts of western Victoria are rated extreme. If you're travelling for Christmas, check the warnings for your route rather than relying on Sydney's forecast.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070",
-          "published": "22 December 2026, 5:57 am AEDT",
-          "tag": "Weather update"
-        },
-        {
-          "id": "balmoral-seagrass-whites-seahorses-20261222-20261222-am",
-          "storyKey": "balmoral-seagrass-whites-seahorses-20261222",
-          "category": "Sydney & NSW",
-          "title": "Endangered seahorses turn up in Balmoral's restored seagrass",
-          "summary": "Researchers found two endangered White's seahorses, including a pregnant male, about ten months after seagrass restoration began in Sydney Harbour. The team planted 800 seagrass shoots beneath moorings designed to avoid dragging across the seabed.",
-          "detail": "It's an early sign that the restored habitat is being used, not proof that the local population has recovered. The species has declined sharply along parts of Australia's east coast as its habitat has been lost.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430",
-          "published": "22 December 2026, 7:30 am AEDT",
-          "tag": "Sydney Harbour"
-        },
-        {
-          "id": "apple-ios-ipados-27-3-1-20261221-20261222-am",
-          "storyKey": "apple-ios-ipados-27-3-1-20261221",
-          "category": "Apple",
-          "title": "Apple releases iOS 27.3.1 with security fixes",
-          "summary": "Apple has released iOS and iPadOS 27.3.1, a security update separate from the iOS 27.4 beta. Apple says it is aware of a report that one of the issues fixed may have been used in highly targeted attacks against people running versions older than iOS 27.3.",
-          "detail": "The iPhone update is available for iPhone 11 and later. To install it, open Settings, then General, then Software Update.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new/",
-          "published": "21 December 2026, 10:39 am PST; 22 December, 5:39 am AEDT",
-          "tag": "Released"
-        },
-        {
-          "id": "tesla-swiss-assisted-driving-rollout-20261221-20261222-am",
-          "storyKey": "tesla-swiss-assisted-driving-rollout-20261221",
-          "category": "Tesla",
-          "title": "Tesla starts rolling out supervised driving in Switzerland",
-          "summary": "Tesla says it has begun rolling out Tesla Assisted Driving, its European branding for Full Self-Driving (Supervised), to Swiss owners after approval from Switzerland's roads authority. It is a separate approval from the EU process, where the European Commission still needs to formally adopt the bloc-wide decision.",
-          "detail": "Drivers still need to supervise the system. The Swiss rollout is significant for Tesla's European expansion, but does not change what is available on an Australian Model Y.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout",
-          "published": "21 December 2026, publisher date",
-          "tag": "Swiss rollout"
-        },
-        {
-          "id": "anthropic-claude-opus-sonnet-56-release-20261221-20261222-am",
-          "storyKey": "anthropic-claude-opus-sonnet-56-release-20261221",
-          "category": "AI",
-          "title": "Claude releases Opus 5.6 and makes Sonnet 5.6 the free default",
-          "summary": "Anthropic has released both models in Claude and its developer platform. Sonnet 5.6 is the new default for free accounts, both models are available on paid Claude plans, and their API prices are unchanged from their respective 5.5 predecessors.",
-          "detail": "Anthropic highlights better chart and document reading in Opus and more dependable high-volume work in Sonnet. An idea to try: give both models the same fictional meeting notes and see which does a better job separating customer commitments, proposed next steps and unresolved questions before drafting a follow-up.",
-          "source": "Anthropic",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-          "published": "21 December 2026, US announcement; 22 December AEDT",
-          "tag": "Released"
-        },
-        {
-          "id": "openai-voyager-gpt-ada-preview-20261221-20261222-am",
-          "storyKey": "openai-voyager-gpt-ada-preview-20261221",
-          "category": "AI",
-          "title": "OpenAI previews GPT-Ada through Voyager",
-          "summary": "OpenAI has introduced Voyager, a limited preview programme for advanced models starting with GPT-Ada. Its demos include an editable 3D game environment with generated characters and animations, showing how a small creative team could test ideas without building every asset by hand.",
-          "detail": "This is an invitation-only enterprise preview, not a new model you can select in ChatGPT or access through the public API. There's no general Australian launch to try today.",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/voyager/",
-          "published": "21 December 2026, US announcement",
-          "tag": "Limited preview"
-        },
-        {
-          "id": "amazon-instinct-alexa-shopping-20261221-20261222-am",
-          "storyKey": "amazon-instinct-alexa-shopping-20261221",
-          "category": "Technology",
-          "title": "Amazon brings shopping recommendations to an outside messaging assistant",
-          "summary": "Amazon is letting Instinct users in the US get Alexa for Shopping recommendations through iMessage and RCS. Shoppers can browse without an Amazon account, but Instinct sends them to Amazon when they are ready to check out.",
-          "detail": "The retail distinction is that Amazon is letting discovery happen in a third-party conversation while keeping checkout on its own service. The rollout is US-only, with no Australian launch announced.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/",
-          "published": "21 December 2026, Reuters publication date",
-          "tag": "US release"
-        },
-        {
-          "id": "aus-aged-care-hospital-discharge-bottleneck-20261222-20261222-am",
-          "storyKey": "aus-aged-care-hospital-discharge-bottleneck-20261222",
-          "category": "Australia & World",
-          "title": "Aged care shortages leave patients waiting in hospital",
-          "summary": "ABC reporting this morning finds that thousands of older Australians stay in public hospital beds after being medically cleared for discharge, sometimes for months. Families looking for residential care can face a shortage of suitable places, particularly in regional areas.",
-          "detail": "The bottleneck puts pressure on hospital capacity as well as on patients who need a different kind of care. Some families also face a financial hurdle securing a room, even though federal subsidies are available to providers for eligible people who cannot afford a deposit.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-22/thousands-older-australians-stranded-in-hospital-beds/107513074",
-          "published": "22 December 2026, 6:47 am AEDT",
-          "tag": "Aged care"
-        },
-        {
-          "id": "ukraine-grid-power-cuts-sumy-ternopil-20261221-20261222-am",
-          "storyKey": "ukraine-grid-power-cuts-sumy-ternopil-20261221",
-          "category": "Australia & World",
-          "title": "Russian strikes cut power across parts of Ukraine",
-          "summary": "Russia's latest strikes on Ukrainian energy infrastructure caused widespread power outages in Sumy and Ternopil on Monday, according to Ukraine's grid operator. President Volodymyr Zelenskyy called for more electricity imports and faster work to get power to central and eastern regions.",
-          "detail": "Officials in Zaporizhzhia also reported disruption to mobile networks and an emergency medical line. The damage is affecting basic services as well as household electricity during winter.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/",
-          "published": "22 December 2026, 7:08 am AEDT",
-          "tag": "Ukraine"
-        },
-        {
-          "id": "yemen-aden-economic-pressure-abc-20261222-20261222-am",
-          "storyKey": "yemen-aden-economic-pressure-abc-20261222",
-          "category": "Australia & World",
-          "title": "Yemen's merchants face a cash squeeze as fighting intensifies",
-          "summary": "Reporting from Aden, ABC describes how renewed fighting and years of currency instability are squeezing small businesses in Yemen. Shopkeepers say imported goods are costing more while customers have less to spend.",
-          "detail": "The value of the riyal in the government-controlled south has recovered some of its losses since last year's low, but a shortage of physical cash and caps on some currency exchanges are still disrupting trade. It's a reminder that a more stable exchange rate does not by itself resolve the strains households are facing.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412",
-          "published": "22 December 2026, 7:36 am AEDT",
-          "tag": "On-the-ground reporting"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-22T16:56:45+11:00",
-        "stories": [
-          {
-            "id": "new-lambton-landslip-buyback-package-20261222-pm",
-            "storyKey": "new-lambton-landslip-buyback-package-20261222",
-            "category": "Sydney & NSW",
-            "title": "Governments announce $50 million for Newcastle landslip recovery",
-            "summary": "The NSW and federal governments will fund a $50 million package to stabilise land and buy back properties affected by the New Lambton landslip. Sixteen households were displaced when the slope gave way in May 2025.",
-            "detail": "The package includes demolition and remediation work, with about $15 million set aside for land acquisition. Residents are due to hear more about individual payments and timing at a meeting in January.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-22/landslip-hit-land-in-new-lambton-to-be-bought-back-and-fixed/107524092",
-            "published": "22 December 2026, 3:31 pm AEDT",
-            "tag": "Recovery funding"
-          },
-          {
-            "id": "national-cabinet-cyber-criminal-attribution-20261222-pm",
-            "storyKey": "national-cabinet-cyber-attack-response-20261222",
-            "category": "Technology",
-            "title": "Cyber agencies attribute recent attacks to criminal groups",
-            "summary": "After briefing national cabinet, Australian Signals Directorate chief Abigail Bradshaw said agencies are confident opportunistic criminal syndicates, rather than state actors, are behind the recent wave of cyber attacks. The government urged people to use passkeys or multi-factor authentication, update software and back up important files.",
-            "detail": "Leaders also asked shoppers to buy only what they need to avoid adding pressure to disrupted supply chains. The attribution is the agencies’ assessment of the recent wave and does not establish the cause of every separate incident.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032",
-            "published": "22 December 2026, 1:42 pm AEDT",
-            "tag": "National cabinet"
-          },
-          {
-            "id": "dereel-grassfires-leave-now-20261222-pm",
-            "storyKey": "nsw-pre-christmas-heatwave-forecast-20261219",
-            "updatesStoryId": "nsw-pre-christmas-heatwave-forecast-20261219-20261222-am",
-            "category": "Australia & World",
-            "title": "Residents told to leave as Victorian grassfires spread",
-            "summary": "Two fast-moving grassfires south of Ballarat have prompted leave-now warnings for communities including Dereel, Corindhap and Rokewood. Strong northerly winds are making conditions difficult for firefighters.",
-            "detail": "The Colac-Ballarat Road is closed through Dereel. Conditions and warning areas can change quickly, so anyone nearby should check current VicEmergency advice.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310",
-            "published": "22 December 2026, 2 pm, updated 4:34 pm AEDT",
-            "tag": "Emergency warning"
-          }
-        ],
-        "morningChecked": "2026-12-22T08:23:48+11:00"
       }
     }
   ]
