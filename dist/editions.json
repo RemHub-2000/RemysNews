@@ -126,7 +126,38 @@
           "published": "28 December 2026, 7:35am AEDT",
           "tag": "World"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-28T17:02:17+11:00",
+        "stories": [
+          {
+            "id": "singapore-megaspeed-charges-20261228-pm",
+            "storyKey": "singapore-megaspeed-server-transfer-charges-20261228",
+            "category": "Technology",
+            "title": "Singapore charges Megaspeed over alleged server transfers",
+            "summary": "Singapore prosecutors have charged cloud company Megaspeed with two offences involving the alleged transfer of servers gained through criminal conduct. Police say five individuals and seven companies have been charged in a case involving 576 servers containing Nvidia chips.",
+            "detail": "The charges are allegations, not findings of guilt. Megaspeed has previously denied violating US export controls, and its lawyer declined to comment on the Singapore charges. The case has been adjourned until 22 February.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558",
+            "published": "28 December 2026, updated 4:04 pm AEDT",
+            "tag": "AI chip investigation"
+          },
+          {
+            "id": "sa-catastrophic-fire-danger-20261228-pm",
+            "storyKey": "sa-catastrophic-fire-danger-dec29-20261228",
+            "category": "Australia & World",
+            "title": "Four South Australian districts face catastrophic fire danger",
+            "summary": "The Riverland, Murraylands and both South East districts have catastrophic fire danger ratings forecast for Tuesday, with four other districts rated extreme. Authorities warn strong winds could make any fires fast moving and difficult to control.",
+            "detail": "National parks are closing and campers are being moved out. Officials have urged people to rethink travel into catastrophic-risk areas; check the latest local emergency advice as conditions change.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-28/sa-bushfire-risk-catastrophic-conditions-south-east-riverland/107540556",
+            "published": "28 December 2026, updated 4:12 pm AEDT",
+            "tag": "Fire danger"
+          }
+        ],
+        "morningChecked": "2026-12-28T08:28:03+11:00"
+      }
     },
     {
       "date": "2026-12-27",
