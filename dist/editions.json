@@ -1,6 +1,122 @@
 {
   "editions": [
     {
+      "date": "2026-12-30",
+      "label": "Wednesday, 30 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-30T08:25:04+11:00",
+      "stories": [
+        {
+          "id": "nsw-nye2026-final-operation-transport-20261230-20261230-am",
+          "storyKey": "nsw-nye2026-final-operation-transport-20261230",
+          "category": "Sydney & NSW",
+          "title": "Sydney gears up for New Year's Eve, with transport changes to plan around",
+          "summary": "NSW Police announced its New Year's Eve operation this morning, with around one million people expected along Sydney Harbour's foreshore tomorrow. The operation runs from 31 December into 1 January, alongside major road closures and clearways in the CBD.",
+          "detail": "Transport for NSW confirms thousands of extra services, but travel is not free: normal Opal or contactless payment is still required. Trains will skip Circular Quay from 3pm and harbour ferries stop from around 5:30pm, so check the official trip planner and vantage-point capacity before heading in rather than relying on your usual route.",
+          "source": "NSW Police; transport details checked with Transport for NSW",
+          "url": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwNTA1Lmh0bWwmYWxsPTE%3D",
+          "published": "30 December 2026, 5:10am AEDT",
+          "tag": "Tomorrow's plans"
+        },
+        {
+          "id": "nsw-rental-energy-standards-status-20261230-20261230-am",
+          "storyKey": "nsw-rental-energy-standards-status-20261230",
+          "category": "Sydney & NSW",
+          "title": "NSW still weighing minimum energy standards for rentals",
+          "summary": "In a new ABC report on overheated Sydney homes, the NSW government says work on minimum energy-efficiency rental standards is continuing. Consultation opened earlier this year and a report was due by year's end, but the government has not announced the resulting requirements.",
+          "detail": "Potential standards could cover heating and cooling, insulation and hot-water systems, rather than simply requiring every rental to have air conditioning. The important distinction is that this remains a policy under consideration, not a newly enacted January requirement or a confirmed implementation timetable.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-30/nsw-rental-homes-energy-efficiency-dilemma-amid-hot-summer/107533860",
+          "published": "30 December 2026, 6:40am AEDT",
+          "tag": "Housing"
+        },
+        {
+          "id": "homeview-schneider-poe-mount-launch-date-20261229-20261230-am",
+          "storyKey": "homeview-schneider-poe-mount-launch-date-20261229",
+          "category": "Apple",
+          "title": "HomeView's single-cable wall mount gets a launch date",
+          "summary": "Schneider Electric's US product page now lists 15 January 2027 for its Power over Ethernet mount for Apple HomeView, a date picked up by 9to5Mac overnight. It would carry both power and wired networking through one Ethernet run, reducing reliance on Wi-Fi.",
+          "detail": "This is a scheduled accessory launch, not stock available today, and it needs a compatible PoE switch rather than an ordinary unpowered network port. Australian pricing and availability are not confirmed by the sources checked.",
+          "source": "9to5Mac; manufacturer listing verified",
+          "url": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage/",
+          "published": "29 December 2026, 12:13pm PST, equivalent to 30 December, 7:13am AEDT",
+          "tag": "Announced"
+        },
+        {
+          "id": "tesla-door-handle-engineering-analysis-expansion-20261229-20261230-am",
+          "storyKey": "tesla-door-handle-engineering-analysis-expansion-20261229",
+          "category": "Tesla",
+          "title": "US expands Tesla door-handle investigation to 3.7 million vehicles",
+          "summary": "US regulators have escalated their electronic door-handle inquiry to an engineering analysis covering about 3.7 million Model S, X, 3, Y and Cybertruck vehicles. The concern is access when low-voltage power fails, including occupants struggling to find manual releases.",
+          "detail": "This is an investigation, not a newly ordered recall, and the US scope does not establish an Australian service action. For Model Y owners, the practical reminder is to consult the emergency-release instructions for the exact vehicle rather than assume every year and configuration is identical.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/us-expands-tesla-door-handle-probe-37-million-vehicles-2026-12-29/",
+          "published": "29 December 2026",
+          "tag": "US safety investigation"
+        },
+        {
+          "id": "tesla-fsd-v152-tap-to-drive-demonstration-20261224-20261230-am",
+          "storyKey": "tesla-fsd-v152-tap-to-drive-demonstration-20261224",
+          "category": "Tesla",
+          "title": "FSD 15.2.1 is promised before New Year, not confirmed released",
+          "summary": "Tesla FSD engineering lead Phil Duan says version 15.2.1 has been finalised, with improvements to speed handling, especially for Model Y L, and parking. Not a Tesla App reports his 29 December statement that rollout is intended before the new year.",
+          "detail": "This is a new point-release announcement beyond the 15.2 features covered earlier, not proof of a general rollout. No Australian availability, Model Y eligibility or change for older hardware is confirmed, and Model Y L should not be treated as interchangeable with Model Y.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5271/tesla-fsd-v1521-coming-before-new-year-with-speed-parking-improvements",
+          "published": "29 December 2026",
+          "tag": "Announced, not verified released"
+        },
+        {
+          "id": "google-gemini-testing-code-theft-disclosure-20261229-20261230-am",
+          "storyKey": "google-gemini-testing-code-theft-disclosure-20261229",
+          "category": "Technology",
+          "title": "Google discloses theft of Gemini code from a testing environment",
+          "summary": "Google says an attacker accessed a standalone cloud testing environment on 24 and 25 December and obtained copies of code for Gemini 4 Hydrogen and Gemini 4 Carbon. The new development is Tuesday's disclosure, not an attack happening this morning.",
+          "detail": "The company says it blocked access and has found no signs of model tampering, insider involvement or unauthorised access to customer, user or training data, with products operating normally. Those are Google's current findings rather than a completed independent investigation, and the disclosure does not establish that model weights or private conversations were stolen.",
+          "source": "Google security statement",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "published": "29 December 2026",
+          "tag": "Security disclosure"
+        },
+        {
+          "id": "us-cuba-maritime-training-confirmation-20261225-20261230-am",
+          "storyKey": "us-cuba-maritime-training-confirmation-20261225",
+          "category": "Australia & World",
+          "title": "Britain refuses to support Cuba strike as UN council confronts US",
+          "summary": "The diplomatic response has escalated since yesterday: Britain says it has not seen evidence justifying the US attack on Havana and cannot support it. US and Cuban representatives faced off at the UN Security Council, where the US alleged a weapons threat and Cuba rejected that justification.",
+          "detail": "The significance is the open disagreement between Washington and a close ally, alongside demands to substantiate the case for force, not a newly confirmed second strike. UN secretary-general Antonio Guterres again urged restraint, warning that military action could produce consequences that become difficult to contain.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330",
+          "published": "30 December 2026, 7:31am AEDT",
+          "tag": "Diplomatic escalation"
+        },
+        {
+          "id": "ukraine-new-year-pow-swap-1400-planned-20261230-20261230-am",
+          "storyKey": "ukraine-new-year-pow-swap-1400-planned-20261230",
+          "category": "Australia & World",
+          "title": "Russia and Ukraine plan exchange of 1,400 prisoners",
+          "summary": "Officials from both sides have confirmed plans to exchange 700 prisoners each, with the latest phase due to begin on Wednesday local time and Russia saying it will extend over two days. This is a planned exchange under US-mediated arrangements, not confirmation that all 1,400 people have already returned.",
+          "detail": "The prisoner agreement offers a tangible humanitarian step while wider peace talks remain unresolved. Ukraine is also warning of possible fresh Russian missile attacks before the planned New Year pause, so the exchange should not be read as evidence that fighting has already stopped.",
+          "source": "ABC News / AP",
+          "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344",
+          "published": "30 December 2026, 5:24am AEDT",
+          "tag": "Planned prisoner exchange"
+        },
+        {
+          "id": "sa-catastrophic-fire-danger-dec29-20261228-20261230-am",
+          "storyKey": "sa-catastrophic-fire-danger-dec29-20261228",
+          "category": "Australia & World",
+          "title": "Two South Australian fires contained after emergency warnings",
+          "summary": "The material change from yesterday afternoon's emergency coverage is that crews have contained fires at Swan Reach and Wirrina Cove, with no lives or properties reported lost in either blaze. The Swan Reach fire burned through about 1,100 hectares, while the Wirrina Cove fire was held to about 40 hectares.",
+          "detail": "Firefighters remained at the sites overnight and gusty winds could still drive activity within the firegrounds, so contained does not mean extinguished. An alert and local road closure remained east of Swan Reach in this morning's report; this update concerns those two SA fires, not an all-clear for every Victorian or South Australian incident.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-30/swan-reach-and-wirrina-cove-fires-contained/107544456",
+          "published": "30 December 2026, 7:52am AEDT",
+          "tag": "Fire update"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "label": "Tuesday, 29 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -882,177 +998,6 @@
           }
         ],
         "morningChecked": "2026-12-24T08:26:57+11:00"
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "label": "Wednesday, 23 December 2026",
-      "note": "Morning edition. Dates and times are Sydney local unless stated.",
-      "checked": "2026-12-23T08:26:01+11:00",
-      "stories": [
-        {
-          "id": "nsw-holiday-mountains-police-double-demerits-20261223-20261223-am",
-          "storyKey": "nsw-holiday-mountains-police-double-demerits-20261223",
-          "category": "Sydney & NSW",
-          "title": "Police boost Blue Mountains patrols ahead of holiday traffic",
-          "summary": "Police are adding patrols around Mount Victoria as Christmas traffic builds, with Transport for NSW warning of delays on the Great Western Highway detour via the Darling Causeway. NSW double demerits begin at midnight tonight, covering 24 December to 3 January.",
-          "detail": "If you're heading west, allow extra time and check Live Traffic NSW before leaving rather than assuming the usual highway route is open. The double-demerit period targets speeding, illegal mobile phone use, seatbelt and motorcycle helmet offences, not every traffic offence.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-23/central-west-and-western-plains-local-news-briefing/107530504",
-          "published": "23 December 2026, 7:53 am AEDT",
-          "tag": "Holiday roads"
-        },
-        {
-          "id": "nsw-youth-crime-parliament-report-20261223-20261223-am",
-          "storyKey": "nsw-youth-crime-parliament-report-20261223",
-          "category": "Sydney & NSW",
-          "title": "NSW report challenges claims of a statewide youth crime surge",
-          "summary": "A new upper house committee report finds youth offending has declined across NSW over the past 20 years, and criticises politicians and media for exaggerating its prevalence. It also says the evidence does not show that tougher 2024 bail rules reduced crime in Moree or elsewhere.",
-          "detail": "The report recommends police review how they communicate about children accused of crime; NSW Police says it will consider the findings. These are recommendations, not a change to bail law, and the statewide trend does not mean particular communities have no serious local problems.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-23/nsw-youth-crime-in-decline-new-report-finds/107529386",
-          "published": "23 December 2026, 6:23 am AEDT",
-          "tag": "NSW inquiry"
-        },
-        {
-          "id": "apple-ios-27-4-revised-beta1-20261222-20261223-am",
-          "storyKey": "apple-ios-27-4-revised-beta1-20261222",
-          "category": "Apple",
-          "title": "Apple issues a revised iOS 27.4 beta",
-          "summary": "Apple has released a revised first beta of iOS 27.4 for developer and public beta users, alongside fresh test builds for other platforms. This is a new build of the beta already covered last week, not the general release of iOS 27.4.",
-          "detail": "No new iPhone features have been confirmed, and the reason for the revision is still unclear: suggestions that it incorporates yesterday's security fixes remain speculation. If you're not enrolled in beta testing, this isn't an update you need to install.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
-          "published": "22 December 2026, 10:44 am PST; 23 December, 5:44 am AEDT",
-          "tag": "Beta update"
-        },
-        {
-          "id": "tesla-europe-v2l-outlet-adapter-20261222-20261223-am",
-          "storyKey": "tesla-europe-v2l-outlet-adapter-20261222",
-          "category": "Tesla",
-          "title": "Tesla announces vehicle-to-load power for Europe",
-          "summary": "Tesla has announced vehicle-to-load support for compatible European Model 3 and Model Y vehicles, with the required Outlet Adapter due on sale next month. Tesla's UK listing specifies up to 3 kW, enough for appliances and tools, rather than whole-home backup.",
-          "detail": "The important limit is hardware: Tesla lists compatibility for vehicles produced from late 2026 and tells owners to check for enabled Powershare support. This is not evidence of a software-only upgrade for older Model Ys, and this European announcement does not confirm Australian adapter availability.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5241/tesla-launches-vehicle-to-load-in-europe-for-model-3-and-y",
-          "published": "22 December 2026, publisher date",
-          "tag": "Europe announcement"
-        },
-        {
-          "id": "moonshot-kimi-k32-flash-release-20261222-20261223-am",
-          "storyKey": "moonshot-kimi-k32-flash-release-20261222",
-          "category": "AI",
-          "title": "Kimi launches a faster model for everyday document work",
-          "summary": "Moonshot AI has launched Kimi K3.2 Flash across its web and app products, Kimi Work and Kimi Code, with rollout taking up to 12 hours. It supports a one-million-token context window plus image and video inputs, while the company says K3.1 Pro remains stronger on demanding tasks.",
-          "detail": "The API and downloadable weights are promised for coming weeks, not available as part of this launch; Australian-specific access and billing have not been confirmed. One suggested test is to use fictional meeting notes to compare how well it extracts actions, owners and missing deadlines against your usual assistant.",
-          "source": "Moonshot AI",
-          "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
-          "published": "22 December 2026, release announcement",
-          "tag": "Rolling out"
-        },
-        {
-          "id": "spacex-starship-flight16-double-catch-20261222-20261223-am",
-          "storyKey": "spacex-starship-flight16-double-catch-20261222",
-          "category": "Technology",
-          "title": "Starship completes its first double catch",
-          "summary": "SpaceX has recovered both major stages of Starship on the same test mission, with the upper stage returning to the Texas tower about 22 hours after the booster was caught. It is the first full recovery of the orbital launch system's major components, rather than just another booster landing.",
-          "detail": "The milestone moves SpaceX closer to its goal of reducing launch costs through full reuse. Recovering the hardware is not yet the same as proving it can be refurbished and flown repeatedly at low cost; the next planned flight is from Florida early next year.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-23/spacex-lands-historic-starship-double-catch-mission/107530442",
-          "published": "23 December 2026, 7:29 am AEDT",
-          "tag": "Spaceflight milestone"
-        },
-        {
-          "id": "iran-iraq-drone-strike-response-20261222-20261223-am",
-          "storyKey": "iran-iraq-drone-strike-response-20261222",
-          "category": "Australia & World",
-          "title": "Iran threatens a response after deadly strike in Iraq",
-          "summary": "Iran says an attack that killed three of its nationals in southern Iraq will not go unanswered, blaming the United States. Regional officials identified those killed as Quds Force commanders, while Iraq's prime minister confirmed a drone had struck a vehicle.",
-          "detail": "Reuters could not independently confirm a report attributing the strike to the US, and the Pentagon declined to comment. That distinction matters as the incident adds to tensions around Iraq and Gulf shipping.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/iran-condemns-us-attack-iraq-that-killed-three-iranians-2026-12-22/",
-          "published": "22 December 2026, Reuters publication date",
-          "tag": "Middle East"
-        },
-        {
-          "id": "eu-ukraine-defence-macro-financial-transfer-20261222-20261223-am",
-          "storyKey": "eu-ukraine-defence-macro-financial-transfer-20261222",
-          "category": "Australia & World",
-          "title": "EU transfers nearly €10 billion to Ukraine",
-          "summary": "The European Union says it is transferring almost €10 billion to Ukraine, including €8.37 billion for defence and €1.45 billion in macro-financial assistance. The latter is intended to help meet financing needs and maintain the operation of the state and public services.",
-          "detail": "This is a new transfer announcement, rather than a fresh estimate of the war's costs or a promise without a funding breakdown.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/eu-transfers-nearly-10-billion-ukraine-2026-12-22/",
-          "published": "22 December 2026, Reuters publication date",
-          "tag": "Ukraine support"
-        },
-        {
-          "id": "cotality-september2026-resale-profit-report-20261223-20261223-am",
-          "storyKey": "cotality-september2026-resale-profit-report-20261223",
-          "category": "Australia & World",
-          "title": "More Australian property sellers record a loss",
-          "summary": "Cotality's latest resale report finds 5.4% of homes sold at a loss in the September quarter, up from 4.6% in June. People who had owned their property for two years or less were more exposed, with almost one in ten selling below their purchase price.",
-          "detail": "The other side of the figures is that 94.6% still sold above what they paid, although the national median resale profit has fallen. These are completed resale results, not a forecast or a measure of profit after every ownership and transaction cost.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716",
-          "published": "23 December 2026, 1:01 am AEDT",
-          "tag": "Housing data"
-        },
-        {
-          "id": "maradona-medical-team-convictions-20261223-20261223-am",
-          "storyKey": "maradona-medical-team-convictions-20261223",
-          "category": "Australia & World",
-          "title": "Six medical staff convicted over Maradona's death",
-          "summary": "An Argentinian court has convicted six members of Diego Maradona's medical team over his death in 2020 while recovering from brain surgery. Neurosurgeon Leopoldo Luque received the longest sentence, ten years, while psychiatrist Agustina Cosachov was sentenced to nine years.",
-          "detail": "Three other defendants received shorter sentences for involuntary manslaughter, rather than the more serious offence applied to Luque, Cosachov and home-care coordinator Nancy Forlini. The verdict follows a case centred on responsibility for the footballer's care.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082",
-          "published": "23 December 2026, 2:48 am AEDT; updated 4:22 am",
-          "tag": "Court verdict"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-23T17:05:19+11:00",
-        "stories": [
-          {
-            "id": "nsw-waste-energy-moratorium-rejected-20261223-pm",
-            "storyKey": "nsw-waste-energy-moratorium-rejected-20261223",
-            "category": "Sydney & NSW",
-            "title": "NSW rejects proposed pause on waste incinerators",
-            "summary": "The NSW government has rejected a parliamentary inquiry’s call for a moratorium on waste-to-energy incinerators, while giving full or in-principle support to 14 of its 22 recommendations.",
-            "detail": "The decision keeps proposals eligible for assessment in four designated areas, including Parkes and Tarago. Opponents have raised concerns about community acceptance, while the government says individual applications must be assessed on their merits.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
-            "published": "23 December 2026, 3:21 pm AEDT",
-            "tag": "NSW policy"
-          },
-          {
-            "id": "asic-holiday-services-offline-20261223-pm",
-            "storyKey": "asic-holiday-precautionary-online-shutdown-20261223",
-            "category": "Technology",
-            "title": "ASIC suspends online services until 4 January",
-            "summary": "The corporate regulator is temporarily taking services offline as a precaution against cyber attacks over the holiday period. Company and business-name registrations, online registers and document lodgements will be unavailable.",
-            "detail": "ASIC says it will not pursue late fees or regulatory action where the shutdown causes missed lodgement or annual review deadlines. Several other government portals are also taking precautionary breaks.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722",
-            "published": "23 December 2026, 3:01 pm AEDT",
-            "tag": "Service interruption"
-          },
-          {
-            "id": "clint-eastwood-dies-20261223-pm",
-            "storyKey": "clint-eastwood-death-dec2026",
-            "category": "Australia & World",
-            "title": "Clint Eastwood dies aged 96",
-            "summary": "Actor and director Clint Eastwood has died at his California ranch, a family spokesperson confirmed. He became known for westerns and Dirty Harry before a directing career that included Unforgiven and Million Dollar Baby.",
-            "detail": "Both films won best picture and best director Oscars. Steven Spielberg, Morgan Freeman and Arnold Schwarzenegger were among those paying tribute.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980",
-            "published": "23 December 2026, 1:01 pm AEDT",
-            "tag": "Film"
-          }
-        ],
-        "morningChecked": "2026-12-23T08:26:01+11:00"
       }
     }
   ]
