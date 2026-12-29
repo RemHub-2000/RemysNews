@@ -114,7 +114,27 @@
           "published": "29 December 2026, 5:38am AEDT",
           "tag": "Fire danger update"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-29T16:59:37+11:00",
+        "stories": [
+          {
+            "id": "sa-victoria-active-bushfires-20261229-pm",
+            "storyKey": "sa-catastrophic-fire-danger-dec29-20261228",
+            "updatesStoryId": "sa-catastrophic-fire-danger-dec29-20261228-20261229-am",
+            "category": "Australia & World",
+            "title": "Out-of-control fires trigger emergency warnings in SA and Victoria",
+            "summary": "Fires are now burning out of control during the forecast dangerous conditions, with authorities advising people in the South Australian town of Swan Reach to seek shelter. Several Victorian communities have also been told to take shelter or leave immediately.",
+            "detail": "The Guardian reported more than 3,300 SA customers and around 18,000 Victorian customers without power. Conditions and warnings can change quickly, so anyone in an affected area should follow current CFS or VicEmergency advice.",
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+            "published": "29 December 2026, afternoon AEDT",
+            "tag": "Bushfire update"
+          }
+        ],
+        "morningChecked": "2026-12-29T08:22:35+11:00"
+      }
     },
     {
       "date": "2026-12-28",
