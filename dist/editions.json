@@ -114,7 +114,38 @@
           "published": "30 December 2026, 7:52am AEDT",
           "tag": "Fire update"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2026-12-30T17:03:32+11:00",
+        "stories": [
+          {
+            "id": "sydney-harbour-bridge-fatal-car-fire-20261230-pm",
+            "storyKey": "sydney-harbour-bridge-fatal-car-fire-20261230",
+            "category": "Sydney & NSW",
+            "title": "Driver dies after car fire on Harbour Bridge",
+            "summary": "Police have confirmed that the driver and sole occupant of a car died after a fire on Sydney Harbour Bridge this morning. Emergency services attended the northbound lanes and extinguished the blaze.",
+            "detail": "The cause has not been confirmed and police are investigating for the coroner. Lanes reopened after major disruption, but ABC advised motorists to check Live Traffic for current conditions.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-30/driver-dies-in-fatal-car-fire-on-sydney-harbour-bridge/107544518",
+            "published": "30 December 2026, updated 11:09 am AEDT",
+            "tag": "Sydney"
+          },
+          {
+            "id": "tasmania-south-coast-track-closed-fires-20261230-pm",
+            "storyKey": "tasmania-southwest-lightning-fires-20261230",
+            "category": "Australia & World",
+            "title": "Tasmanian walking track closes as wilderness fires are detected",
+            "summary": "Authorities have closed the South Coast Track between South Cape Rivulet and Melaleuca as a precaution after detecting five lightning-started fires in Tasmania's remote south-west. Walkers on the track are being advised to turn back.",
+            "detail": "Low cloud has made access difficult and crews have not yet assessed every fire. The Parks and Wildlife Service says more fires could emerge in coming days, so walkers should check current park and emergency advice.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-30/south-west-wilderness-bushfire-dry-lightning/107545330",
+            "published": "30 December 2026, updated 4:07 pm AEDT",
+            "tag": "Wilderness fires"
+          }
+        ],
+        "morningChecked": "2026-12-30T08:25:04+11:00"
+      }
     },
     {
       "date": "2026-12-29",
