@@ -1,6 +1,134 @@
 {
   "editions": [
     {
+      "date": "2026-12-31",
+      "label": "Thursday, 31 December 2026",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2026-12-31T08:22:17+11:00",
+      "stories": [
+        {
+          "id": "sydney-nye2026-rain-storm-forecast-20261231-20261231-am",
+          "storyKey": "sydney-nye2026-rain-storm-forecast-20261231",
+          "category": "Sydney & NSW",
+          "title": "Sydney faces a wet New Year's Eve, with thunderstorms possible",
+          "summary": "Sydney is forecast to reach 24°C today, with a very high chance of showers and possible afternoon or evening thunderstorms. The Bureau of Meteorology expects rain along the NSW coast to continue into tonight and overnight, making the weather the main fresh complication for outdoor celebrations.",
+          "detail": "Tomorrow is also forecast to reach 24°C, with showers and a possible morning thunderstorm. Severe storms are possible across the northern half of eastern NSW on New Year's Day, so check current warnings before travelling rather than treating the capital-city forecast as a statewide guide.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-31/new-years-eve-weather-first-day-of-2027-forecast/107542244",
+          "published": "31 December 2026, 5:00 am AEDT",
+          "tag": "Weather"
+        },
+        {
+          "id": "clovelly-swimmer-death-20261230-20261231-am",
+          "storyKey": "clovelly-swimmer-death-20261230",
+          "category": "Sydney & NSW",
+          "title": "Swimmer dies after being rescued at Clovelly",
+          "summary": "A 49-year-old man has died after being pulled unconscious from the water at Clovelly Beach yesterday afternoon. Emergency services were called about 1:40 pm and surf lifesavers performed CPR before he was taken to hospital in a critical condition.",
+          "detail": "Police will prepare a report for the coroner; the cause has not been established in the published report.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-30/nsw-swimmer-drowns-at-clovelly-beach-in-sydney/107545998",
+          "published": "30 December 2026, 5:18 pm AEDT",
+          "tag": "Sydney"
+        },
+        {
+          "id": "newcastle-antisemitic-graffiti-investigation-20261230-20261231-am",
+          "storyKey": "newcastle-antisemitic-graffiti-investigation-20261230",
+          "category": "Sydney & NSW",
+          "title": "Police investigate antisemitic graffiti at Newcastle landmarks",
+          "summary": "NSW Police are investigating antisemitic graffiti found at Nobbys Breakwall and nearby King Edward Park yesterday. Council workers have been painting over the material, while police are seeking information or footage from the public.",
+          "detail": "The locations are busy coastal destinations, and local Jewish community leaders have described the discovery as confronting. The investigation is ongoing; the report does not identify an offender or announce charges.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-30/police-investigate-antisemitic-graffiti-spray-painted-newcastle/107544950",
+          "published": "30 December 2026, 2:53 pm AEDT",
+          "tag": "NSW"
+        },
+        {
+          "id": "ios274-camera-control-capability-leak-20261230-20261231-am",
+          "storyKey": "ios274-camera-control-capability-leak-20261230",
+          "category": "Apple",
+          "title": "Rumour: iOS beta points to a simpler Camera Control button",
+          "summary": "A newly reported finding in the iOS 27.4 beta suggests Apple is preparing for iPhones whose Camera Control button lacks touch-sensitive controls. The software reportedly checks that capability separately, rather than merely checking whether a button exists.",
+          "detail": "9to5Mac interprets the change as a possible sign of simpler hardware in future models, not confirmation of a product or launch date. It does not mean your current iPhone is losing its existing touch controls, and Apple has not announced the rumoured hardware change.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/?extended-comments=1",
+          "published": "30 December 2026, 7:20 am PST, equivalent to 31 December, 2:20 am AEDT",
+          "tag": "Rumour"
+        },
+        {
+          "id": "brazil-streaming-content-law-appletv-20261230-20261231-am",
+          "storyKey": "brazil-streaming-content-law-appletv-20261230",
+          "category": "Apple",
+          "title": "Apple TV faces new Brazilian content obligations",
+          "summary": "Brazil has signed streaming legislation requiring services including Apple TV to carry a minimum share of Brazilian productions, starting in December 2027. The initial quota is 2%, rising to 10% in 2032, with at least half of the required share coming from independent productions.",
+          "detail": "The law also covers discoverability and a revenue levy, so the impact goes beyond simply buying more programmes. This is a Brazilian market requirement, not a change to Australian Apple TV subscriptions or a confirmed announcement of new shows from Apple.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027/",
+          "published": "30 December 2026, 12:32 pm PST, equivalent to 31 December, 7:32 am AEDT",
+          "tag": "Streaming"
+        },
+        {
+          "id": "tesla-2026-delivery-consensus-preview-20261230-20261231-am",
+          "storyKey": "tesla-2026-delivery-consensus-preview-20261230",
+          "category": "Tesla",
+          "title": "Tesla expected to return to annual delivery growth",
+          "summary": "Analysts tracked by Visible Alpha expect Tesla's 2026 deliveries to rise about 9.8% to 1.8 million, Reuters reports. European recovery is expected to offset weaker annual sales in China and the US.",
+          "detail": "The forecast puts fourth-quarter deliveries near 479,000, but these are estimates ahead of Tesla's actual results, not confirmed sales. For Australian Model Y owners, this is a significant business update rather than an announced change to local pricing, availability or vehicle features.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/musks-tesla-set-end-delivery-slump-europe-gains-offset-china-us-declines-2026-12-30/",
+          "published": "30 December 2026, 10:57 am UTC, equivalent to 9:57 pm AEDT",
+          "tag": "Business"
+        },
+        {
+          "id": "tesla-fsd-malaysia-thailand-announcement-20261230-20261231-am",
+          "storyKey": "tesla-fsd-malaysia-thailand-announcement-20261230",
+          "category": "Tesla",
+          "title": "FSD announced for Malaysia and Thailand, with no launch dates",
+          "summary": "Tesla's regional accounts have announced that FSD (Supervised) V14 is coming to Malaysia and Thailand, according to Not a Tesla App. Neither country has a confirmed public launch date in the report, so this is an announced expansion rather than proof that owners can download it now.",
+          "detail": "Both are right-hand-drive markets, making the expansion relevant to Tesla's broader regional rollout. It is not an Australian V15 release announcement and does not establish which software, hardware or subscription is available on your Model Y.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5275/tesla-fsd-approved-in-3-new-countries-in-asia-middle-east",
+          "published": "30 December 2026, publication date; time not stated",
+          "tag": "Announced"
+        },
+        {
+          "id": "snapchat-us-states-teen-safety-settlement-20261230-20261231-am",
+          "storyKey": "snapchat-us-states-teen-safety-settlement-20261230",
+          "category": "Technology",
+          "title": "Snapchat settlement brings major teen-safety changes",
+          "summary": "Snap has agreed to a US settlement that could reach US$500 million if all eligible jurisdictions join, alongside changes to how teenagers use Snapchat. The package includes daily limits, overnight restrictions, reduced school-time notifications, stronger age checks and more parental oversight.",
+          "detail": "ABC reports that the changes remain subject to court approval and apply in participating US jurisdictions, so Australian users should not assume the same settings are being introduced here. For customer-engagement teams, the broader implication is that notification timing and frequency are increasingly being treated as safety controls, not just growth levers.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-31/snapchat-settlement-us-states-teen-child-addiction/107546614",
+          "published": "31 December 2026, 3:18 am AEDT; updated 4:25 am",
+          "tag": "Online safety"
+        },
+        {
+          "id": "ukraine-new-year-pow-swap-1400-planned-20261230-20261231-am",
+          "storyKey": "ukraine-new-year-pow-swap-1400-planned-20261230",
+          "category": "Australia & World",
+          "title": "Prisoner exchange proceeds as Russia strikes Ukraine's energy system",
+          "summary": "Russia and Ukraine have now exchanged 350 prisoners each, a concrete development after yesterday's planned-swap announcement. Russian missile and drone attacks also hit energy infrastructure ahead of the New Year truce, causing widespread disruption and temporarily trapping 223 miners underground; all were subsequently brought to the surface.",
+          "detail": "Ukrainian officials reported at least one death in Kyiv, while repair crews worked to restore electricity, heat and water. The Kremlin says another round of US-mediated talks could take place in Abu Dhabi in January, but that is a possible meeting, not an agreed peace settlement or evidence that fighting has stopped.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466",
+          "published": "30 December 2026, 11:46 pm AEDT; updated 31 December, 3:26 am",
+          "tag": "Material update"
+        },
+        {
+          "id": "us-cuba-maritime-training-confirmation-20261225-20261231-am",
+          "storyKey": "us-cuba-maritime-training-confirmation-20261225",
+          "category": "Australia & World",
+          "title": "Cuba rejects US pressure as Trump claims talks are progressing",
+          "summary": "Cuban President Miguel Díaz-Canel has publicly rejected surrendering to US pressure following this week's strike on a Havana shipyard. Donald Trump says his administration has held positive talks with figures in Havana, while Secretary of State Marco Rubio says Washington wants democratic elections.",
+          "detail": "The new development is the competing diplomatic messaging, not a confirmed agreement or another verified strike. Trump maintains the shipyard housed threatening weapons, which Díaz-Canel disputes, and the US president has warned that further attacks remain possible.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626",
+          "published": "31 December 2026, 5:27 am AEDT",
+          "tag": "World"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "label": "Wednesday, 30 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -881,154 +1009,6 @@
           }
         ],
         "morningChecked": "2026-12-25T08:26:04+11:00"
-      }
-    },
-    {
-      "date": "2026-12-24",
-      "label": "Thursday, 24 December 2026",
-      "note": "Morning edition. Dates and times are Sydney local unless stated.",
-      "checked": "2026-12-24T08:26:57+11:00",
-      "stories": [
-        {
-          "id": "nsw-christmas-coastal-low-hazardous-surf-20261224-20261224-am",
-          "storyKey": "nsw-christmas-coastal-low-hazardous-surf-20261224",
-          "category": "Sydney & NSW",
-          "title": "A wet Christmas and hazardous surf are forecast for Sydney",
-          "summary": "The Bureau of Meteorology expects a low off the NSW coast to bring a cool, wet and windy Christmas, with hazardous surf extending from East Gippsland to Port Macquarie. ABC reports a Sydney maximum around 21°C and a high chance of rain tomorrow, a sharp change from the heat earlier this week.",
-          "detail": "The warning matters more than the temperature if you're planning a beach visit: waves of up to three metres are forecast, and the Bureau is discouraging a Christmas swim along the affected coast. Have an indoor alternative for lunch and recheck coastal warnings before heading out.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-24/christmas-day-weather-sydney-melbourne-brisbane-perth-mixed/107532052",
-          "published": "24 December 2026, 6:36 am AEDT",
-          "tag": "Christmas forecast"
-        },
-        {
-          "id": "western-sydney-seniors-social-housing-opening-20261224-20261224-am",
-          "storyKey": "western-sydney-seniors-social-housing-opening-20261224",
-          "category": "Sydney & NSW",
-          "title": "Twenty seniors move into new Western Sydney social housing",
-          "summary": "Residents are moving into an $8.5 million social housing complex managed by Homes NSW in time for Christmas. It has one- and two-bedroom units for people over 55 who cannot find affordable accommodation in the private rental market.",
-          "detail": "The opening provides permanent homes for 20 people, against a much larger statewide shortage: NSW's social housing waiting list reached 73,121 households in October. Separately, the Australian Homelessness Monitor cited in ABC's report found requests for help driven by rental stress had risen by 33% over six years.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
-          "published": "24 December 2026, 5:57 am AEDT; updated 6:25 am",
-          "tag": "Housing"
-        },
-        {
-          "id": "tesla-first-private-cybercab-delivery-20261223-20261224-am",
-          "storyKey": "tesla-first-private-cybercab-delivery-20261223",
-          "category": "Tesla",
-          "title": "Tesla delivers its first Cybercab to a private customer",
-          "summary": "Tesla has delivered a Cybercab to Austin buyer Matt Holm, moving the steering-wheel-free vehicle beyond Tesla's own ride-hailing fleet. The US offer is still invitation-only and restricted to approved robotaxi operating areas, with a US$29,990 purchase price and a required US$299 monthly autonomy subscription.",
-          "detail": "It's a significant commercial milestone, but not a general launch of unrestricted driverless ownership: US regulators are still investigating the vehicle's compliance with safety standards, without having made a finding of a violation. There is no confirmed Australian consumer launch, and the delivery does not change the capabilities or supervision requirements of an existing Model Y.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery",
-          "published": "23 December 2026; corroborated by Reuters at 5:07 am AEDT, 24 December",
-          "tag": "First private delivery"
-        },
-        {
-          "id": "jd-dreame-capital-injection-20261223-20261224-am",
-          "storyKey": "jd-dreame-capital-injection-20261223",
-          "category": "Technology",
-          "title": "JD.com steps in to support robot-vacuum maker Dreame",
-          "summary": "JD.com says it will inject capital into Dreame, acknowledging that the robot-vacuum manufacturer has been experiencing difficulties. The size and terms of the investment have not been disclosed, and Dreame did not respond to Reuters' request for comment.",
-          "detail": "IDC data cited by Reuters shows Dreame remained the world's second-largest robot-vacuum brand over January to September, despite shipments falling 42% in the third quarter from the second. This is a funding intervention, not an announcement that Australian products, app support or warranties are being withdrawn.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/chinas-jdcom-inject-capital-into-struggling-robot-vacuum-maker-dreame-2026-12-23/",
-          "published": "23 December 2026, Reuters publication date",
-          "tag": "Consumer technology"
-        },
-        {
-          "id": "ukraine-christmas-eve-barrage-icrc-strike-20261223-20261224-am",
-          "storyKey": "ukraine-christmas-eve-barrage-icrc-strike-20261223",
-          "category": "Australia & World",
-          "title": "Russian barrage kills at least 19 ahead of holiday truce",
-          "summary": "Russian missile and drone attacks on Ukraine killed at least 19 people and injured dozens before a 48-hour Christmas ceasefire scheduled to start at 8am today, Sydney time. A strike also hit the International Committee of the Red Cross delegation building in Kyiv, with the organisation reporting one person lightly injured.",
-          "detail": "The attacks affected energy and logistics infrastructure as well as residential areas, and thousands sheltered in metro stations. Both sides pledged to observe the holiday ceasefires, but the reports of these pre-truce attacks do not establish whether the ceasefire is holding after its scheduled start.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644",
-          "published": "24 December 2026, 1:09 am AEDT; updated 5:42 am",
-          "tag": "Ukraine"
-        },
-        {
-          "id": "trump-eisenkot-first-meeting-iran-syria-20261223-20261224-am",
-          "storyKey": "trump-eisenkot-first-meeting-iran-syria-20261223",
-          "category": "Australia & World",
-          "title": "Trump says there is no immediate plan for further action on Iran",
-          "summary": "Donald Trump says he has no immediate plan for further action against Iran following his first meeting with Israel's new prime minister, Gadi Eisenkot. The comments came after Benjamin Netanyahu publicly urged the leaders to plan another strike.",
-          "detail": "Trump also said he expected Israel to return Syrian territory, without identifying the areas or giving a timetable. Those statements are not an agreement to withdraw or an end to the wider conflict, but they set out the US position after the new Israeli leader's first face-to-face talks with him.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-23/new-israeli-pm-gadi-eisenkot-meets-donald-trump-in-florida/107526522",
-          "published": "23 December 2026, 12:16 pm AEDT; updated 2:10 pm",
-          "tag": "Middle East"
-        },
-        {
-          "id": "bicheno-five-missing-boat-search-20261224-20261224-am",
-          "storyKey": "bicheno-five-missing-boat-search-20261224",
-          "category": "Australia & World",
-          "title": "Search resumes for five missing off Tasmania",
-          "summary": "An air and sea search has resumed for two men and three children whose boat did not return from a craypot trip off Tasmania's east coast yesterday. The group left Bicheno in a 5.1-metre boat on Wednesday morning, and a relative raised the alarm when they failed to return by lunchtime.",
-          "detail": "Police vessels, helicopters and an Australian Maritime Safety Authority aircraft have been involved, with searching continuing into the night and resuming at first light. Police say conditions deteriorated into a treacherous swell; no trace of the boat or its passengers had been reported in ABC's 7:41am update.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-24/search-for-overdue-boat-off-tasmania-east-coast/107533156",
-          "published": "24 December 2026, 6:46 am AEDT; updated 7:41 am",
-          "tag": "Search and rescue"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-24T17:05:34+11:00",
-        "stories": [
-          {
-            "id": "bicheno-three-children-found-20261224-pm",
-            "storyKey": "bicheno-five-missing-boat-search-20261224",
-            "updatesStoryId": "bicheno-five-missing-boat-search-20261224-20261224-am",
-            "category": "Australia & World",
-            "title": "Three children found dead in Tasmanian boat search",
-            "summary": "Police have found the bodies of three children and an overturned boat off Tasmania’s east coast. They believe the children were from the missing party, although formal identification is yet to take place.",
-            "detail": "Two adult men remain missing and the air and sea search continues. Police say they have significant concerns for their welfare.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-24/three-bodies-located-in-search-for-recreational-crayfish-boat/107535318",
-            "published": "24 December 2026, 4:31 pm AEDT",
-            "tag": "Search update"
-          },
-          {
-            "id": "qantaslink-christmas-eve-50-cancellations-20261224-pm",
-            "storyKey": "qantaslink-a220-pilot-industrial-action-dec2026",
-            "category": "Australia & World",
-            "title": "At least 50 Qantas flights cancelled on Christmas Eve",
-            "summary": "Qantas says at least 50 domestic flights were cancelled today as QantasLink pilot industrial action continues, with disruptions affecting airports including Sydney, Melbourne and Brisbane.",
-            "detail": "The airline says it has added 25 services and expects most affected passengers to arrive within a few hours of their original time. Check your flight directly with the airline before leaving for the airport.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
-            "published": "24 December 2026, 2:13 pm AEDT",
-            "tag": "Travel disruption"
-          },
-          {
-            "id": "victoria-youth-justice-legislation-passes-20261224-pm",
-            "storyKey": "victoria-youth-justice-adult-crime-legislation-20261224",
-            "category": "Australia & World",
-            "title": "Victoria passes youth justice changes",
-            "summary": "Victoria’s parliament has passed legislation expanding the serious offences for which young people can be tried in the County Court, including armed robbery, kidnapping and rape. It is the first legislation passed by Premier Jess Wilson’s government.",
-            "detail": "The upper house passed the bill without amendments with One Nation’s support. Other government bills remained under debate on Christmas Eve.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-24/victoria-parliament-passes-adult-crime-adult-time-laws/107534420",
-            "published": "24 December 2026, 11:40 am AEDT",
-            "tag": "Victoria"
-          },
-          {
-            "id": "us-china-trade-truce-extension-20261224-pm",
-            "storyKey": "us-china-busan-trade-truce-extension-20261224",
-            "category": "Australia & World",
-            "title": "US announces six-month extension to China trade truce",
-            "summary": "The US administration says its trade truce with China has been extended until July 2027, with lower tariffs and eased restrictions on some exports to continue. Beijing has not yet confirmed the extension.",
-            "detail": "The announcement follows talks between Donald Trump and Xi Jinping at the G20. It comes as a separate US chip-export bill awaits the president’s signature.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346",
-            "published": "24 December 2026, 12:50 pm AEDT",
-            "tag": "Trade"
-          }
-        ],
-        "morningChecked": "2026-12-24T08:26:57+11:00"
       }
     }
   ]
