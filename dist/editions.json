@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "label": "Friday, 1 January 2027",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2027-01-01T08:25:22+11:00",
+      "stories": [
+        {
+          "id": "nsw-nye2026-final-operation-transport-20261230-20270101-am",
+          "storyKey": "nsw-nye2026-final-operation-transport-20261230",
+          "category": "Sydney & NSW",
+          "title": "Sydney welcomes 2027 as police report more than 56 arrests",
+          "summary": "Sydney's 9 pm and midnight harbour fireworks went ahead despite rain, with police praising the majority of revellers for celebrating safely. NSW Police report more than 56 arrests statewide, including more than 45 across metropolitan Sydney, for offences including assault, drug possession and illegal fireworks.",
+          "detail": "Officers remain around the CBD this morning as people head home. In Guildford, police say an officer suffered minor injuries after being hit by a firework while a crowd was being dispersed.",
+          "source": "NSW Police",
+          "url": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwNTM3Lmh0bWwmYWxsPTE%3D",
+          "published": "1 January 2027, 3:02 am AEDT",
+          "tag": "Overnight update"
+        },
+        {
+          "id": "sydney-from-now-program-outcomes-report-20270101-20270101-am",
+          "storyKey": "sydney-from-now-program-outcomes-report-20270101",
+          "category": "Sydney & NSW",
+          "title": "Sydney programme reports progress helping mothers leaving custody",
+          "summary": "New ABC reporting examines From Now, an inner-west Sydney service helping pregnant women and mothers avoid homelessness after prison. Run through the Women's and Girls' Emergency Centre, it combines accommodation support with trauma-informed case management.",
+          "detail": "The programme says it has supported more than 240 women and children since starting in 2024, with all mothers who gave birth while involved retaining custody. These are reported programme outcomes, not a newly launched service or an independent evaluation.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2027-01-01/nsw-from-now-program-accommodation-for-pregnant-women-in-custody/107489490",
+          "published": "1 January 2027, 6:26 am AEDT",
+          "tag": "New reporting"
+        },
+        {
+          "id": "apple-openai-discovery-extension-opposition-20261231-20270101-am",
+          "storyKey": "apple-openai-discovery-extension-opposition-20261231",
+          "category": "Apple",
+          "title": "Apple opposes OpenAI's request for more time in trade-secret case",
+          "summary": "Apple has filed a fresh objection to OpenAI and other defendants seeking more time and clarification over court-ordered document searches. The defendants say the scope is unclear and the deadline coincides with their holiday shutdown; Apple argues this is another attempt to delay discovery.",
+          "detail": "The current deadline remains 4 January, pending the judge's decision. This is a procedural development in the trade-secret lawsuit, not a finding that OpenAI stole Apple's technology or an announced change to Apple products.",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+          "published": "31 December 2026, 12:27 pm PST, equivalent to 1 January, 7:27 am AEDT",
+          "tag": "Legal"
+        },
+        {
+          "id": "tesla-optimus-gen3-autonomous-demo-20261231-20270101-am",
+          "storyKey": "tesla-optimus-gen3-autonomous-demo-20261231",
+          "category": "Tesla",
+          "title": "Tesla unveils Optimus Gen 3 in an autonomous demonstration",
+          "summary": "Tesla has shown its third-generation Optimus robot playing football, carrying a sofa with another robot and handling objects. The company says the demonstration used onboard cameras and computing, without remote human control.",
+          "detail": "That is Tesla's claim about a company-produced demonstration, not independent proof of reliability in everyday homes or workplaces. Optimus is not yet on sale, and the announcement establishes neither Australian availability nor any new capability for your Model Y.",
+          "source": "Drive Tesla",
+          "url": "https://driveteslacanada.ca/news/tesla-optimus-gen-3/",
+          "published": "31 December 2026, 12:35 pm EST, equivalent to 1 January, 4:35 am AEDT",
+          "tag": "Demonstration"
+        },
+        {
+          "id": "tesla-fsd-v152-tap-to-drive-demonstration-20261224-20270101-am",
+          "storyKey": "tesla-fsd-v152-tap-to-drive-demonstration-20261224",
+          "category": "Tesla",
+          "title": "FSD 15.2.1 moves from a promise into limited rollout",
+          "summary": "Not a Tesla App now lists FSD 15.2.1 as software 2026.44.25.16 and records fresh installations on 31 December, a material change from the earlier announcement. Its tracker still shows a limited rollout, not general availability across Tesla's fleet.",
+          "detail": "The site's editorial note says the published release notes remain unchanged from 15.2, so expected home-charger parking and speed improvements should not be treated as individually verified new features. Australian availability has not been confirmed in the sources checked, and the V15 FSD notes are marked HW4 rather than proof of compatibility with every Model Y.",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.16/release-notes",
+          "published": "31 December 2026 rollout activity; original release dated 30 December",
+          "tag": "Staged release"
+        },
+        {
+          "id": "grok5-beta-launch-20261231-20270101-am",
+          "storyKey": "grok5-beta-launch-20261231",
+          "category": "AI",
+          "title": "Grok 5 launches in beta, with faster responses claimed",
+          "summary": "SpaceX Super Intelligence has launched Grok 5 in beta for coding, engineering and knowledge work, with applications open and enterprise customers directed to their account teams. The company reports roughly 60% faster first responses in Grok Bot and 25% to 40% faster complete turns, which are vendor measurements rather than independently verified gains.",
+          "detail": "This is restricted beta access, not a release to every user; Australian eligibility and access for a particular account are not confirmed in the launch material. If admitted, my suggested trial is to give it a fictional meeting transcript and ask for decisions, action owners and a concise follow-up email, then check every commitment against the transcript before using the workflow.",
+          "source": "SpaceX Super Intelligence",
+          "url": "https://spacexsi.com/news/grok-5",
+          "published": "31 December 2026; launch reported at 12:58 pm PST, equivalent to 1 January, 7:58 am AEDT",
+          "tag": "Beta available"
+        },
+        {
+          "id": "datadog-partner-network-credential-incident-20261231-20270101-am",
+          "storyKey": "datadog-partner-network-credential-incident-20261231",
+          "category": "Technology",
+          "title": "Datadog says partner-account security incident is resolved",
+          "summary": "Datadog says leaked employee credentials led to a security issue affecting a small number of Partner Network accounts. The company told Reuters the issue has been identified and remediated, and other systems and customers remain unaffected.",
+          "detail": "The Information reported access to partner API keys, settings and contact information; that broader description is attributed reporting, not a confirmed breach of all Datadog customers. If a supplier sends an incident notice, check its stated account scope before assuming your own systems are involved.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/",
+          "published": "31 December 2026, publication date; exact time not displayed",
+          "tag": "Security"
+        },
+        {
+          "id": "us-iran-renewed-strikes-options-20261231-20270101-am",
+          "storyKey": "us-iran-renewed-strikes-options-20261231",
+          "category": "Australia & World",
+          "title": "Iran warns of wider war as Trump considers renewed strikes",
+          "summary": "Iran's foreign minister says the country is prepared for renewed war after reports that Donald Trump discussed further military action with senior security officials. Trump told Axios that no decision had been made, so the latest development is consideration of strikes, not confirmation of a new attack.",
+          "detail": "Qatar and Oman are pursuing further de-escalation discussions as the regional conflict continues to disrupt shipping and energy supplies. Oil rose sharply on the reports, underlining the potential global cost of another escalation.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990",
+          "published": "1 January 2027, 6:09 am AEDT",
+          "tag": "World"
+        },
+        {
+          "id": "ukraine-new-year-pow-swap-1400-planned-20261230-20270101-am",
+          "storyKey": "ukraine-new-year-pow-swap-1400-planned-20261230",
+          "category": "Australia & World",
+          "title": "Another 700 prisoners exchanged as New Year truce is disputed",
+          "summary": "Russia and Ukraine exchanged another 350 servicemen each on Thursday, bringing this week's total to 1,400, Reuters reports. That is a further completed exchange, not a repeat of yesterday's first 700-person swap.",
+          "detail": "Both sides accuse the other of violating the New Year ceasefire, while Ukraine continues to face power cuts after attacks on infrastructure. A further January exchange remains a preliminary agreement, and the truce should not be read as a comprehensive or reliably observed end to fighting.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/",
+          "published": "31 December 2026, publication date; exact time not displayed",
+          "tag": "Material update"
+        },
+        {
+          "id": "us-chinese-car-ban-law-2042-20261231-20270101-am",
+          "storyKey": "us-chinese-car-ban-law-2042-20261231",
+          "category": "Australia & World",
+          "title": "US law extends ban on Chinese cars through at least 2042",
+          "summary": "Donald Trump has signed legislation keeping Chinese cars out of the US through at least 2042, Reuters reports, with authority for the Commerce Department to extend the restriction. Prohibitions on Chinese heavy-duty trucks and buses are extended to 2032.",
+          "detail": "Beijing has condemned the measure as protectionist, while US lawmakers cite security and industrial concerns. This is an enacted US restriction, not an Australian ban or a change to the status of Chinese-made vehicles already sold here.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/",
+          "published": "31 December 2026 report; signing reported as 30 December, US time",
+          "tag": "Trade"
+        },
+        {
+          "id": "tasmania-southwest-lightning-fires-20261230-20270101-am",
+          "storyKey": "tasmania-southwest-lightning-fires-20261230",
+          "category": "Australia & World",
+          "title": "Tasmania's South Coast Track to reopen after fire is contained",
+          "summary": "The South Coast Track is due to reopen today after crews contained the Ray Range bushfire, reversing the closure reported earlier this week. Parks and Wildlife says firefighting work, rain and humid conditions have reduced the threat to walkers.",
+          "detail": "This is not an all-clear for every fire in Tasmania's south-west: crews are still working on smouldering vegetation at South Star. Anyone setting out should check the current park advice rather than relying solely on the reopening announcement.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2027-01-01/tas-south-west-wilderness-fires-update/107546932",
+          "published": "1 January 2027, 7:48 am AEDT",
+          "tag": "Reopening"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "label": "Thursday, 31 December 2026",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -881,153 +1021,6 @@
           }
         ],
         "morningChecked": "2026-12-26T08:26:51+11:00"
-      }
-    },
-    {
-      "date": "2026-12-25",
-      "label": "Friday, 25 December 2026",
-      "note": "Morning edition. Dates and times are Sydney local unless stated.",
-      "checked": "2026-12-25T08:26:04+11:00",
-      "stories": [
-        {
-          "id": "central-coast-budgewoi-kayak-fatality-20261224-20261225-am",
-          "storyKey": "central-coast-budgewoi-kayak-fatality-20261224",
-          "category": "Sydney & NSW",
-          "title": "Father dies and daughter is rescued after Central Coast kayak capsizes",
-          "summary": "A 35-year-old man has died after a kayak carrying him and his seven-year-old daughter overturned on Budgewoi Lake near Toukley on Christmas Eve. Police say emergency crews were called after 4pm as deteriorating weather made it difficult for the pair to return, before the kayak capsized during rescue efforts.",
-          "detail": "The girl was rescued and treated for non-life-threatening injuries. It's a separate incident from the Tasmanian boat search covered yesterday, and a reminder that dangerous conditions can develop on sheltered waterways as well as exposed beaches.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-24/kayaker-found-dead-on-central-coast/107536100",
-          "published": "24 December 2026, 11:48 pm AEDT; updated 25 December, 12:18 am",
-          "tag": "Central Coast"
-        },
-        {
-          "id": "apple-tv-cancellation-report-20261224-20261225-am",
-          "storyKey": "apple-tv-cancellation-report-20261224",
-          "category": "Apple",
-          "title": "Apple TV reportedly ends several series, including Dark Matter",
-          "summary": "9to5Mac, citing a new Deadline report, says Apple TV has cancelled several series including Dark Matter, Loot and Pachinko. The report mixes cancellations affecting shows that aired new seasons this year with older decisions that had not previously been publicly reported.",
-          "detail": "That does not mean every show was cancelled on Christmas Eve, or that existing episodes are being removed from the catalogue. The useful takeaway for your watchlist is that these reported cancellations mean further seasons are not planned, rather than an announced shutdown of the streaming service.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/",
-          "published": "24 December 2026, 11:29 am PST; 25 December, 6:29 am AEDT",
-          "tag": "Reported cancellations"
-        },
-        {
-          "id": "tesla-fsd-v152-tap-to-drive-demonstration-20261224-20261225-am",
-          "storyKey": "tesla-fsd-v152-tap-to-drive-demonstration-20261224",
-          "category": "Tesla",
-          "title": "Tesla previews choosing a parking spot directly on screen",
-          "summary": "Tesla has demonstrated a forthcoming FSD v15.2 feature that lets a driver select a destination within the car's Reality View, including a particular parking space or a spot at the kerb. A preview of the parked car can be flipped to choose whether it reverses in or parks nose-first.",
-          "detail": "Tesla says the feature will roll out shortly, so this is an announced capability, not confirmation that owners can install it now. The demonstration uses a Model Y, but Australian availability, eligible hardware and applicability to your car have not been confirmed; it should not be confused with permission for unsupervised driving.",
-          "source": "Not a Tesla App",
-          "url": "https://www.notateslaapp.com/news/5251/tesla-fsd-v152-adds-tap-to-park-in-reality-view-lets-you-choose-to-back-in-or-pull-in",
-          "published": "24 December 2026, Tesla announcement",
-          "tag": "Preview, not general release"
-        },
-        {
-          "id": "openai-sound-generation-paid-plans-release-20261224-20261225-am",
-          "storyKey": "openai-sound-generation-paid-plans-release-20261224",
-          "category": "AI",
-          "title": "ChatGPT and Codex gain sound generation",
-          "summary": "OpenAI has announced sound generation for speech, effects and ambience in ChatGPT and Codex. Its current support guidance says the feature is available globally, including Australia, on paid plans through web and desktop, with usage limits; it is not available through the API or in Instant.",
-          "detail": "One idea to try is a short narration from a written, fictional customer-demo script, then compare a friendly and a more formal delivery before deciding what suits a presentation. This is new audio generation rather than a tool for editing an existing recording, and generated speech should be reviewed before it is used externally.",
-          "source": "OpenAI",
-          "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
-          "published": "24 December 2026, release announcement; current availability checked today",
-          "tag": "Released"
-        },
-        {
-          "id": "netherlands-meta-smart-glasses-sales-halt-20261224-20261225-am",
-          "storyKey": "netherlands-meta-smart-glasses-sales-halt-20261224",
-          "category": "Technology",
-          "title": "Dutch court orders Meta to stop selling camera-equipped glasses",
-          "summary": "A Dutch court has ordered an immediate halt to Meta smart-glasses sales in the Netherlands, finding that the discreet design and recording indicator did not adequately protect bystanders from covert filming. The interim decision also restricts processing recordings of Dutch residents and using those recordings to train AI.",
-          "detail": "Meta says it fundamentally disagrees and will appeal. The order is Dutch, not an Australian sales ban, but it is a significant test of whether manufacturers can leave responsibility for recording privacy entirely to users.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-          "published": "24 December 2026, Reuters publication date",
-          "tag": "Privacy ruling"
-        },
-        {
-          "id": "us-senate-chip-export-control-package-20261220-20261225-am",
-          "storyKey": "us-senate-chip-export-control-package-20261220",
-          "category": "Technology",
-          "title": "Trump says he will sign tighter AI-chip export controls",
-          "summary": "Donald Trump has told NBC he will sign the chip-export legislation passed by Congress, after earlier expressing concerns about its impact. China has warned it will take countermeasures if the restrictions go ahead.",
-          "detail": "This moves the story beyond the Senate vote covered earlier in the week, but Reuters says the White House has not confirmed when he will sign. The bill would strengthen tracking and export restrictions for advanced chips and chipmaking equipment, with implications for suppliers in the US, Japan and the Netherlands as well as China.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
-          "published": "25 December 2026, 4:56 am AEDT",
-          "tag": "Decision to sign, not yet enacted"
-        },
-        {
-          "id": "ukraine-christmas-eve-barrage-icrc-strike-20261223-20261225-am",
-          "storyKey": "ukraine-christmas-eve-barrage-icrc-strike-20261223",
-          "category": "Australia & World",
-          "title": "Christmas truce reduces major strikes, but both sides allege breaches",
-          "summary": "Ukraine and Russia are accusing each other of violating the holiday ceasefire that began yesterday. ABC reports no major assaults or strikes on Thursday, while Volodymyr Zelenskyy says frontline attacks killed civilians and Vladimir Putin describes the truce as largely being observed.",
-          "detail": "The significant change from yesterday's pre-truce bombardment is a reported reduction in large-scale attacks, not an absence of fighting. Kyiv wants the pause extended across the holiday period; Moscow says it has received no proposal beyond the three planned two-day truces.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
-          "published": "25 December 2026, 5:55 am AEDT",
-          "tag": "Ceasefire update"
-        },
-        {
-          "id": "cyanergy-collapse-creditor-referral-afp-20261225-20261225-am",
-          "storyKey": "cyanergy-collapse-creditor-referral-afp-20261225",
-          "category": "Australia & World",
-          "title": "Cyanergy creditors refer company collapse to federal police",
-          "summary": "ABC reports that creditors have referred the collapse of energy installer Cyanergy to the AFP, which confirms receiving a report of a crime. The company, which sold solar panels, heat pumps and air-conditioning through a Victorian rebate scheme and also operated in NSW and Queensland, went into administration in March owing about $17 million.",
-          "detail": "Liquidators have been examining transactions, but say many previously unallocated payments can now be linked to recipients and access to company records has improved. A referral and enquiries are not a finding of criminal wrongdoing, and the amount creditors may recover remains uncertain.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096",
-          "published": "25 December 2026, 5:30 am AEDT",
-          "tag": "New reporting"
-        },
-        {
-          "id": "us-cuba-maritime-training-confirmation-20261225-20261225-am",
-          "storyKey": "us-cuba-maritime-training-confirmation-20261225",
-          "category": "Australia & World",
-          "title": "US confirms military exercises near Cuba amid rising tensions",
-          "summary": "US Southern Command has confirmed maritime and amphibious training near its Guantánamo Bay base, as tensions with Cuba continue to rise. US officials told the Associated Press that the exercises relate to the wider campaign against drug trafficking, not an operation against Cuba.",
-          "detail": "ABC's report canvasses experts' concerns about possible escalation, but those assessments are forecasts, not evidence that an attack has been ordered. The confirmed development is the training activity; its significance should be kept separate from speculation about Washington's next move.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
-          "published": "25 December 2026, 5:59 am AEDT",
-          "tag": "US and Cuba"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-25T17:05:43+11:00",
-        "stories": [
-          {
-            "id": "nsw-christmas-storm-response-20261225-pm",
-            "storyKey": "nsw-christmas-coastal-low-hazardous-surf-20261224",
-            "category": "Sydney & NSW",
-            "title": "NSW storm prompts hundreds of emergency responses",
-            "summary": "The NSW SES had responded to 776 incidents, including nine flood rescues, between midnight and mid-afternoon as rain and strong winds hit the coast. The agency also issued a watch and act warning for coastal erosion at Batemans Bay.",
-            "detail": "Manly ferries were paused and a fallen tree stopped trains between Sutherland and Cronulla, according to Transport for NSW. Conditions may change, so check live transport and emergency information before travelling or heading to the coast.",
-            "source": "The Guardian",
-            "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-            "published": "25 December 2026, updated 3:15 pm AEDT",
-            "tag": "Storm response"
-          },
-          {
-            "id": "bicheno-five-deaths-confirmed-20261225-pm",
-            "storyKey": "bicheno-five-missing-boat-search-20261224",
-            "category": "Australia & World",
-            "title": "All five people in Tasmanian boating accident found dead",
-            "summary": "Police have found the bodies of two men after the search resumed on Christmas morning, bringing the confirmed death toll from the Bicheno boating accident to five. The second man was found at about 9 am, after this morning's briefing was checked.",
-            "detail": "The three children on board were found yesterday. Police say the cause of the boat overturning remains under investigation and a report will be prepared for the coroner.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
-            "published": "25 December 2026, 12:04 pm, updated 2:04 pm AEDT",
-            "tag": "Search update"
-          }
-        ],
-        "morningChecked": "2026-12-25T08:26:04+11:00"
       }
     }
   ]
