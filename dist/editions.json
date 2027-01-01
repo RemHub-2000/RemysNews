@@ -1,6 +1,134 @@
 {
   "editions": [
     {
+      "date": "2027-01-02",
+      "label": "Saturday, 2 January 2027",
+      "note": "Morning edition. Dates and times are Sydney local unless stated.",
+      "checked": "2027-01-02T08:25:03+11:00",
+      "stories": [
+        {
+          "id": "port-stephens-oyster-sewage-harvest-closure-20270102-20270102-am",
+          "storyKey": "port-stephens-oyster-sewage-harvest-closure-20270102",
+          "category": "Sydney & NSW",
+          "title": "Sewage fears shut oyster harvesting across Port Stephens",
+          "summary": "Oyster growers across parts of Port Stephens face a 21-day precautionary harvesting closure after Christmas Day flooding led to sewage discharges into waterways. Newly published ABC reporting identifies affected areas including Lemon Tree Passage, Carrington Bay, Tilligerry Creek and Bundabah, alongside several exclusion zones.",
+          "detail": "The NSW Food Authority says harvesting areas reopen when microbiological testing shows the estuaries are clean and shellfish have had time to clear contaminants. The disruption comes during a crucial holiday trading period for growers; the report does not establish a fresh 21-day countdown starting today.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456",
+          "published": "2 January 2027, 7:03 am AEDT",
+          "tag": "NSW"
+        },
+        {
+          "id": "tesla-norway-2026-final-registrations-20270101-20270102-am",
+          "storyKey": "tesla-norway-2026-final-registrations-20270101",
+          "category": "Tesla",
+          "title": "Tesla leads Norway, but loses market share as rivals grow",
+          "summary": "Norway's official final registration figures put Tesla first in 2026 with 30,572 cars, down from 34,285 in 2025, while its market share fell from 19.1% to 15.9%. The Model Y remained the country's most-registered model with 24,621 vehicles, but did not beat its own 2025 record.",
+          "detail": "Toyota almost doubled its registrations, highlighting growing competition even in a market where 98.2% of new cars were fully electric. These are completed Norwegian results, not Tesla's global delivery announcement or evidence of a change to Australian Model Y pricing, supply or features.",
+          "source": "OFV, Norwegian Road Federation",
+          "url": "https://ofv.no/aktuelt/fra-brastopp-til-rekordrush-2026-ble-tidenes-bilar",
+          "published": "1 January 2027, publication date; exact time not stated",
+          "tag": "Business"
+        },
+        {
+          "id": "plaud-cloud-recordings-transcripts-breach-20270101-20270102-am",
+          "storyKey": "plaud-cloud-recordings-transcripts-breach-20270101",
+          "category": "Technology",
+          "title": "Plaud breach exposed some recordings, transcripts and AI summaries",
+          "summary": "AI note-taking company Plaud says an intruder accessed recordings, transcriptions and AI summaries belonging to a subset of customer workspaces. The newly reported disclosure says suspicious cloud activity was discovered on 15 December, with the affected file types established on 31 December, rather than describing a new attack today.",
+          "detail": "Plaud says the unauthorised access has been remediated and it has no evidence of misuse, but individual file details are still being prepared. Customers should use the official notice and their workspace administrator to check exposure, because staged emails mean silence is not proof an account was unaffected, an important distinction for anyone storing sensitive meeting recordings.",
+          "source": "Plaud security notice",
+          "url": "https://security.plaud.ai/notice",
+          "published": "Reported 1 January 2027, 7:31 am PST, equivalent to 2 January, 2:31 am AEDT; official notice dated 31 December",
+          "tag": "Security"
+        },
+        {
+          "id": "new-york-raise-act-in-force-20270101-20270102-am",
+          "storyKey": "new-york-raise-act-in-force-20270101",
+          "category": "Technology",
+          "title": "New York switches on reporting rules for frontier AI developers",
+          "summary": "New York's RAISE Act is now in effect, requiring covered frontier AI developers operating in the state to report critical safety incidents within 72 hours. Imminent risks of death or serious injury require notification to appropriate authorities within 24 hours, while new or substantially changed frontier models require transparency reports.",
+          "detail": "The state's regulator lists Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence among registered large developers. This is an enacted New York framework, not an Australian law or a new model release; its practical significance is stronger formal reporting and published safety obligations for major AI suppliers.",
+          "source": "New York Department of Financial Services",
+          "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+          "published": "1 January 2027, official announcement",
+          "tag": "AI governance"
+        },
+        {
+          "id": "wa-wagin-dumbleyung-fatal-attack-arrest-20270101-20270102-am",
+          "storyKey": "wa-wagin-dumbleyung-fatal-attack-arrest-20270101",
+          "category": "Australia & World",
+          "title": "WA manhunt ends after fatal roadside attack",
+          "summary": "Police have arrested a 37-year-old man following an alleged roadside attack near Wagin and Dumbleyung that killed one woman and seriously injured another. More than 100 officers were involved in the search before the man was located in the Darkan area about 8:30 pm Friday, WA time.",
+          "detail": "Police say he was taken into custody without incident and there is no ongoing threat to the public relating to this incident. Investigations continue, so the arrest should not be confused with a conviction or a final account of what happened.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250",
+          "published": "1 January 2027, 4:49 pm AEDT; updated 2 January, 1:18 am",
+          "tag": "Australia"
+        },
+        {
+          "id": "kashmir-gurez-avalanche-rescue-20270101-20270102-am",
+          "storyKey": "kashmir-gurez-avalanche-rescue-20270101",
+          "category": "Australia & World",
+          "title": "Kashmir avalanche death toll reaches at least 72",
+          "summary": "At least 72 people have died and police say 10 remain missing after an avalanche buried a village in Indian-administered Kashmir's Gurez Valley. Authorities believe it struck several days before survivors could get a signal to seek help, so this is an unfolding rescue and newly reported toll, not necessarily an overnight disaster.",
+          "detail": "The Indian Army says it rescued 120 people on Friday before adverse weather halted further evacuations. DFAT told the ABC that no Australians had been affected, while rescue teams continue to face hazardous snow conditions.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254",
+          "published": "1 January 2027, 6:47 pm AEDT; updated 2 January, 6:19 am",
+          "tag": "Disaster"
+        },
+        {
+          "id": "gaza-strikes-eighteen-killed-20270101-20270102-am",
+          "storyKey": "gaza-strikes-eighteen-killed-20270101",
+          "category": "Australia & World",
+          "title": "Palestinian officials report at least 18 killed in Gaza strikes",
+          "summary": "Israeli strikes have killed at least 18 people in Gaza, according to Palestinian officials, including seven members of one family in artillery shelling. A woman and two children were among those killed at the family home, the health ministry says.",
+          "detail": "The Israeli military says it targeted Hamas militants but has not provided further detail in the report. The deaths mark a fresh escalation in the reported daily toll, while efforts to secure disarmament and a more durable settlement remain unresolved.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508",
+          "published": "1 January 2027, 8:58 pm AEDT; updated 2 January, 1:09 am",
+          "tag": "World"
+        },
+        {
+          "id": "taiwan-china-new-year-addresses-20270101-20270102-am",
+          "storyKey": "taiwan-china-new-year-addresses-20270101",
+          "category": "Australia & World",
+          "title": "Taiwan calls for peace after Xi's reunification appeal",
+          "summary": "Taiwan's President Lai Ching-te has called for peace and preservation of the status quo after China's Xi Jinping urged peaceful reunification in his New Year address. Lai also said Taiwan must strengthen its defences and rejected conflating Taiwan with China.",
+          "detail": "Xi's tone was softer than in some recent speeches, but the competing positions do not represent a negotiated breakthrough. The exchange matters beyond regional politics because Taiwan is a major supplier of chips used in AI computing, making stability across the strait a wider technology and economic concern.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894",
+          "published": "2 January 2027, 2:48 am AEDT; updated 3:04 am",
+          "tag": "Asia-Pacific"
+        },
+        {
+          "id": "ukraine-new-year-pow-swap-1400-planned-20261230-20270102-am",
+          "storyKey": "ukraine-new-year-pow-swap-1400-planned-20261230",
+          "category": "Australia & World",
+          "title": "Ukraine reports six civilian deaths during New Year truce",
+          "summary": "Ukraine's military says at least six civilians have been killed and 15 wounded since the New Year ceasefire began, while both sides accuse the other of thousands of violations. Reuters could not independently verify either side's claims.",
+          "detail": "The two-day truce was scheduled to expire at 8 am Sydney time today. The new casualty reports underline its limits, even though Reuters reported no major airstrikes during the pause; they should not be mistaken for confirmation of a lasting ceasefire.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/",
+          "published": "1 January 2027, publication date; exact update time not displayed",
+          "tag": "Material update"
+        },
+        {
+          "id": "us-cuba-maritime-training-confirmation-20261225-20270102-am",
+          "storyKey": "us-cuba-maritime-training-confirmation-20261225",
+          "category": "Australia & World",
+          "title": "Cuba opens bombed site to journalists and confirms drone production",
+          "summary": "Cuban officials have shown international journalists buildings damaged in this week's US strikes and confirmed that one housed a drone-manufacturing operation. They say the aerial and naval drones were intended for defence, while Donald Trump describes the programme as offensive.",
+          "detail": "The media tour is a substantive new development because it provides the first reported international press access to the targets. It does not independently settle the competing claims about the weapons' purpose, and the report concerns the earlier strike rather than a newly confirmed US attack.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2027-01-02/cuba-says-drones-at-bombed-military-site-strictly-for-defence/107550990",
+          "published": "2 January 2027, 7:32 am AEDT",
+          "tag": "Material update"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "label": "Friday, 1 January 2027",
       "note": "Morning edition. Dates and times are Sydney local unless stated.",
@@ -881,165 +1009,6 @@
           }
         ],
         "morningChecked": "2026-12-27T08:25:23+11:00"
-      }
-    },
-    {
-      "date": "2026-12-26",
-      "label": "Saturday, 26 December 2026",
-      "note": "Morning edition. Dates and times are Sydney local unless stated.",
-      "checked": "2026-12-26T08:26:51+11:00",
-      "stories": [
-        {
-          "id": "sydney-hobart-2026-race-day-start-20261226-20261226-am",
-          "storyKey": "sydney-hobart-2026-race-day-start-20261226",
-          "category": "Sydney & NSW",
-          "title": "Sydney Hobart fleet is due to start at 1pm today",
-          "summary": "The 81st Sydney Hobart Yacht Race is scheduled to leave Sydney Harbour at 1pm AEDT today. The organiser lists Nine, 9Now and CYCA TV as coverage options, so watching from home is an alternative to heading to the harbour.",
-          "detail": "Spectator boats face special restrictions, including an exclusion zone from noon and speed and no-wash rules from 11:30am. Check the organiser's current guide before taking a boat out, particularly after yesterday's severe coastal weather; this morning's briefing is not confirmation of safe conditions on the water.",
-          "source": "Rolex Sydney Hobart / CYCA",
-          "url": "https://www.rolexsydneyhobart.com/spectators/how-to-follow-the-start/",
-          "published": "26 December 2026, race-day arrangements checked at verification",
-          "tag": "Boxing Day"
-        },
-        {
-          "id": "iphone20pro-quad-curved-cover-glass-leak-20261225-20261226-am",
-          "storyKey": "iphone20pro-quad-curved-cover-glass-leak-20261225",
-          "category": "Apple",
-          "title": "Rumour: leaked glass hints at a more curved iPhone design",
-          "summary": "New images shared by leaker Ice Universe allegedly show cover glass for a future iPhone 20 Pro with curves around all four edges. 9to5Mac says the claim concerns the more extensively redesigned models rumoured for next year, rather than every future Pro model.",
-          "detail": "These are unverified component images, not an Apple announcement or a working phone demonstration. They do not establish final display sizes, Australian pricing or a release date, so there is no confirmed buying decision to make from the pictures alone.",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
-          "published": "24 December 2026, 5:33 pm PST; 25 December, 12:33 pm AEDT",
-          "tag": "Rumour"
-        },
-        {
-          "id": "japan-driver-assistance-rules-fsd-status-20261225-20261226-am",
-          "storyKey": "japan-driver-assistance-rules-fsd-status-20261225",
-          "category": "Tesla",
-          "title": "Japan's new driving rules are not a Tesla FSD launch",
-          "summary": "TeslaNorth reports that Japan has formally published updated hands-off driving rules due to take effect on 27 December. The important distinction is that the rules set requirements for driver-assistance systems, rather than authorising Tesla's software by themselves.",
-          "detail": "Tesla still needs approval for FSD in Japan, and the company says the framework does not fully cover its city-street capabilities. This is regulatory progress in a major potential market, not a confirmed rollout, and it changes neither Australian availability nor the features of an existing Model Y.",
-          "source": "TeslaNorth",
-          "url": "https://teslanorth.com/2026/12/25/japan-hands-off-driving-rules-tesla-fsd/",
-          "published": "25 December 2026, publisher date",
-          "tag": "Regulation, not release"
-        },
-        {
-          "id": "sydney-mread-minereader-angola-field-tests-20261226-20261226-am",
-          "storyKey": "sydney-mread-minereader-angola-field-tests-20261226",
-          "category": "Technology",
-          "title": "Sydney-developed device is being tested for safer mine clearance",
-          "summary": "Western Sydney company MRead is testing its MineReader with humanitarian de-miners from the HALO Trust in Angola. The device uses magnetic resonance to detect explosive material, with the aim of reducing the false alarms that make conventional mine clearance so slow.",
-          "detail": "The company's chief executive says the early field trials roughly halved false positives, a claim that should be distinguished from an independently certified performance guarantee. The units are still hand-built prototypes, with commercial production planned for next year rather than already deployed at scale.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484",
-          "published": "26 December 2026, 6:00 am AEDT",
-          "tag": "Field trials"
-        },
-        {
-          "id": "south-korea-customs-traveller-breach-20261225-20261226-am",
-          "storyKey": "south-korea-customs-traveller-breach-20261225",
-          "category": "Technology",
-          "title": "South Korea discloses breach affecting about 860,000 travellers",
-          "summary": "South Korea's customs agency says a breach of its online declaration system may have exposed data about 860,000 travellers. Potentially affected information includes names, birth dates, customs details and the first three characters of passport numbers, not a confirmed leak of complete passport numbers.",
-          "detail": "The agency says it blocked abnormal access and plans to notify those potentially affected while investigating the scale. It suspects AI involvement but has not explained the basis for that attribution, so the AI claim remains unverified.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
-          "published": "25 December 2026, Reuters publication date",
-          "tag": "Data breach"
-        },
-        {
-          "id": "ongerup-wa-christmas-fire-evacuation-20261225-20261226-am",
-          "storyKey": "ongerup-wa-christmas-fire-evacuation-20261225",
-          "category": "Australia & World",
-          "title": "WA town evacuated as Christmas Day fire sweeps farmland",
-          "summary": "Residents were evacuated from Ongerup in Western Australia's Great Southern region as a fast-moving fire approached during Christmas Day heat and strong winds. Firefighters, farmers and aircraft worked to protect the town, about 400km south-east of Perth.",
-          "detail": "ABC's early-morning report says crews continued overnight and an evacuation centre opened at Jerramungup. Reports of damage to nearby buildings had not been confirmed, and officials had not reported buildings lost inside the town; conditions and warnings can change, so local residents should follow current emergency advice.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204",
-          "published": "26 December 2026, 12:12 am AEDT; updated 5:41 am",
-          "tag": "Bushfire"
-        },
-        {
-          "id": "nigeria-calabar-christmas-crowd-crush-20261225-20261226-am",
-          "storyKey": "nigeria-calabar-christmas-crowd-crush-20261225",
-          "category": "Australia & World",
-          "title": "Nigerian crowd crush kills at least 19",
-          "summary": "At least 19 people died and 12 were injured in a crowd crush in Calabar, southern Nigeria, after people gathered expecting a Christmas rice distribution. Police say information about a handout had circulated, but no distribution was taking place.",
-          "detail": "The immediate trigger for the crush remains under investigation. A senator associated with previous years' Christmas distributions was being questioned, but police had not established whether he had planned an event this year or whether residents had assumed one would happen.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/",
-          "published": "25 December 2026, Reuters publication date",
-          "tag": "Nigeria"
-        },
-        {
-          "id": "japan-us-host-nation-support-2027-2031-20261225-20261226-am",
-          "storyKey": "japan-us-host-nation-support-2027-2031-20261225",
-          "category": "Australia & World",
-          "title": "Japan agrees a larger five-year contribution for US bases",
-          "summary": "Japan says it will contribute 1.66 trillion yen, about US$10.25 billion, towards hosting US forces over the five financial years from 2027 to 2031. That is more than 50% above the previous five-year package, not a US$10 billion annual payment.",
-          "detail": "The funding covers costs such as Japanese base workers, utilities and maintenance, as well as a new US Forces Japan headquarters building. The agreement strengthens the financial backing for the US presence in the region after months of negotiations between Tokyo and Washington.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/japan-agrees-record-10-bln-us-troop-hosting-payment-2026-12-25/",
-          "published": "25 December 2026, Reuters publication date",
-          "tag": "Regional security"
-        },
-        {
-          "id": "bangladesh-hasina-planned-return-20261225-20261226-am",
-          "storyKey": "bangladesh-hasina-planned-return-20261225",
-          "category": "Australia & World",
-          "title": "Hasina's party announces a planned return to Bangladesh",
-          "summary": "Sheikh Hasina's Awami League says the ousted Bangladeshi prime minister plans to return on Monday, 28 December, more than two years after fleeing to India. She faces a death sentence imposed over the crackdown on the uprising that ended her government.",
-          "detail": "Bangladesh wants India to extradite her, while India says the proposed voluntary return is separate from that request. Authorities have tightened security following recent deadly clashes, and Hasina has said she intends to challenge the cases against her; the return remains a stated plan, not an accomplished event.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/",
-          "published": "25 December 2026, Reuters publication date",
-          "tag": "Bangladesh"
-        }
-      ],
-      "afternoon": {
-        "note": "Afternoon edition. Times are Sydney local unless stated.",
-        "checked": "2026-12-26T17:06:33+11:00",
-        "stories": [
-          {
-            "id": "nsw-storm-boxing-day-response-20261226-pm",
-            "storyKey": "nsw-christmas-coastal-low-hazardous-surf-20261224",
-            "category": "Sydney & NSW",
-            "title": "Storm clean-up continues as NSW flood rescues rise",
-            "summary": "NSW emergency crews have responded to 2,620 incidents, including 52 flood rescues, since Christmas Eve. More than 250 jobs remained in Sydney as residents in Newcastle and surrounding suburbs cleaned up after flash flooding.",
-            "detail": "The SES says high tides have also affected some roads and homes near the Cooks River and Botany Bay. Check current emergency and transport advice before travelling.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548",
-            "published": "26 December 2026, updated 4:29 pm AEDT",
-            "tag": "Storm recovery"
-          },
-          {
-            "id": "electrolux-card-skimming-period-20261226-pm",
-            "storyKey": "electrolux-five-websites-card-skimming-20261225",
-            "category": "Technology",
-            "title": "Electrolux identifies four-month card-skimming window",
-            "summary": "Electrolux says malicious payment-skimming code affected five Australian online shops from 1 September to 25 December, including its Electrolux, Westinghouse and AEG stores. It says the sites have been remediated and checkout is operating again.",
-            "detail": "The number of potentially affected customers is still under investigation. If you used an affected website during that period, monitor card transactions and contact your card issuer about anything suspicious.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944",
-            "published": "26 December 2026, 4:45 pm AEDT",
-            "tag": "Security update"
-          },
-          {
-            "id": "kyiv-strikes-after-christmas-truce-20261226-pm",
-            "storyKey": "ukraine-christmas-eve-barrage-icrc-strike-20261223",
-            "category": "Australia & World",
-            "title": "Kyiv reports missile attack after Christmas truce ends",
-            "summary": "Kyiv's mayor says missiles struck the city shortly after the 48-hour Christmas ceasefire ended at midnight local time. AFP reporters heard explosions, while Ukrainian outlets reported power and water disruptions.",
-            "detail": "The short pause had reduced major long-range attacks, though both sides accused each other of breaches. Two further 48-hour ceasefires are planned for New Year's Day and Orthodox Christmas.",
-            "source": "ABC News",
-            "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
-            "published": "26 December 2026, 11:49 am AEDT",
-            "tag": "Truce ends"
-          }
-        ],
-        "morningChecked": "2026-12-26T08:26:51+11:00"
       }
     }
   ]
