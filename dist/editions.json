@@ -138,7 +138,26 @@
           "published": "1 January 2027, 7:48 am AEDT",
           "tag": "Reopening"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2027-01-01T16:57:01+11:00",
+        "stories": [
+          {
+            "id": "nsw-mid-north-coast-storm-power-20270101-pm",
+            "storyKey": "nsw-taree-wingham-back-to-back-storms-dec2026",
+            "category": "Sydney & NSW",
+            "title": "Thousands remain without power after NSW storms",
+            "summary": "Around 8,000 Essential Energy customers were still without power at 12:30 pm, with Wingham, Tamworth and Guyra among the worst affected after successive storms. Crews say damaged transformers could leave some Taree and Wingham residents waiting days for reconnection.",
+            "detail": "The SES is coordinating the response across affected communities. Outage estimates and repair times can change, so check Essential Energy and local emergency updates for the latest information.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2027-01-01/wingham-taree-storm-damage-leaves-many-without-power/107549518",
+            "published": "1 January 2027, 3:17 pm AEDT",
+            "tag": "Storm recovery"
+          }
+        ],
+        "morningChecked": "2027-01-01T08:25:22+11:00"
+      }
     },
     {
       "date": "2026-12-31",
