@@ -126,7 +126,26 @@
           "published": "2 January 2027, 7:32 am AEDT",
           "tag": "Material update"
         }
-      ]
+      ],
+      "afternoon": {
+        "note": "Afternoon edition. Times are Sydney local unless stated.",
+        "checked": "2027-01-02T16:58:29+11:00",
+        "stories": [
+          {
+            "id": "us-israel-renew-iran-strikes-20270102-pm",
+            "storyKey": "us-iran-renewed-strikes-options-20261231",
+            "category": "Australia & World",
+            "title": "US and Israel launch fresh strikes on Iran",
+            "summary": "The US and Israel have launched a joint operation against Iran, with explosions reported in Tehran and Mashhad and Iranian airspace closed. The Israeli military says the operation targets Iran's nuclear programme and its efforts to rebuild it.",
+            "detail": "Israeli Prime Minister Gadi Eisenkot has warned the operation may continue over time, while an Iranian parliamentary security official warned US and Israeli assets were now targets. The renewed strikes mark a major escalation after months of deadlocked talks.",
+            "source": "ABC News",
+            "url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
+            "published": "2 January 2027, updated 4:18 pm AEDT",
+            "tag": "Major escalation"
+          }
+        ],
+        "morningChecked": "2027-01-02T08:25:03+11:00"
+      }
     },
     {
       "date": "2027-01-01",
